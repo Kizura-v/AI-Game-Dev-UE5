@@ -4,7 +4,7 @@
 Objective, prerequisite, branch, flag, journal, quest graph, fail state.
 
 ## Technical architecture and implementation
-Represent objectives as state machines or graphs; subscribe to authoritative events; persist objective IDs and branch decisions.
+Represent objectives as state machines or graphs; subscribe to authoritative events; persist objective IDs (Identifiers) and branch decisions.
 
 ## Production contract
 Specify rules, state ownership, data schemas, inputs, outputs, failure states, persistence and presentation interfaces before implementation. Pin engine version and platform; select C++ or Blueprint according to measured requirements.

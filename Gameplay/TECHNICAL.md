@@ -63,11 +63,11 @@ Measure input-to-action latency; define buffering and cancellation windows; laye
 ### Verification and failure modes
 Test rapid inputs, low frame rates, repeated effects and accessibility.
 
-## VFX & Physics
+## VFX (Visual Effects) & Physics
 
 ### Terminology
 - **Particle Systems** — Emit and update many small effect elements.
-- **GPU Particles** — Simulate particles on the GPU.
+- **GPU (Graphics Processing Unit) Particles** — Simulate particles on the GPU.
 - **Niagara-style VFX** — Modular data-driven particle and effect graphs.
 - **Flipbook Textures** — Texture sequences representing animated effects.
 - **Soft Particles** — Fade near geometry intersections.

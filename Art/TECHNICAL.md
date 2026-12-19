@@ -59,7 +59,7 @@ Engine-independent workflows. These are reference procedures, not tested project
 Compare baked, probe and dynamic GI against moving geometry and target hardware. Set exposure manually in a neutral test room; place key and fill lights using physical units where supported; test indirect bounce and leaks with doors open and closed. Profile static and moving views.
 
 ### Verification and failure modes
-Check dark interiors, light leaks, exposure transitions and GPU cost.
+Check dark interiors, light leaks, exposure transitions and GPU (Graphics Processing Unit) cost.
 
 ## Shadows & Occlusion
 
@@ -78,7 +78,7 @@ Check dark interiors, light leaks, exposure transitions and GPU cost.
 - **Cloud Shadows** — Darken terrain beneath clouds.
 - **Shadow Bias / Slope Bias** — Offsets depth comparisons to reduce self-shadow artifacts.
 - **Ambient Occlusion (AO)** — Approximates blocked ambient light in crevices.
-- **SSAO** — Screen-space ambient occlusion uses visible depth.
+- **SSAO (Screen-Space Ambient Occlusion)** — Screen-space ambient occlusion uses visible depth.
 - **HBAO+** — Horizon-based screen-space ambient occlusion implementation.
 - **GTAO** — Ground-truth ambient occlusion approximation using horizon integration.
 - **RTAO** — Ray-traced ambient occlusion.
@@ -100,7 +100,7 @@ Check acne, detached shadows, cascade transitions and temporal stability.
 ## Reflections
 
 ### Terminology
-- **SSR** — Screen-space reflections trace visible scene data.
+- **SSR (Screen-Space Reflections)** — Screen-space reflections trace visible scene data.
 - **Hi-Z SSR** — Accelerates SSR using hierarchical depth.
 - **Reflection Probes** — Sample surrounding reflections at scene locations.
 - **Reflection Captures** — Store environment imagery for approximate reflections.
@@ -151,7 +151,7 @@ Compare identical exposure and resolution; measure motion ghosting and frame tim
 ## Materials & Surfaces
 
 ### Terminology
-- **PBR** — Physically based rendering uses plausible light/material interactions.
+- **PBR (Physically Based Rendering)** — Physically based rendering uses plausible light/material interactions.
 - **Metallic / Roughness Workflow** — Describes metal behavior and reflection spread.
 - **Albedo / Base Color** — Intrinsic surface color without baked illumination.
 - **Normal Maps** — Alter shading direction without changing geometry.
@@ -195,7 +195,7 @@ Compare identical exposure and resolution; measure motion ghosting and frame tim
 - **Snow Accumulation** — Adds snow according to exposure and surface orientation.
 - **Moss / Age Layers** — Add biological growth and aging.
 - **Procedural Materials** — Generate surface properties algorithmically.
-- **UV Unwrapping** — Maps mesh surfaces to texture coordinates.
+- **UV (Texture Coordinates (U and V axes)) Unwrapping** — Maps mesh surfaces to texture coordinates.
 - **Texel Density** — Texture pixels per unit of surface size.
 - **Channel Packing** — Stores separate masks in color channels.
 - **ORM** — Occlusion, roughness and metallic packed texture.
@@ -243,7 +243,7 @@ Check horizon continuity, indoor fog leakage, visibility and volumetric cost.
 ## Post-Processing & Camera
 
 ### Terminology
-- **HDR Rendering** — Retains brightness beyond ordinary display range internally.
+- **HDR (High Dynamic Range) Rendering** — Retains brightness beyond ordinary display range internally.
 - **Tone Mapping** — Maps scene luminance to display range.
 - **ACES** — Academy color-management framework; also refers to inspired tone curves.
 - **Filmic Tone Curve** — Shapes contrast and highlight roll-off.
@@ -277,9 +277,9 @@ Check horizon continuity, indoor fog leakage, visibility and volumetric cost.
 Establish color management and exposure, choose lens/FOV from intended framing, add effects individually, and compare still and moving footage at target resolution.
 
 ### Verification and failure modes
-Check clipping, motion sickness, temporal artifacts and UI legibility.
+Check clipping, motion sickness, temporal artifacts and UI (User Interface) legibility.
 
-## VFX & Physics
+## VFX (Visual Effects) & Physics
 
 ### Terminology
 - **Particle Systems** — Emit and update many small effect elements.

@@ -1,7 +1,12 @@
 # Rhythm
 
 ## Terminology
-Beat grid, BPM, latency calibration, timing window, chart, combo.
+- Beat grid (timeline of musical beats)
+- BPM (Beats Per Minute)
+- Latency calibration (compensating for device delay)
+- Timing window (acceptable input interval)
+- Chart (scheduled notes or actions)
+- Combo (consecutive successful actions)
 
 ## Technical architecture and implementation
 Use audio-clock-based timing and calibrated input offsets; separate scoring from frame updates.

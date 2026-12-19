@@ -10,7 +10,7 @@ Terminology: storyboard, shot list, animatic, cut, match cut, keyframe, focal le
 ## Post-Processing & Camera
 
 ### Terminology
-- **HDR Rendering** — Retains brightness beyond ordinary display range internally.
+- **HDR (High Dynamic Range) Rendering** — Retains brightness beyond ordinary display range internally.
 - **Tone Mapping** — Maps scene luminance to display range.
 - **ACES** — Academy color-management framework; also refers to inspired tone curves.
 - **Filmic Tone Curve** — Shapes contrast and highlight roll-off.
@@ -41,17 +41,17 @@ Terminology: storyboard, shot list, animatic, cut, match cut, keyframe, focal le
 - **G-buffer** — Stores surface attributes for deferred shading.
 
 ### Technical how-to
-Establish color management and exposure, choose lens/FOV from intended framing, add effects individually, and compare still and moving footage at target resolution.
+Establish color management and exposure, choose lens/FOV (Field of View) from intended framing, add effects individually, and compare still and moving footage at target resolution.
 
 ### Verification and failure modes
-Check clipping, motion sickness, temporal artifacts and UI legibility.
+Check clipping, motion sickness, temporal artifacts and UI (User Interface) legibility.
 
 ## Animation & Characters
 
 ### Terminology
 - **Skeletal Animation** — Moves skinned meshes using bones.
 - **Control Rig** — Provides animation controls over a skeleton.
-- **IK** — Inverse kinematics solves joints from desired endpoints.
+- **IK (Inverse Kinematics)** — Inverse kinematics solves joints from desired endpoints.
 - **Full-Body IK** — Coordinates multiple body joints and targets.
 - **Foot IK / Foot Placement** — Aligns feet to terrain.
 - **Motion Matching** — Selects animation poses using motion queries.
@@ -89,7 +89,7 @@ Check foot sliding, retargeting, interruption, deformation and event timing.
 
 ### Terminology
 - **Spatial Audio** — Positions sound in three-dimensional space.
-- **HRTF** — Head-related transfer function simulates directional hearing.
+- **HRTF (Head-Related Transfer Function)** — Head-related transfer function simulates directional hearing.
 - **Occlusion / Obstruction** — Attenuates or filters sound blocked by geometry.
 - **Reverb Zones** — Apply environmental reverberation by location.
 - **Convolution Reverb** — Uses measured impulse responses to recreate acoustics.
@@ -106,7 +106,7 @@ Check foot sliding, retargeting, interruption, deformation and event timing.
 - **Attenuation** — Changes volume with distance or environment.
 
 ### Technical how-to
-Define event IDs, source assets and buses; normalize and loop-edit recordings; set attenuation, concurrency and priorities; drive adaptive layers from gameplay state.
+Define event IDs (Identifiers), source assets and buses; normalize and loop-edit recordings; set attenuation, concurrency and priorities; drive adaptive layers from gameplay state.
 
 ### Verification and failure modes
 Check clipping, loop seams, spatial cues, voice limits and mix on headphones and speakers.

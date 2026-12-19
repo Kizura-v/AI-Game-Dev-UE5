@@ -1,9 +1,9 @@
 # Reference provenance and verification
 
 ## Reference card template
-- ID, discipline, owner, access date, author and full URL
+- ID (Identifier), discipline, owner, access date, author and full URL
 - Version/edition and exact page, figure, timestamp, screenshot or drawing
-- License, access restrictions, redistribution and AI-use rules
+- License, access restrictions, redistribution and AI (Artificial Intelligence)-use rules
 - Status: candidate / inspected / studied / adopted / implemented / compared in engine
 - **Observed facts** versus **inferred internals** versus **proposed adaptation**
 - Measurements, axes, part decomposition, pivots, assembly and interfaces

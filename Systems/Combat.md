@@ -1,7 +1,16 @@
 # Combat
 
 ## Terminology
-Hitbox, hurtbox, wind-up, active frames, recovery, poise, stagger, i-frames, parry, lock-on.
+- Hitbox (area that can deal a hit)
+- Hurtbox (area that can receive a hit)
+- Wind-up (pre-attack preparation)
+- Active frames (time during which an attack can hit)
+- Recovery (post-attack delay)
+- Poise (resistance to staggering)
+- Stagger (temporary interruption)
+- I-frames (invincibility frames)
+- Parry (timed defensive deflection)
+- Lock-on (automatic target tracking)
 
 ## Technical architecture and implementation
 Represent attacks as data with phases, costs and effects; resolve hits once per attack instance; separate animation from authoritative damage. Use Gameplay Ability System (GAS) where complexity warrants it.

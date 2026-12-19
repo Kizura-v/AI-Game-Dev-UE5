@@ -9,11 +9,11 @@ Engine-independent workflows. These are reference procedures, not tested project
 ## Geometry & Detail
 
 ### Terminology
-- **LOD** — Level of detail reduces complexity with distance or projected size.
-- **HLOD** — Hierarchical LOD replaces groups with simplified representations.
+- **LOD (Level of Detail)** — Level of detail reduces complexity with distance or projected size.
+- **HLOD (Hierarchical Level of Detail)** — Hierarchical LOD replaces groups with simplified representations.
 - **Virtual Geometry (Nanite-style)** — Streams and selects fine geometry clusters dynamically.
 - **Meshlets / Cluster Culling** — Groups triangles for efficient visibility testing.
-- **GPU-Driven Rendering** — GPU determines rendering work with reduced CPU submission.
+- **GPU (Graphics Processing Unit)-Driven Rendering** — GPU determines rendering work with reduced CPU (Central Processing Unit) submission.
 - **Indirect Draw** — Draw arguments come from GPU-accessible buffers.
 - **Instancing** — Draws many copies of shared geometry efficiently.
 - **Hierarchical Instanced Meshes** — Organizes instances for grouped visibility and LOD.
@@ -42,7 +42,7 @@ Engine-independent workflows. These are reference procedures, not tested project
 - **Socket / Pivot** — Attachment transform or object transformation origin.
 
 ### Technical how-to
-Block out silhouette at real scale, set pivots and attachment transforms, build clean topology and collision, unwrap, create LODs or evaluate virtual geometry, then import and inspect runtime bounds.
+Block out silhouette at real scale, set pivots and attachment transforms, build clean topology and collision, unwrap, create LODs (Levels of Detail) or evaluate virtual geometry, then import and inspect runtime bounds.
 
 ### Verification and failure modes
 Test modular seams, collision, shading, LOD transitions and memory.
@@ -50,7 +50,7 @@ Test modular seams, collision, shading, LOD transitions and memory.
 ## Materials & Surfaces
 
 ### Terminology
-- **PBR** — Physically based rendering uses plausible light/material interactions.
+- **PBR (Physically Based Rendering)** — Physically based rendering uses plausible light/material interactions.
 - **Metallic / Roughness Workflow** — Describes metal behavior and reflection spread.
 - **Albedo / Base Color** — Intrinsic surface color without baked illumination.
 - **Normal Maps** — Alter shading direction without changing geometry.
@@ -94,7 +94,7 @@ Test modular seams, collision, shading, LOD transitions and memory.
 - **Snow Accumulation** — Adds snow according to exposure and surface orientation.
 - **Moss / Age Layers** — Add biological growth and aging.
 - **Procedural Materials** — Generate surface properties algorithmically.
-- **UV Unwrapping** — Maps mesh surfaces to texture coordinates.
+- **UV (Texture Coordinates (U and V axes)) Unwrapping** — Maps mesh surfaces to texture coordinates.
 - **Texel Density** — Texture pixels per unit of surface size.
 - **Channel Packing** — Stores separate masks in color channels.
 - **ORM** — Occlusion, roughness and metallic packed texture.
@@ -113,7 +113,7 @@ Check UV seams, texel density, texture memory, shader variants and material resp
 ### Terminology
 - **Skeletal Animation** — Moves skinned meshes using bones.
 - **Control Rig** — Provides animation controls over a skeleton.
-- **IK** — Inverse kinematics solves joints from desired endpoints.
+- **IK (Inverse Kinematics)** — Inverse kinematics solves joints from desired endpoints.
 - **Full-Body IK** — Coordinates multiple body joints and targets.
 - **Foot IK / Foot Placement** — Aligns feet to terrain.
 - **Motion Matching** — Selects animation poses using motion queries.

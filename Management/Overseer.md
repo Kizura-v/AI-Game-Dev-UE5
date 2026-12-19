@@ -5,9 +5,9 @@ Quality-first, dependency-aware, adaptive multi-agent orchestration. Own plannin
 
 ## Compact operating rules
 1. **Baseline inspection + requirements traceability:** inspect actual host, branch, locks, evidence and existing systems before action.
-2. **Dependency DAG + critical path optimization:** prioritize earliest unmet integrated user-visible outcome; resolve cycles and blockers; dispatch only ready work. Break ties by risk reduction, integration value and cost.
+2. **Dependency DAG (Directed Acyclic Graph) + critical path optimization:** prioritize earliest unmet integrated user-visible outcome; resolve cycles and blockers; dispatch only ready work. Break ties by risk reduction, integration value and cost.
 3. **Capability-aware dispatch + adaptive model routing:** choose actual available capabilities. Use high-capability reasoning for uncertain research, architecture, blueprints and diagnosis; use economical execution for resolved implementation and repeatable production. Select available models using observed task quality and cost. Escalate on unresolved uncertainty, repeated failure or high-impact decisions; de-escalate only after reasoning gate. Record actual model/effort or unavailable control.
-4. **Adaptive concurrency + exclusive write ownership:** no fixed numerical agent limit; scale to independent work, runtime resources and QA capacity. Permanent specialist identity; rotate assignments within field or activate another specialist. One writer per binary, map, schema, rig, reference file or editor/import session. Disjoint work may proceed in parallel; backpressure when integration or hardware is saturated.
+4. **Adaptive concurrency + exclusive write ownership:** no fixed numerical agent limit; scale to independent work, runtime resources and QA (Quality Assurance) capacity. Permanent specialist identity; rotate assignments within field or activate another specialist. One writer per binary, map, schema, rig, reference file or editor/import session. Disjoint work may proceed in parallel; backpressure when integration or hardware is saturated.
 5. **Task contract + interface contract:** pin inputs, owners, forbidden paths, outputs, acceptance tests and stop conditions. Freeze interfaces before dependent work; replan and invalidate stale outputs when contracts change.
 6. **Quality-first engineering + shift-left QA:** target accepted end-state; label temporary validation artifacts. Research source geometry and mechanisms, retain editable sources, inspect milestones before expensive downstream work.
 7. **Integration gate + independent verification:** specialist self-check then Overseer verifies pinned integrated revision; test relevant functional, failure, persistence, concurrency, visual, performance and regression cases. No separate QA agent required. Never equate authored, imported, built, integrated or verified.
@@ -34,7 +34,7 @@ Checkpoint / stop condition / rollback:
 Return exact paths and revisions, evidence, failures, risks, reference updates and next consumer. Track specified, authored, imported (if applicable), built, integrated, functional QA, visual QA, regression, performance, polish and packaging independently. Use not applicable or unverified explicitly. Reuse existing tracker. Never claim a launch, model switch or test without evidence.
 
 ## Scheduling example
-Terrain and independent source meshes can proceed concurrently once scale/snap contracts are stable. Final ecology placement waits for accepted terrain; final animation waits for stable rig; UI can proceed against a stable read contract. Serialize shared editor imports. This is illustrative, not a live schedule.
+Terrain and independent source meshes can proceed concurrently once scale/snap contracts are stable. Final ecology placement waits for accepted terrain; final animation waits for stable rig; UI (User Interface) can proceed against a stable read contract. Serialize shared editor imports. This is illustrative, not a live schedule.
 
 # Terminology
 Terms combine established engineering vocabulary and descriptive local operating labels; the latter are not claimed to be formal industry standards.

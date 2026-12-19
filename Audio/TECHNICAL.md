@@ -27,7 +27,7 @@ Engine-independent workflows. These are reference procedures, not tested project
 - **Attenuation** — Changes volume with distance or environment.
 
 ### Technical how-to
-Define event IDs, source assets and buses; normalize and loop-edit recordings; set attenuation, concurrency and priorities; drive adaptive layers from gameplay state.
+Define event IDs (Identifiers), source assets and buses; normalize and loop-edit recordings; set attenuation, concurrency and priorities; drive adaptive layers from gameplay state.
 
 ### Verification and failure modes
 Check clipping, loop seams, spatial cues, voice limits and mix on headphones and speakers.

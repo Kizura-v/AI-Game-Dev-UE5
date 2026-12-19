@@ -1,7 +1,13 @@
 # Multiplayer
 
 ## Terminology
-Authority, replication, prediction, reconciliation, RPC, relevancy, matchmaking.
+- Authority (system entitled to decide game state)
+- Replication (synchronizing state across machines)
+- Prediction (estimating state before confirmation)
+- Reconciliation (correcting predicted state)
+- RPC (Remote Procedure Call)
+- Relevancy (which state a client needs)
+- Matchmaking (grouping players into sessions)
 
 ## Technical architecture and implementation
 Define server-owned state and validate requests; choose replication strategy and session lifecycle; profile bandwidth.

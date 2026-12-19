@@ -1,4 +1,4 @@
-# AI — foundation and technical guide
+# AI (Artificial Intelligence) — foundation and technical guide
 
 Reusable specialist knowledge; select techniques according to project requirements.
 

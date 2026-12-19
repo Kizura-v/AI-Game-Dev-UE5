@@ -1,7 +1,13 @@
 # Randomness
 
 ## Terminology
-PRNG, seed, weighted table, shuffle bag, entropy, pity, deterministic replay.
+- PRNG (Pseudo-Random Number Generator)
+- Seed (starting value for reproducible randomness)
+- Weighted table (outcomes with different selection probabilities)
+- Shuffle bag (randomized pool drawn without replacement until refill)
+- Entropy (uncertainty or randomness in a source)
+- Pity (reward protection after unsuccessful draws)
+- Deterministic replay (reproducing outcomes from the same inputs and state)
 
 ## Technical architecture and implementation
 Use explicit random streams such as FRandomStream for reproducible generation; isolate streams by subsystem; normalize weights and record seeds.

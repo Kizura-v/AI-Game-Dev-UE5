@@ -13,4 +13,4 @@ Specify rules, state ownership, data schemas, inputs, outputs, failure states, p
 Test permissions, blocking, disconnect and abuse handling.
 
 ## References
-[UE5 documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/) · [Master terminology](../MASTERLIST.md) · [Genre taxonomy](../Genres/README.md). Procedures are design guidance, not runtime-tested implementations.
+[UE5 (Unreal Engine 5) documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/) · [Master terminology](../MASTERLIST.md) · [Genre taxonomy](../Genres/README.md). Procedures are design guidance, not runtime-tested implementations.

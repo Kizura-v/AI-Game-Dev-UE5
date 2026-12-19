@@ -64,7 +64,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Cloud Shadows** — Darken terrain beneath clouds.
 - **Shadow Bias / Slope Bias** — Offsets depth comparisons to reduce self-shadow artifacts.
 - **Ambient Occlusion (AO)** — Approximates blocked ambient light in crevices.
-- **SSAO** — Screen-space ambient occlusion uses visible depth.
+- **SSAO (Screen-Space Ambient Occlusion)** — Screen-space ambient occlusion uses visible depth.
 - **HBAO+** — Horizon-based screen-space ambient occlusion implementation.
 - **GTAO** — Ground-truth ambient occlusion approximation using horizon integration.
 - **RTAO** — Ray-traced ambient occlusion.
@@ -78,7 +78,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Peter Panning** — Shadows appear detached due to excessive bias.
 
 ## Reflections
-- **SSR** — Screen-space reflections trace visible scene data.
+- **SSR (Screen-Space Reflections)** — Screen-space reflections trace visible scene data.
 - **Hi-Z SSR** — Accelerates SSR using hierarchical depth.
 - **Reflection Probes** — Sample surrounding reflections at scene locations.
 - **Reflection Captures** — Store environment imagery for approximate reflections.
@@ -93,7 +93,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Specular Anti-Aliasing** — Reduces shimmering from tiny reflective details.
 
 ## Ray Tracing & Path Tracing
-- **Hardware Ray Tracing** — GPU acceleration for ray traversal and intersections.
+- **Hardware Ray Tracing** — GPU (Graphics Processing Unit) acceleration for ray traversal and intersections.
 - **Ray Queries / Inline Ray Tracing** — Issue ray tests directly from shader code.
 - **BVH** — Bounding volume hierarchy accelerates spatial intersection searches.
 - **TLAS / BLAS** — Top-level instance and bottom-level geometry acceleration structures.
@@ -113,7 +113,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Russian Roulette** — Probabilistically terminates paths while preserving expected energy.
 
 ## Materials & Surfaces
-- **PBR** — Physically based rendering uses plausible light/material interactions.
+- **PBR (Physically Based Rendering)** — Physically based rendering uses plausible light/material interactions.
 - **Metallic / Roughness Workflow** — Describes metal behavior and reflection spread.
 - **Albedo / Base Color** — Intrinsic surface color without baked illumination.
 - **Normal Maps** — Alter shading direction without changing geometry.
@@ -157,7 +157,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Snow Accumulation** — Adds snow according to exposure and surface orientation.
 - **Moss / Age Layers** — Add biological growth and aging.
 - **Procedural Materials** — Generate surface properties algorithmically.
-- **UV Unwrapping** — Maps mesh surfaces to texture coordinates.
+- **UV (Texture Coordinates (U and V axes)) Unwrapping** — Maps mesh surfaces to texture coordinates.
 - **Texel Density** — Texture pixels per unit of surface size.
 - **Channel Packing** — Stores separate masks in color channels.
 - **ORM** — Occlusion, roughness and metallic packed texture.
@@ -166,11 +166,11 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Signed Distance Field (SDF)** — Encodes distance to a surface, with inside/outside sign.
 
 ## Geometry & Detail
-- **LOD** — Level of detail reduces complexity with distance or projected size.
-- **HLOD** — Hierarchical LOD replaces groups with simplified representations.
+- **LOD (Level of Detail)** — Level of detail reduces complexity with distance or projected size.
+- **HLOD (Hierarchical Level of Detail)** — Hierarchical LOD replaces groups with simplified representations.
 - **Virtual Geometry (Nanite-style)** — Streams and selects fine geometry clusters dynamically.
 - **Meshlets / Cluster Culling** — Groups triangles for efficient visibility testing.
-- **GPU-Driven Rendering** — GPU determines rendering work with reduced CPU submission.
+- **GPU-Driven Rendering** — GPU determines rendering work with reduced CPU (Central Processing Unit) submission.
 - **Indirect Draw** — Draw arguments come from GPU-accessible buffers.
 - **Instancing** — Draws many copies of shared geometry efficiently.
 - **Hierarchical Instanced Meshes** — Organizes instances for grouped visibility and LOD.
@@ -258,7 +258,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Succession** — Models ecological change over time.
 
 ## Post-Processing & Camera
-- **HDR Rendering** — Retains brightness beyond ordinary display range internally.
+- **HDR (High Dynamic Range) Rendering** — Retains brightness beyond ordinary display range internally.
 - **Tone Mapping** — Maps scene luminance to display range.
 - **ACES** — Academy color-management framework; also refers to inspired tone curves.
 - **Filmic Tone Curve** — Shapes contrast and highlight roll-off.
@@ -289,13 +289,13 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **G-buffer** — Stores surface attributes for deferred shading.
 
 ## Anti-Aliasing & Upscaling
-- **TAA** — Temporal anti-aliasing combines current and historical samples.
-- **TSR** — Temporal super resolution reconstructs higher-resolution imagery.
-- **DLSS** — NVIDIA reconstruction and related rendering technologies.
-- **FSR** — AMD upscaling and related rendering technologies.
+- **TAA (Temporal Anti-Aliasing)** — Temporal anti-aliasing combines current and historical samples.
+- **TSR (Temporal Super Resolution)** — Temporal super resolution reconstructs higher-resolution imagery.
+- **DLSS (Deep Learning Super Sampling)** — NVIDIA reconstruction and related rendering technologies.
+- **FSR (FidelityFX Super Resolution)** — AMD upscaling and related rendering technologies.
 - **XeSS** — Intel image reconstruction and related technologies.
-- **MSAA** — Multisample anti-aliasing samples geometric coverage.
-- **FXAA** — Fast approximate anti-aliasing filters detected image edges.
+- **MSAA (Multisample Anti-Aliasing)** — Multisample anti-aliasing samples geometric coverage.
+- **FXAA (Fast Approximate Anti-Aliasing)** — Fast approximate anti-aliasing filters detected image edges.
 - **SMAA** — Subpixel morphological anti-aliasing detects and blends edge patterns.
 - **Temporal Reprojection** — Maps previous-frame data into current coordinates.
 - **Jitter** — Offsets sampling positions between frames.
@@ -308,7 +308,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 ## Animation & Characters
 - **Skeletal Animation** — Moves skinned meshes using bones.
 - **Control Rig** — Provides animation controls over a skeleton.
-- **IK** — Inverse kinematics solves joints from desired endpoints.
+- **IK (Inverse Kinematics)** — Inverse kinematics solves joints from desired endpoints.
 - **Full-Body IK** — Coordinates multiple body joints and targets.
 - **Foot IK / Foot Placement** — Aligns feet to terrain.
 - **Motion Matching** — Selects animation poses using motion queries.
@@ -336,7 +336,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Gait** — Repeating locomotion contact pattern.
 - **Pose Search** — Finds poses matching movement requirements.
 
-## VFX & Physics
+## VFX (Visual Effects) & Physics
 - **Particle Systems** — Emit and update many small effect elements.
 - **GPU Particles** — Simulate particles on the GPU.
 - **Niagara-style VFX** — Modular data-driven particle and effect graphs.
@@ -464,7 +464,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Gameplay Tags** — Hierarchical labels describing gameplay properties.
 - **Data-Driven Design** — Configures behavior through data rather than hardcoded values.
 
-## AI & Navigation
+## AI (Artificial Intelligence) & Navigation
 - **Behavior Tree** — Hierarchical decision structure.
 - **Blackboard** — Shared decision-making data store.
 - **Utility AI** — Scores candidate actions by desirability.
@@ -479,7 +479,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 ## Networking
 - **Server Authority** — Server owns authoritative gameplay state.
 - **Replication** — Synchronizes state across network participants.
-- **RPC** — Remote procedure call invokes behavior across a network.
+- **RPC (Remote Procedure Call)** — Remote procedure call invokes behavior across a network.
 - **Client Prediction** — Locally estimates outcomes before confirmation.
 - **Reconciliation** — Corrects predictions against authoritative state.
 - **Interpolation** — Smooths movement between received snapshots.
@@ -490,8 +490,8 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Snapshot** — Captured state at a particular time.
 - **Idempotency** — Repeating an operation does not duplicate its effect.
 
-## UI & Accessibility
-- **HUD** — In-play information overlay.
+## UI (User Interface) & Accessibility
+- **HUD (Heads-Up Display)** — In-play information overlay.
 - **Diegetic UI** — Interface presented within the game world.
 - **Responsive Layout** — Adapts interface to display dimensions.
 - **Safe Area** — Region protected from screen-edge clipping.
@@ -502,14 +502,14 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Localization** — Adapts content to languages and regions.
 - **Internationalization** — Designs systems to support localization.
 
-## Production & QA
+## Production & QA (Quality Assurance)
 - **Vertical Slice** — Representative end-to-end segment at target quality.
 - **Greyboxing** — Uses simple geometry to validate layout and mechanics.
 - **Acceptance Criteria** — Conditions required for work to be accepted.
 - **Regression Test** — Checks that existing behavior remains intact.
 - **Smoke Test** — Quickly checks essential functionality.
 - **Integration Test** — Verifies interacting systems.
-- **CI/CD** — Automated integration checks and delivery workflows.
+- **CI (Continuous Integration)/CD (Continuous Delivery)** — Automated integration checks and delivery workflows.
 - **Asset Pipeline** — Process from source assets to runtime-ready content.
 - **Technical Debt** — Future cost caused by current implementation compromises.
 - **Definition of Done** — Shared completion and verification standard.
@@ -538,7 +538,7 @@ Use established terminology in task briefs, design documents and reviews. Add ne
 - **Context Handoff** — Transfer decisions, evidence, contracts and open risks.
 - **Cost-Aware Orchestration** — Minimize resource use subject to quality constraints.
 - **Dependency-Aware Scheduling** — Schedule by prerequisites.
-- **Dependency DAG** — Directed acyclic task dependency graph; resolve cycles before dispatch.
+- **Dependency DAG (Directed Acyclic Graph)** — Directed acyclic task dependency graph; resolve cycles before dispatch.
 - **Critical Path** — Longest duration dependency chain determining earliest completion under assumed durations.
 - **Critical Path Optimization** — Reduce completion time by addressing critical dependencies.
 - **Topological Scheduling** — Execute in valid dependency order.
@@ -586,7 +586,7 @@ See [genre taxonomy](Genres/README.md) and [system library](Systems/README.md) f
 - **Vehicles** — Torque curve, gearing, slip ratio, suspension travel, sprung mass, traction, differential, buoyancy.
 - **Progression** — XP, level curve, skill tree, perk, prestige, soft cap, mastery.
 - **Inventory** — Stack, slot, weight, equipment, affix, durability, item instance, loot table.
-- **Randomness** — PRNG, seed, weighted table, shuffle bag, entropy, pity, deterministic replay.
+- **Randomness** — PRNG (Pseudo-Random Number Generator), seed, weighted table, shuffle bag, entropy, pity, deterministic replay.
 - **Economy** — Currency, faucet, sink, inflation, crafting, exchange, scarcity, price elasticity.
 - **Gacha** — Banner, rarity, pull, pity, guarantee, duplicate conversion, rate disclosure.
 - **Quests** — Objective, prerequisite, branch, flag, journal, quest graph, fail state.
@@ -605,7 +605,7 @@ See [genre taxonomy](Genres/README.md) and [system library](Systems/README.md) f
 - **Simulation** — Fixed timestep, state update, agent, emergent behavior, time dilation, abstraction.
 - **LiveOps** — Season, event, entitlement, feature flag, telemetry, content rotation.
 - **Horror** — Threat pacing, anticipation, safe zone, resource pressure, sensory cue.
-- **Rhythm** — Beat grid, BPM, latency calibration, timing window, chart, combo.
+- **Rhythm** — Beat grid, BPM (Beats Per Minute), latency calibration, timing window, chart, combo.
 - **CardGames** — Deck, hand, draw, discard, mulligan, stack, trigger, priority.
 - **Platforming** — Jump arc, moving platform, checkpoint, hazard, collectible.
 - **Social** — Party, guild, presence, chat, moderation, block, report.

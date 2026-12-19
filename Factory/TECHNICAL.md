@@ -40,7 +40,7 @@ Define core loop and invariants; model authoritative state and commands; separat
 ### Verification and failure modes
 Check invalid commands, duplicate events, resource conservation, save migration and deterministic behavior where required.
 
-## Production & QA
+## Production & QA (Quality Assurance)
 
 ### Terminology
 - **Vertical Slice** — Representative end-to-end segment at target quality.
@@ -49,7 +49,7 @@ Check invalid commands, duplicate events, resource conservation, save migration 
 - **Regression Test** — Checks that existing behavior remains intact.
 - **Smoke Test** — Quickly checks essential functionality.
 - **Integration Test** — Verifies interacting systems.
-- **CI/CD** — Automated integration checks and delivery workflows.
+- **CI (Continuous Integration)/CD (Continuous Delivery)** — Automated integration checks and delivery workflows.
 - **Asset Pipeline** — Process from source assets to runtime-ready content.
 - **Technical Debt** — Future cost caused by current implementation compromises.
 - **Definition of Done** — Shared completion and verification standard.

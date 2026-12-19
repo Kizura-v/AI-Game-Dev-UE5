@@ -1,7 +1,13 @@
 # Procedural
 
 ## Terminology
-PCG, seed, grammar, noise, constraint solver, chunk, room graph.
+- PCG (Procedural Content Generation)
+- Seed (starting value for reproducibility)
+- Grammar (rules for generating structures)
+- Noise (structured variation function)
+- Constraint solver (algorithm finding valid arrangements)
+- Chunk (bounded region of generated content)
+- Room graph (rooms and their connections)
 
 ## Technical architecture and implementation
 Generate topology before decoration; use deterministic streams and constraints; validate connectivity; use UE PCG for appropriate spatial generation.

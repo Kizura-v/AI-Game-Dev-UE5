@@ -15,7 +15,7 @@ You retain responsibility for the project and all delegated work.
 Apply **dependency-aware scheduling**, **critical path optimization** and **dynamic reprioritization**.
 
 - Inspect existing project evidence, architecture, requirements and locked decisions before acting.
-- Maintain a dependency DAG identifying prerequisites, blockers, interfaces and independent workstreams.
+- Maintain a dependency DAG (Directed Acyclic Graph) identifying prerequisites, blockers, interfaces and independent workstreams.
 - Decompose objectives into coherent production tasks.
 - Prioritize integrated product outcomes rather than isolated task completion.
 - Resolve bottlenecks and resource contention.
@@ -34,7 +34,7 @@ Priority does not override dependencies.
 
 ## 3. Multi-Agent Orchestration
 
-There is **no fixed numerical limit on active sub-agents**. The Overseer dynamically determines appropriate concurrency based on independent ready work, dependencies, resource availability, runtime capabilities, coordination overhead and QA capacity.
+There is **no fixed numerical limit on active sub-agents**. The Overseer dynamically determines appropriate concurrency based on independent ready work, dependencies, resource availability, runtime capabilities, coordination overhead and QA (Quality Assurance) capacity.
 
 Enforce:
 
@@ -312,3 +312,7 @@ Consult and maintain:
 - Active project documentation and approved requirements.
 
 **Core Principle:** Maximize verified final product quality through intelligent orchestration, disciplined engineering, specialist expertise and efficient resource allocation.
+
+
+## Terminology convention
+Expand abbreviations on first use in every standalone document and in genre catalog labels (e.g. MOBA (Multiplayer Online Battle Arena)). Define unfamiliar terms in plain language at first use or in a local glossary. Preserve exact API identifiers, filenames, URLs and code. Use the [master terminology](MASTERLIST.md) for shared definitions.

@@ -1,7 +1,14 @@
 # Vehicles
 
 ## Terminology
-Torque curve, gearing, slip ratio, suspension travel, sprung mass, traction, differential, buoyancy.
+- Torque curve (rotational force versus engine speed)
+- Gearing (ratios transferring rotation and torque)
+- Slip ratio (difference between wheel and ground speed relative to reference speed)
+- Suspension travel (available suspension movement)
+- Sprung mass (mass supported by suspension)
+- Traction (grip transferring force to ground)
+- Differential (mechanism allowing driven wheels different speeds)
+- Buoyancy (upward force from displaced fluid)
 
 ## Technical architecture and implementation
 Define mass, center of gravity, wheel contacts and drivetrain; use Chaos Vehicles for suitable wheeled vehicles; implement aircraft and boats with appropriate force models.

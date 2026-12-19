@@ -1,4 +1,4 @@
-# UI technical handbook
+# UI (User Interface) technical handbook
 
 [Category overview](README.md) · [Master terminology](../MASTERLIST.md)
 
@@ -9,7 +9,7 @@ Engine-independent workflows. These are reference procedures, not tested project
 ## UI & Accessibility
 
 ### Terminology
-- **HUD** — In-play information overlay.
+- **HUD (Heads-Up Display)** — In-play information overlay.
 - **Diegetic UI** — Interface presented within the game world.
 - **Responsive Layout** — Adapts interface to display dimensions.
 - **Safe Area** — Region protected from screen-edge clipping.

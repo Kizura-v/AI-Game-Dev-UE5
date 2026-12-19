@@ -4,7 +4,7 @@
 Save slot, schema version, checkpoint, migration, snapshot, rollback.
 
 ## Technical architecture and implementation
-Persist stable IDs and versioned data; use atomic writes and migration paths; distinguish durable state from transient actors.
+Persist stable IDs (Identifiers) and versioned data; use atomic writes and migration paths; distinguish durable state from transient actors.
 
 ## Production contract
 Specify rules, state ownership, data schemas, inputs, outputs, failure states, persistence and presentation interfaces before implementation. Pin engine version and platform; select C++ or Blueprint according to measured requirements.

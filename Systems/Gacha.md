@@ -1,7 +1,13 @@
 # Gacha
 
 ## Terminology
-Banner, rarity, pull, pity, guarantee, duplicate conversion, rate disclosure.
+- Banner (limited or permanent reward pool)
+- Rarity (reward tier)
+- Pull (one randomized draw)
+- Pity (reward protection after unsuccessful draws)
+- Guarantee (rule ensuring a specified reward)
+- Duplicate conversion (exchange of repeat rewards)
+- Rate disclosure (publication of actual draw probabilities)
 
 ## Technical architecture and implementation
 Use auditable weighted draws and explicit guarantee state; disclose actual probabilities and costs; separate purchases from draw resolution; support spending controls and applicable age/legal safeguards.

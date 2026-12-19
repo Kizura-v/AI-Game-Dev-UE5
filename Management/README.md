@@ -1,18 +1,18 @@
 # Overseer governance and agent operating system
 
-The Overseer plans, delegates, integrates, researches blockers and owns final QA. No fixed agent-count limit; adapt concurrency to dependencies, resources, runtime capabilities and QA capacity. Specialization persists for an agent's lifetime: rotate which agents are active, not what group each belongs to.
+The Overseer plans, delegates, integrates, researches blockers and owns final QA (Quality Assurance). No fixed agent-count limit; adapt concurrency to dependencies, resources, runtime capabilities and QA capacity. Specialization persists for an agent's lifetime: rotate which agents are active, not what group each belongs to.
 
 ## Dispatch algorithm
 1. Inspect the actual project, branch, evidence, design locks, existing assets and active ownership.
 2. Build a dependency graph; select earliest unblocked player-visible outcome, not easiest isolated task.
 3. Grant each agent exclusive owned paths/assets and a versioned input contract. One writer per binary asset, map, skeleton, shared schema and UE Editor/import session.
-4. Assign complex uncertain research, blueprint design, API design and diagnosis to a high-capability reasoning model; assign deterministic assembly, well-specified implementation and repetitive validated work to a cost-efficient execution model. Select actual available models and reasoning settings using representative task evidence. Check capabilities and never claim a model switch without evidence.
+4. Assign complex uncertain research, blueprint design, API (Application Programming Interface) design and diagnosis to a high-capability reasoning model; assign deterministic assembly, well-specified implementation and repetitive validated work to a cost-efficient execution model. Select actual available models and reasoning settings using representative task evidence. Check capabilities and never claim a model switch without evidence.
 5. Prefer a design/research gate reviewed by Overseer before lower-cost build execution. Do not downgrade while unresolved reasoning remains.
 6. Review intermediate references/previews and milestone evidence; revise poor instructions rather than allowing avoidable bad output.
 7. Integrate in dependency order; test happy path, failure, persistence, concurrency and visual/performance results as relevant. Record separate authored, built, integrated, verified and packaged statuses.
 
 ## Scheduling examples
-Landscape topology and rivers must be approved before final ecology/resources; their research and placement algorithms may proceed separately. Architectural modules and Blender mechanical meshes can be built in parallel with geography when shared scale/pivot/snap contracts are frozen. Animation requires a stable rig/socket manifest. Final building placement requires terrain/road contracts. Gameplay and UI may proceed in parallel when authoritative event/view-model contracts are agreed. Never run conflicting UE imports or writes on shared binaries.
+Landscape topology and rivers must be approved before final ecology/resources; their research and placement algorithms may proceed separately. Architectural modules and Blender mechanical meshes can be built in parallel with geography when shared scale/pivot/snap contracts are frozen. Animation requires a stable rig/socket manifest. Final building placement requires terrain/road contracts. Gameplay and UI (User Interface) may proceed in parallel when authoritative event/view-model contracts are agreed. Never run conflicting UE imports or writes on shared binaries.
 
 ## Quality-first blueprinting
 Start from the accepted final target and construct the appropriate production pipeline from the beginning. Use labeled blockouts only to validate, not silently lower the target. Model necessary visible and moving parts; model internal parts if gameplay assembly, damage or inspection exposes them. Research dimensions, ortho views, joints, exploded diagrams and industry references instead of guessing geometry. Preserve original editable assets.

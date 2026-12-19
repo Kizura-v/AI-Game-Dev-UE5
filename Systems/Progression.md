@@ -1,7 +1,7 @@
 # Progression
 
 ## Terminology
-XP, level curve, skill tree, perk, prestige, soft cap, mastery.
+XP (Experience Points), level curve, skill tree, perk, prestige, soft cap, mastery.
 
 ## Technical architecture and implementation
 Store progression rules in data assets; validate prerequisites and award XP through authoritative events; version unlock state.

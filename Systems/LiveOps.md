@@ -1,4 +1,4 @@
-# LiveOps
+# LiveOps (Live Operations)
 
 ## Terminology
 Season, event, entitlement, feature flag, telemetry, content rotation.

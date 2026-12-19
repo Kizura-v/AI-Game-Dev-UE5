@@ -18,7 +18,7 @@ Terrain heightfield, continuous river and drainage plan, rock/soil/biome rules, 
 3. Make blueprint and component inventory with dimensions, axes and connection contracts.
 4. Produce an editable original source, integrate into current game runtime and retain licenses.
 5. Check obvious failure cases, scale, edge handling, camera visibility, save/load and performance.
-6. Document QA evidence and handoff to consumers. Review against end-state quality rather than a convenient placeholder.
+6. Document QA (Quality Assurance) evidence and handoff to consumers. Review against end-state quality rather than a convenient placeholder.
 
 ## References and verification
 [Initial source](https://www.usgs.gov/educational-resources/find-feature-meander); [reference card](../Management/reference-cards.md). The source is a *candidate*, not a completed study.

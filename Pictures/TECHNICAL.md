@@ -10,7 +10,7 @@ Terminology: contact sheet, orthographic view, turnaround, alpha channel, vector
 ## Post-Processing & Camera
 
 ### Terminology
-- **HDR Rendering** — Retains brightness beyond ordinary display range internally.
+- **HDR (High Dynamic Range) Rendering** — Retains brightness beyond ordinary display range internally.
 - **Tone Mapping** — Maps scene luminance to display range.
 - **ACES** — Academy color-management framework; also refers to inspired tone curves.
 - **Filmic Tone Curve** — Shapes contrast and highlight roll-off.
@@ -41,12 +41,12 @@ Terminology: contact sheet, orthographic view, turnaround, alpha channel, vector
 - **G-buffer** — Stores surface attributes for deferred shading.
 
 ### Technical how-to
-Establish color management and exposure, choose lens/FOV from intended framing, add effects individually, and compare still and moving footage at target resolution.
+Establish color management and exposure, choose lens/FOV (Field of View) from intended framing, add effects individually, and compare still and moving footage at target resolution.
 
 ### Verification and failure modes
-Check clipping, motion sickness, temporal artifacts and UI legibility.
+Check clipping, motion sickness, temporal artifacts and UI (User Interface) legibility.
 
-## Production & QA
+## Production & QA (Quality Assurance)
 
 ### Terminology
 - **Vertical Slice** — Representative end-to-end segment at target quality.
@@ -55,7 +55,7 @@ Check clipping, motion sickness, temporal artifacts and UI legibility.
 - **Regression Test** — Checks that existing behavior remains intact.
 - **Smoke Test** — Quickly checks essential functionality.
 - **Integration Test** — Verifies interacting systems.
-- **CI/CD** — Automated integration checks and delivery workflows.
+- **CI (Continuous Integration)/CD (Continuous Delivery)** — Automated integration checks and delivery workflows.
 - **Asset Pipeline** — Process from source assets to runtime-ready content.
 - **Technical Debt** — Future cost caused by current implementation compromises.
 - **Definition of Done** — Shared completion and verification standard.

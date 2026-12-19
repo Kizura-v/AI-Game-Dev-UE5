@@ -4,7 +4,7 @@
 Stack, slot, weight, equipment, affix, durability, item instance, loot table.
 
 ## Technical architecture and implementation
-Separate item definitions from unique instances; use atomic transfers, stable IDs and explicit capacity rules.
+Separate item definitions from unique instances; use atomic transfers, stable IDs (Identifiers) and explicit capacity rules.
 
 ## Production contract
 Specify rules, state ownership, data schemas, inputs, outputs, failure states, persistence and presentation interfaces before implementation. Pin engine version and platform; select C++ or Blueprint according to measured requirements.

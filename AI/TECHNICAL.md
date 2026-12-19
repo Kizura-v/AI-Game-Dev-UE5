@@ -1,4 +1,4 @@
-# AI technical handbook
+# AI (Artificial Intelligence) technical handbook
 
 [Category overview](README.md) · [Master terminology](../MASTERLIST.md)
 

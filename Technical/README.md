@@ -10,7 +10,7 @@ Learn the field's terminology and distinguish **purpose, visible result, underly
 Read [Overseer scheduling](../Management/README.md). Work against a versioned interface. Research can run in parallel with upstream systems; final asset placement, rig-driven animations and shared-asset edits must wait on the necessary locked terrain/rig/schema contract. One writer per shared binary/map/Editor session. Respect existing authoritative inventory, save, placement and damage systems.
 
 ## Expected outputs
-Schema contracts, stable ID and migration behavior, reproducible builds, actual frame captures and concurrency/regression tests.
+Schema contracts, stable ID (Identifier) and migration behavior, reproducible builds, actual frame captures and concurrency/regression tests.
 
 ## Beginner-to-production study plan
 1. Define the basic vocabulary, actors, input/output states and expected gameplay consequence.
@@ -18,7 +18,7 @@ Schema contracts, stable ID and migration behavior, reproducible builds, actual 
 3. Make blueprint and component inventory with dimensions, axes and connection contracts.
 4. Produce an editable original source, integrate into current game runtime and retain licenses.
 5. Check obvious failure cases, scale, edge handling, camera visibility, save/load and performance.
-6. Document QA evidence and handoff to consumers. Review against end-state quality rather than a convenient placeholder.
+6. Document QA (Quality Assurance) evidence and handoff to consumers. Review against end-state quality rather than a convenient placeholder.
 
 ## References and verification
 [Initial source](https://dev.epicgames.com/documentation/en-us/unreal-engine/networking-overview-for-unreal-engine); [reference card](../Management/reference-cards.md). The source is a *candidate*, not a completed study.

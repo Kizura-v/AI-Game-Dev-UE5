@@ -11,7 +11,7 @@ Engine-independent workflows. These are reference procedures, not tested project
 ### Terminology
 - **Skeletal Animation** — Moves skinned meshes using bones.
 - **Control Rig** — Provides animation controls over a skeleton.
-- **IK** — Inverse kinematics solves joints from desired endpoints.
+- **IK (Inverse Kinematics)** — Inverse kinematics solves joints from desired endpoints.
 - **Full-Body IK** — Coordinates multiple body joints and targets.
 - **Foot IK / Foot Placement** — Aligns feet to terrain.
 - **Motion Matching** — Selects animation poses using motion queries.
@@ -71,11 +71,11 @@ Measure input-to-action latency; define buffering and cancellation windows; laye
 ### Verification and failure modes
 Test rapid inputs, low frame rates, repeated effects and accessibility.
 
-## VFX & Physics
+## VFX (Visual Effects) & Physics
 
 ### Terminology
 - **Particle Systems** — Emit and update many small effect elements.
-- **GPU Particles** — Simulate particles on the GPU.
+- **GPU (Graphics Processing Unit) Particles** — Simulate particles on the GPU.
 - **Niagara-style VFX** — Modular data-driven particle and effect graphs.
 - **Flipbook Textures** — Texture sequences representing animated effects.
 - **Soft Particles** — Fade near geometry intersections.

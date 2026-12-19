@@ -10,7 +10,7 @@ Engine-independent workflows. These are reference procedures, not tested project
 
 ### Terminology
 - **Frame Budget** — Maximum time available per frame.
-- **GPU Profiling** — Measures GPU workload and timing.
+- **GPU (Graphics Processing Unit) Profiling** — Measures GPU workload and timing.
 - **Draw Call Batching** — Groups rendering submissions to reduce overhead.
 - **Async Compute** — Overlaps suitable compute work with other GPU work.
 - **Shader Caching** — Reuses compiled shader results.
@@ -20,7 +20,7 @@ Engine-independent workflows. These are reference procedures, not tested project
 - **Memory Streaming** — Manages resource residency as demand changes.
 - **Bindless Rendering** — Accesses large resource arrays through indices or handles.
 - **Render Graph** — Organizes rendering passes and resource dependencies.
-- **CPU/GPU Bottleneck** — Component limiting overall frame throughput.
+- **CPU (Central Processing Unit)/GPU Bottleneck** — Component limiting overall frame throughput.
 - **Frame Pacing** — Consistency of displayed frame intervals.
 - **Shader Permutation** — Compiled variant of a shader configuration.
 - **GPU Occupancy** — Utilization of available GPU execution capacity.
@@ -39,7 +39,7 @@ Record hardware, build, settings, scene, median and tail frame times; test regre
 ### Terminology
 - **Server Authority** — Server owns authoritative gameplay state.
 - **Replication** — Synchronizes state across network participants.
-- **RPC** — Remote procedure call invokes behavior across a network.
+- **RPC (Remote Procedure Call)** — Remote procedure call invokes behavior across a network.
 - **Client Prediction** — Locally estimates outcomes before confirmation.
 - **Reconciliation** — Corrects predictions against authoritative state.
 - **Interpolation** — Smooths movement between received snapshots.
@@ -59,13 +59,13 @@ Test latency, jitter, packet loss, reconnect, duplicate requests and unauthorize
 ## Anti-Aliasing & Upscaling
 
 ### Terminology
-- **TAA** — Temporal anti-aliasing combines current and historical samples.
-- **TSR** — Temporal super resolution reconstructs higher-resolution imagery.
-- **DLSS** — NVIDIA reconstruction and related rendering technologies.
-- **FSR** — AMD upscaling and related rendering technologies.
+- **TAA (Temporal Anti-Aliasing)** — Temporal anti-aliasing combines current and historical samples.
+- **TSR (Temporal Super Resolution)** — Temporal super resolution reconstructs higher-resolution imagery.
+- **DLSS (Deep Learning Super Sampling)** — NVIDIA reconstruction and related rendering technologies.
+- **FSR (FidelityFX Super Resolution)** — AMD upscaling and related rendering technologies.
 - **XeSS** — Intel image reconstruction and related technologies.
-- **MSAA** — Multisample anti-aliasing samples geometric coverage.
-- **FXAA** — Fast approximate anti-aliasing filters detected image edges.
+- **MSAA (Multisample Anti-Aliasing)** — Multisample anti-aliasing samples geometric coverage.
+- **FXAA (Fast Approximate Anti-Aliasing)** — Fast approximate anti-aliasing filters detected image edges.
 - **SMAA** — Subpixel morphological anti-aliasing detects and blends edge patterns.
 - **Temporal Reprojection** — Maps previous-frame data into current coordinates.
 - **Jitter** — Offsets sampling positions between frames.
@@ -112,7 +112,7 @@ Define core loop and invariants; model authoritative state and commands; separat
 ### Verification and failure modes
 Check invalid commands, duplicate events, resource conservation, save migration and deterministic behavior where required.
 
-## Production & QA
+## Production & QA (Quality Assurance)
 
 ### Terminology
 - **Vertical Slice** — Representative end-to-end segment at target quality.
@@ -121,7 +121,7 @@ Check invalid commands, duplicate events, resource conservation, save migration 
 - **Regression Test** — Checks that existing behavior remains intact.
 - **Smoke Test** — Quickly checks essential functionality.
 - **Integration Test** — Verifies interacting systems.
-- **CI/CD** — Automated integration checks and delivery workflows.
+- **CI (Continuous Integration)/CD (Continuous Delivery)** — Automated integration checks and delivery workflows.
 - **Asset Pipeline** — Process from source assets to runtime-ready content.
 - **Technical Debt** — Future cost caused by current implementation compromises.
 - **Definition of Done** — Shared completion and verification standard.

@@ -74,7 +74,7 @@ Test shore transitions, underwater camera, buoyancy and reflection artifacts.
 - **Foliage Translucency** — Approximates light passing through vegetation.
 - **Leaf Backlighting** — Brightens leaves illuminated from behind.
 - **Alpha-to-Coverage** — Converts opacity into multisample coverage.
-- **Dithered LOD Transition** — Gradually swaps detail levels using pixel patterns.
+- **Dithered LOD (Level of Detail) Transition** — Gradually swaps detail levels using pixel patterns.
 - **Procedural Scattering** — Places assets algorithmically.
 - **Biome Rules** — Determines ecology based on environmental conditions.
 - **Ground Cover** — Low vegetation and debris covering soil.

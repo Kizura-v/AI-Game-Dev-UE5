@@ -7,7 +7,7 @@ Engine-independent workflows. These are reference procedures, not tested project
 ## Coordination
 Terminology: critical path, dependency graph, work breakdown structure, risk register, ownership, change control. Schedule independent tasks in parallel; reserve exclusive writers for shared assets; gate dependent work on accepted outputs. Track implementation, integration and verification separately.
 
-## Production & QA
+## Production & QA (Quality Assurance)
 
 ### Terminology
 - **Vertical Slice** — Representative end-to-end segment at target quality.
@@ -16,7 +16,7 @@ Terminology: critical path, dependency graph, work breakdown structure, risk reg
 - **Regression Test** — Checks that existing behavior remains intact.
 - **Smoke Test** — Quickly checks essential functionality.
 - **Integration Test** — Verifies interacting systems.
-- **CI/CD** — Automated integration checks and delivery workflows.
+- **CI (Continuous Integration)/CD (Continuous Delivery)** — Automated integration checks and delivery workflows.
 - **Asset Pipeline** — Process from source assets to runtime-ready content.
 - **Technical Debt** — Future cost caused by current implementation compromises.
 - **Definition of Done** — Shared completion and verification standard.
