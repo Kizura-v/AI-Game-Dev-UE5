@@ -28,3 +28,10 @@ Schema contracts, stable ID (Identifier) and migration behavior, reproducible bu
 
 ## Technical handbook
 [Terminology, implementation workflows, failure modes and documentation](TECHNICAL.md).
+
+
+## Performance, scalability and networking
+- [Performance](Performance.md)
+- [WorldStreaming](WorldStreaming.md)
+- [NetworkingCapacity](NetworkingCapacity.md)
+- [SimulationScaling](SimulationScaling.md)

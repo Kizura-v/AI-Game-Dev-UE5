@@ -133,3 +133,7 @@ These are starting points, not verified studies. Record exact version, page, tes
 
 ## Deliverable documentation
 Record goal, inputs, outputs, dependencies, alternatives, implementation steps, source/license, acceptance tests, observed results and unresolved limitations. Distinguish observed, inferred and untested claims. Preserve editable sources and superseded decisions.
+
+
+## Scalability and capacity
+See [WorldStreaming](../Technical/WorldStreaming.md) and [performance budgets](../Technical/Performance.md). Define design variables and measured workload limits before production.

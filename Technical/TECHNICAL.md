@@ -152,3 +152,10 @@ Record goal, inputs, outputs, dependencies, alternatives, implementation steps, 
 - **Deadlock Freedom** — Guarantee that processes cannot become permanently blocked in a circular wait.
 - **Linearizability** — Concurrent operations appear atomic and respect real-time ordering.
 - **Vacuous Truth** — A logical implication is true when its premise is false; tests must exercise the premise to establish useful coverage.
+
+
+## Capacity engineering handbooks
+- [Performance](Performance.md)
+- [WorldStreaming](WorldStreaming.md)
+- [NetworkingCapacity](NetworkingCapacity.md)
+- [SimulationScaling](SimulationScaling.md)

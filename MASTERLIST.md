@@ -734,3 +734,21 @@ See [genre taxonomy](Genres/README.md) and [system library](Systems/README.md) f
 - **Physical animation** — Physics bodies driven toward animation poses.
 - **Self-collision** — Collision between parts of the same asset.
 - **Geometry Collection** — Unreal asset representing clustered fracture pieces.
+
+
+## Capacity engineering and simulation scalability
+- **Simulation LOD (Level of Detail)** — varying simulation complexity by relevance.
+- **Simulation virtualization** — representing entities as lightweight state instead of full actors.
+- **Analytical catch-up** — computing elapsed progress without replaying every tick.
+- **Interest management** — selecting state relevant to each client.
+- **Hysteresis** — separate activation and deactivation thresholds to prevent oscillation.
+- **Prefetch** — loading anticipated content before it is needed.
+- **CCU (Concurrent Users)** — simultaneously connected users, with scope explicitly stated.
+- **Frame-time budget** — time available to produce a frame at target frame rate.
+- **Server tick budget** — time available for a server simulation update.
+- **Soak test** — sustained workload test for stability and resource growth.
+- **Admission control** — limiting new sessions to measured service capacity.
+- **Sharding** — partitioning a service into separate world or population instances.
+- **Graceful degradation** — preserving essential behavior under overload.
+
+See [Performance](Technical/Performance.md), [World streaming](Technical/WorldStreaming.md), [Networking capacity](Technical/NetworkingCapacity.md) and [Simulation scaling](Technical/SimulationScaling.md).

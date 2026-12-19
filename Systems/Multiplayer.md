@@ -20,3 +20,7 @@ Test loss, latency, reconnect, cheating boundaries and host departure.
 
 ## References
 [UE5 documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/) · [Master terminology](../MASTERLIST.md) · [Genre taxonomy](../Genres/README.md). Procedures are design guidance, not runtime-tested implementations.
+
+
+## Scalability and capacity
+See [NetworkingCapacity](../Technical/NetworkingCapacity.md) and [performance budgets](../Technical/Performance.md). Define design variables and measured workload limits before production.
