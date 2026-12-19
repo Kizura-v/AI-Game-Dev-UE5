@@ -577,3 +577,35 @@ Use established terminology in task briefs, design documents and reviews. Add ne
 - **Continuous Improvement** — Refine workflows from observed outcomes.
 
 See [Overseer operating contract](Management/Overseer.md) for application and local terminology distinctions.
+
+
+## Genre and system vocabulary
+See [genre taxonomy](Genres/README.md) and [system library](Systems/README.md) for contextual definitions and technical workflows.
+
+- **Combat** — Hitbox, hurtbox, wind-up, active frames, recovery, poise, stagger, i-frames, parry, lock-on.
+- **Vehicles** — Torque curve, gearing, slip ratio, suspension travel, sprung mass, traction, differential, buoyancy.
+- **Progression** — XP, level curve, skill tree, perk, prestige, soft cap, mastery.
+- **Inventory** — Stack, slot, weight, equipment, affix, durability, item instance, loot table.
+- **Randomness** — PRNG, seed, weighted table, shuffle bag, entropy, pity, deterministic replay.
+- **Economy** — Currency, faucet, sink, inflation, crafting, exchange, scarcity, price elasticity.
+- **Gacha** — Banner, rarity, pull, pity, guarantee, duplicate conversion, rate disclosure.
+- **Quests** — Objective, prerequisite, branch, flag, journal, quest graph, fail state.
+- **Dialogue** — Dialogue node, choice, condition, localization key, bark, relationship.
+- **Movement** — Acceleration, friction, coyote time, jump buffer, mantle, root motion, traversal.
+- **Procedural** — PCG, seed, grammar, noise, constraint solver, chunk, room graph.
+- **Survival** — Hunger, thirst, exposure, shelter, decay, gathering, crafting.
+- **Construction** — Snap grid, socket, footprint, occupancy, structural support, placement preview.
+- **Strategy** — Fog of war, command queue, formation, tech tree, influence map, turn order.
+- **Sports** — Possession, foul, scoring, match clock, season, fixture, rating.
+- **Racing** — Checkpoint, lap, racing line, sector, ghost, rubber banding.
+- **Stealth** — Detection meter, line of sight, hearing, suspicion, alert state, cover.
+- **Puzzle** — Constraint, state space, solvability, hint, undo, reset.
+- **Multiplayer** — Authority, replication, prediction, reconciliation, RPC, relevancy, matchmaking.
+- **Persistence** — Save slot, schema version, checkpoint, migration, snapshot, rollback.
+- **Simulation** — Fixed timestep, state update, agent, emergent behavior, time dilation, abstraction.
+- **LiveOps** — Season, event, entitlement, feature flag, telemetry, content rotation.
+- **Horror** — Threat pacing, anticipation, safe zone, resource pressure, sensory cue.
+- **Rhythm** — Beat grid, BPM, latency calibration, timing window, chart, combo.
+- **CardGames** — Deck, hand, draw, discard, mulligan, stack, trigger, priority.
+- **Platforming** — Jump arc, moving platform, checkpoint, hazard, collectible.
+- **Social** — Party, guild, presence, chat, moderation, block, report.

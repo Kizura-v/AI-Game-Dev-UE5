@@ -41,3 +41,11 @@ Read [Overseer-AI.md](Overseer-AI.md) for the orchestration configuration, then 
 - [Management](Management/TECHNICAL.md)
 
 Factory and AI are independent specialist categories; Gameplay remains the cross-system design reference. MASTERLIST.md remains the canonical shared vocabulary; handbook terminology snapshots must be reconciled when definitions change. All handbooks are project-independent.
+
+
+## Game taxonomy and reusable systems
+- [Genres and game types](Genres/README.md)
+- [Reusable gameplay systems](Systems/README.md)
+- [Visual styles and presentation](Styles/README.md)
+
+Select genre and format, compose reusable systems, then route work to specialist disciplines. Factory is an optional genre-specific production domain, not a universal requirement.
