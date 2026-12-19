@@ -1,5 +1,29 @@
 # Progression
 
+## Core mechanic
+Change capabilities and access over time.
+
+## Design variables
+| Variable | Alternatives |
+|---|---|
+| Source | experience, usage, quest, research, equipment |
+| Levels | character, skill, class, none |
+| Allocation | automatic, manual, gear-driven |
+| Skills | tree, trainer, book, usage |
+| Scaling | linear, exponential, diminishing, bounded |
+| Specialization | class, subclass, classless, hybrid |
+| Respec | free, paid, limited, irreversible |
+| Scope | character, account, faction, settlement |
+| Reset | permanent, seasonal, prestige, run |
+| Enemies | fixed, level matched, regional, dynamic |
+| Stats | base, derived, additive, multiplicative, capped |
+
+## Reference examples
+Souls-like attribute allocation, usage-based skills and roguelite meta-progression illustrate different combinations, not mandatory genre rules.
+
+## Architecture implications and trade-offs
+Separate base attributes, modifiers, derived values and unlock state; define modifier order, rounding, caps and migration. Test threshold crossings, respec, stacking, reset and reward duplication.
+
 ## Terminology
 XP (Experience Points), level curve, skill tree, perk, prestige, soft cap, mastery.
 
