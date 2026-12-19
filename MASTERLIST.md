@@ -789,3 +789,7 @@ See [Camera systems](Systems/Camera.md).
 - **Time slicing** — distribute bounded work across updates.
 - **Complexity analysis** — evaluate cost growth with input size.
 See [performance planning](Technical/PerformancePlanning.md).
+
+
+- **Technical feasibility advisory** — proactive warning and evidence-based alternatives when combined requirements threaten performance, production or operational budgets.
+- **Feasibility envelope** — measured or explicitly estimated range of supported workloads under stated conditions.
