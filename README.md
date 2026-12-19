@@ -40,8 +40,6 @@ Read [Overseer-AI.md](Overseer-AI.md) for the orchestration configuration, then 
 - [Pictures](Pictures/TECHNICAL.md)
 - [Management](Management/TECHNICAL.md)
 
-Factory and AI are independent specialist categories; Gameplay remains the cross-system design reference. MASTERLIST.md remains the canonical shared vocabulary; handbook terminology snapshots must be reconciled when definitions change. All handbooks are project-independent.
-
 
 ## Game taxonomy and reusable systems
 - [Genres and game types](Genres/README.md)
