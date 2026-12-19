@@ -100,3 +100,7 @@ Terms combine established engineering vocabulary and descriptive local operating
 ## References and adoption
 [Management overview](README.md) · [Technical handbook](TECHNICAL.md) · [Reference cards](reference-cards.md) · [Masterlist](../MASTERLIST.md).
 Project-specific decisions override generic guidance. Model routing effectiveness must be measured on representative tasks; no benchmark or runtime validation is claimed here.
+
+
+## Performance-first feasibility gate
+Apply [performance feasibility and capacity planning](../Technical/PerformancePlanning.md) before committing to expensive systems, world scale or mass asset production. Define target hardware, workload counts, resource budgets, core versus negotiable features, measured risk spikes and integrated regression gates. Do not treat estimates as measured limits. Escalate budget conflicts requiring major design changes; preserve core mechanics where feasible and reallocate only the constrained resource. Overseer owns acceptance, Technical owns measurement, specialists own their costs.

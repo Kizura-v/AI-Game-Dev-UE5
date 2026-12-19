@@ -35,3 +35,7 @@ Schema contracts, stable ID (Identifier) and migration behavior, reproducible bu
 - [WorldStreaming](WorldStreaming.md)
 - [NetworkingCapacity](NetworkingCapacity.md)
 - [SimulationScaling](SimulationScaling.md)
+
+
+## Performance-first feasibility gate
+Apply [performance feasibility and capacity planning](PerformancePlanning.md) before committing to expensive systems, world scale or mass asset production. Define target hardware, workload counts, resource budgets, core versus negotiable features, measured risk spikes and integrated regression gates. Do not treat estimates as measured limits. Escalate budget conflicts requiring major design changes; preserve core mechanics where feasible and reallocate only the constrained resource. Overseer owns acceptance, Technical owns measurement, specialists own their costs.

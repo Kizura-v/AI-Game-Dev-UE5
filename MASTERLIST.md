@@ -776,3 +776,16 @@ See [camera terminology](Video/Camera.md) and [cinematic delivery](Video/Cinemat
 - **Cursor-centered zoom** — zoom maintaining the world point under cursor.
 - **Fog of war** — visibility restriction based on gameplay knowledge.
 See [Camera systems](Systems/Camera.md).
+
+
+## Proactive performance engineering
+- **Performance feasibility assessment** — evaluate workload and resource constraints before production.
+- **Workload modeling** — estimate counts, rates, interactions and resource consumption.
+- **Performance budget** — allocated resource limit for a feature or subsystem.
+- **Performance headroom** — reserved capacity for bursts and integration.
+- **Frame pacing** — consistency of frame delivery intervals.
+- **Performance regression** — measured degradation against a comparable baseline.
+- **Risk spike** — bounded experiment to resolve an uncertain technical cost.
+- **Time slicing** — distribute bounded work across updates.
+- **Complexity analysis** — evaluate cost growth with input size.
+See [performance planning](Technical/PerformancePlanning.md).

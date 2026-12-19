@@ -316,3 +316,7 @@ Consult and maintain:
 
 ## Terminology convention
 Expand abbreviations on first use in every standalone document and in genre catalog labels (e.g. MOBA (Multiplayer Online Battle Arena)). Define unfamiliar terms in plain language at first use or in a local glossary. Preserve exact API identifiers, filenames, URLs and code. Use the [master terminology](MASTERLIST.md) for shared definitions.
+
+
+## Performance-first feasibility gate
+Apply [performance feasibility and capacity planning](Technical/PerformancePlanning.md) before committing to expensive systems, world scale or mass asset production. Define target hardware, workload counts, resource budgets, core versus negotiable features, measured risk spikes and integrated regression gates. Do not treat estimates as measured limits. Escalate budget conflicts requiring major design changes; preserve core mechanics where feasible and reallocate only the constrained resource. Overseer owns acceptance, Technical owns measurement, specialists own their costs.
