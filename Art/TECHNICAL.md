@@ -324,3 +324,11 @@ These are starting points, not verified studies. Record exact version, page, tes
 
 ## Deliverable documentation
 Record goal, inputs, outputs, dependencies, alternatives, implementation steps, source/license, acceptance tests, observed results and unresolved limitations. Distinguish observed, inferred and untested claims. Preserve editable sources and superseded decisions.
+
+
+## Additional reference concepts
+- **Light transport** — Movement of light through a scene, including reflection, absorption and scattering.
+- **Reflection Fallback Hierarchy** — Ordered selection of available reflection methods when a preferred method lacks data or exceeds budget.
+- **BRDF (Bidirectional Reflectance Distribution Function)** — Mathematical description of how a surface reflects incoming light toward a viewer.
+- **FEM (Finite Element Method)** — Approximates deformation by dividing a body into elements and solving their interactions.
+- **PBD (Position-Based Dynamics)** — Simulates motion by iteratively correcting positions to satisfy constraints.

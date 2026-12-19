@@ -108,3 +108,12 @@ These are starting points, not verified studies. Record exact version, page, tes
 
 ## Deliverable documentation
 Record goal, inputs, outputs, dependencies, alternatives, implementation steps, source/license, acceptance tests, observed results and unresolved limitations. Distinguish observed, inferred and untested claims. Preserve editable sources and superseded decisions.
+
+
+## Additional reference concepts
+- **Impact Frame** — A brief high-contrast or stylized frame emphasizing contact; provide reduced-flash alternatives.
+- **Graceful Degradation** — Preserves essential functionality when resources or optional components fail.
+- **Liveness** — Property that a desired progress event eventually occurs under stated assumptions.
+- **Deadlock Freedom** — Guarantee that processes cannot become permanently blocked in a circular wait.
+- **Linearizability** — Concurrent operations appear atomic and respect real-time ordering.
+- **Vacuous Truth** — A logical implication is true when its premise is false; tests must exercise the premise to establish useful coverage.

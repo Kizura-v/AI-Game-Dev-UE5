@@ -3,6 +3,7 @@
 A shared vocabulary for developers, artists, designers and agents. Each term describes a technique or concept, not a mandatory feature. Choose techniques according to visual goals, platform and measured budgets. Engine-specific names are examples, not universal APIs.
 
 ## Lighting
+- **Light transport** — Movement of light through a scene, including reflection, absorption and scattering.
 - **Global Illumination (GI)** — Indirect light bouncing between surfaces.
 - **Real-time GI** — Updates indirect lighting during play.
 - **Baked GI** — Precomputes indirect lighting for static scenes.
@@ -22,12 +23,12 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Bent Normals** — Average unoccluded direction used for ambient lighting.
 - **Spherical Harmonics (SH) Lighting** — Compact representation of directional lighting.
 - **Image-Based Lighting (IBL)** — Uses environment imagery to illuminate materials.
-- **HDRI Environment Lighting** — Uses high-dynamic-range environment images as light sources.
+- **HDRI (High Dynamic Range Imaging) Environment Lighting** — Uses high-dynamic-range environment images as light sources.
 - **Physical Sun & Sky** — Models sunlight and atmospheric illumination together.
 - **Directional Light** — Parallel light rays, typically representing sunlight.
 - **Point / Spot / Rect / Area Lights** — Omnidirectional, cone-shaped, rectangular or extended light sources.
-- **LTC Area Lights** — Linearly transformed cosines approximate area-light shading efficiently.
-- **IES Light Profiles** — Measured angular light distribution from real fixtures.
+- **LTC (Linearly Transformed Cosines) Area Lights** — Linearly transformed cosines approximate area-light shading efficiently.
+- **IES (Illuminating Engineering Society) Light Profiles** — Measured angular light distribution from real fixtures.
 - **Light Functions / Gobos / Cookies** — Patterns projected through a light.
 - **Emissive Lighting** — Surfaces appear self-lit and may illuminate surroundings.
 - **Practical Lights** — Visible fixtures within the scene.
@@ -39,7 +40,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Clustered Forward / Deferred Lighting** — Groups lights by spatial regions to limit shading work.
 - **Tiled Lighting** — Assigns lights to screen tiles.
 - **Many-Light Sampling** — Selects representative lights rather than evaluating every light.
-- **ReSTIR** — Reuses weighted light samples across pixels and frames.
+- **ReSTIR (Reservoir-based Spatiotemporal Importance Resampling)** — Reuses weighted light samples across pixels and frames.
 - **MegaLights-style Stochastic Lighting** — Samples many dynamic lights using randomized visibility estimates.
 - **Light Leaking Prevention** — Stops indirect illumination passing through unintended barriers.
 - **Physically Based Light Units** — Lux measures illuminance, lumens flux, candela intensity.
@@ -54,8 +55,8 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Cascaded Shadow Maps (CSM)** — Multiple shadow maps covering different camera distances.
 - **Cascade Blending** — Smooths transitions between shadow cascades.
 - **Virtual Shadow Maps** — Allocate high-resolution shadow pages where needed.
-- **PCF Soft Shadows** — Filters multiple shadow comparisons to soften edges.
-- **PCSS** — Percentage-closer soft shadows vary penumbra with blocker distance.
+- **PCF (Percentage-Closer Filtering) Soft Shadows** — Filters multiple shadow comparisons to soften edges.
+- **PCSS (Percentage-Closer Soft Shadows)** — Percentage-closer soft shadows vary penumbra with blocker distance.
 - **Contact Shadows** — Fine shadows near touching surfaces.
 - **Screen-Space Shadows** — Estimate shadowing using visible depth.
 - **Distance Field Shadows** — Trace distance representations of geometry.
@@ -65,9 +66,9 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Shadow Bias / Slope Bias** — Offsets depth comparisons to reduce self-shadow artifacts.
 - **Ambient Occlusion (AO)** — Approximates blocked ambient light in crevices.
 - **SSAO (Screen-Space Ambient Occlusion)** — Screen-space ambient occlusion uses visible depth.
-- **HBAO+** — Horizon-based screen-space ambient occlusion implementation.
-- **GTAO** — Ground-truth ambient occlusion approximation using horizon integration.
-- **RTAO** — Ray-traced ambient occlusion.
+- **HBAO+ (Horizon-Based Ambient Occlusion Plus)** — Horizon-based screen-space ambient occlusion implementation.
+- **GTAO (Ground-Truth Ambient Occlusion)** — Ground-truth ambient occlusion approximation using horizon integration.
+- **RTAO (Ray-Traced Ambient Occlusion)** — Ray-traced ambient occlusion.
 - **Distance Field AO** — Estimates occlusion from distance fields.
 - **Baked AO** — Stores precomputed occlusion in textures or vertices.
 - **Specular Occlusion** — Reduces reflections where surroundings block incoming light.
@@ -78,8 +79,10 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Peter Panning** — Shadows appear detached due to excessive bias.
 
 ## Reflections
+- **Reflection Fallback Hierarchy** — Ordered selection of available reflection methods when a preferred method lacks data or exceeds budget.
+- **BRDF (Bidirectional Reflectance Distribution Function)** — Mathematical description of how a surface reflects incoming light toward a viewer.
 - **SSR (Screen-Space Reflections)** — Screen-space reflections trace visible scene data.
-- **Hi-Z SSR** — Accelerates SSR using hierarchical depth.
+- **Hi-Z (Hierarchical Depth) SSR (Screen-Space Reflections)** — Accelerates SSR using hierarchical depth.
 - **Reflection Probes** — Sample surrounding reflections at scene locations.
 - **Reflection Captures** — Store environment imagery for approximate reflections.
 - **Box-Projected / Parallax-Corrected Cubemaps** — Adjust captured reflections to local room geometry.
@@ -95,17 +98,17 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 ## Ray Tracing & Path Tracing
 - **Hardware Ray Tracing** — GPU (Graphics Processing Unit) acceleration for ray traversal and intersections.
 - **Ray Queries / Inline Ray Tracing** — Issue ray tests directly from shader code.
-- **BVH** — Bounding volume hierarchy accelerates spatial intersection searches.
-- **TLAS / BLAS** — Top-level instance and bottom-level geometry acceleration structures.
-- **RTGI** — Ray-traced global illumination.
+- **BVH (Bounding Volume Hierarchy)** — Bounding volume hierarchy accelerates spatial intersection searches.
+- **TLAS (Top-Level Acceleration Structure) / BLAS (Bottom-Level Acceleration Structure)** — Top-level instance and bottom-level geometry acceleration structures.
+- **RTGI (Ray-Traced Global Illumination)** — Ray-traced global illumination.
 - **RT Reflections** — Ray-traced reflected light.
 - **RT Shadows** — Ray-traced light visibility.
 - **RT Translucency** — Ray-traced transmission through transparent surfaces.
 - **RT Caustics** — Concentrated reflected or refracted light patterns.
 - **Path Tracing** — Samples complete light paths to approximate light transport.
 - **Denoising** — Removes noise from sparsely sampled images.
-- **SVGF / Temporal Denoiser** — Spatiotemporal variance-guided filtering or related history-based noise reduction.
-- **NRD-style Denoising** — Real-time ray-tracing denoising using geometry and temporal information.
+- **SVGF (Spatiotemporal Variance-Guided Filtering) / Temporal Denoiser** — Spatiotemporal variance-guided filtering or related history-based noise reduction.
+- **NRD (NVIDIA Real-Time Denoisers)-style Denoising** — Real-time ray-tracing denoising using geometry and temporal information.
 - **Importance Sampling** — Samples likely contributors more frequently.
 - **Blue Noise Sampling** — Distributes sampling error to reduce visible patterns.
 - **Monte Carlo Integration** — Estimates integrals using randomized samples.
@@ -139,7 +142,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Two-Sided Foliage Shading** — Shades thin leaves from both sides.
 - **Transmission** — Light passing through a material.
 - **Multi-Scatter Energy Compensation** — Restores energy lost by single-scattering approximations.
-- **GGX / Microfacet BRDF** — Models reflection from microscopic surface facets.
+- **GGX (Trowbridge–Reitz microfacet distribution) / Microfacet BRDF (Bidirectional Reflectance Distribution Function)** — Models reflection from microscopic surface facets.
 - **Detail Textures** — Add fine repeating surface information.
 - **Texture Atlases** — Pack multiple images into one texture.
 - **Trim Sheets** — Reusable strips of surface detail for many assets.
@@ -160,7 +163,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **UV (Texture Coordinates (U and V axes)) Unwrapping** — Maps mesh surfaces to texture coordinates.
 - **Texel Density** — Texture pixels per unit of surface size.
 - **Channel Packing** — Stores separate masks in color channels.
-- **ORM** — Occlusion, roughness and metallic packed texture.
+- **ORM (Occlusion, Roughness, Metallic)** — Occlusion, roughness and metallic packed texture.
 - **Material Instance** — Reuses a shader with different parameters.
 - **Alpha Masking** — Discards pixels below an opacity threshold.
 - **Signed Distance Field (SDF)** — Encodes distance to a surface, with inside/outside sign.
@@ -186,7 +189,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Modular Assets** — Reusable pieces designed to fit together.
 - **Frustum Culling** — Skips objects outside the camera view.
 - **Occlusion Culling** — Skips objects hidden behind others.
-- **Hi-Z Occlusion** — Uses hierarchical depth for visibility tests.
+- **Hi-Z (Hierarchical Depth) Occlusion** — Uses hierarchical depth for visibility tests.
 - **Distance Culling** — Removes objects beyond configured distances.
 - **Streaming** — Loads and unloads resources as needed.
 - **Virtual Texturing** — Loads only required texture pages.
@@ -222,7 +225,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Phase Function** — Describes scattering direction probabilities.
 
 ## Water
-- **FFT Ocean** — Uses frequency-domain wave synthesis for ocean surfaces.
+- **FFT (Fast Fourier Transform) Ocean** — Uses frequency-domain wave synthesis for ocean surfaces.
 - **Gerstner Waves** — Analytic waves with horizontal and vertical displacement.
 - **Water Caustics** — Focused light patterns beneath water.
 - **Underwater Fog** — Attenuates visibility below the surface.
@@ -260,11 +263,11 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 ## Post-Processing & Camera
 - **HDR (High Dynamic Range) Rendering** — Retains brightness beyond ordinary display range internally.
 - **Tone Mapping** — Maps scene luminance to display range.
-- **ACES** — Academy color-management framework; also refers to inspired tone curves.
+- **ACES (Academy Color Encoding System)** — Academy color-management framework; also refers to inspired tone curves.
 - **Filmic Tone Curve** — Shapes contrast and highlight roll-off.
 - **AgX** — View transform designed for pleasing high-dynamic-range color handling.
 - **Color Grading** — Adjusts overall color and tonal relationships.
-- **LUTs** — Lookup tables transform colors.
+- **LUTs (Lookup Tables)** — Lookup tables transform colors.
 - **Auto-Exposure / Eye Adaptation** — Adjusts exposure to scene brightness.
 - **EV100 Exposure** — Exposure value normalized to ISO 100.
 - **Local Exposure** — Adjusts exposure across image regions.
@@ -337,6 +340,8 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Pose Search** — Finds poses matching movement requirements.
 
 ## VFX (Visual Effects) & Physics
+- **FEM (Finite Element Method)** — Approximates deformation by dividing a body into elements and solving their interactions.
+- **PBD (Position-Based Dynamics)** — Simulates motion by iteratively correcting positions to satisfy constraints.
 - **Particle Systems** — Emit and update many small effect elements.
 - **GPU Particles** — Simulate particles on the GPU.
 - **Niagara-style VFX** — Modular data-driven particle and effect graphs.
@@ -362,6 +367,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Inertia Tensor** — Describes resistance to rotational acceleration.
 
 ## Game Feel
+- **Impact Frame** — A brief high-contrast or stylized frame emphasizing contact; provide reduced-flash alternatives.
 - **Hit Stop** — Briefly pauses motion to emphasize impact.
 - **Screen Shake** — Moves the view to reinforce events.
 - **Camera Lag / Smoothing** — Filters camera movement.
@@ -381,7 +387,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 
 ## Audio
 - **Spatial Audio** — Positions sound in three-dimensional space.
-- **HRTF** — Head-related transfer function simulates directional hearing.
+- **HRTF (Head-Related Transfer Function)** — Head-related transfer function simulates directional hearing.
 - **Occlusion / Obstruction** — Attenuates or filters sound blocked by geometry.
 - **Reverb Zones** — Apply environmental reverberation by location.
 - **Convolution Reverb** — Uses measured impulse responses to recreate acoustics.
@@ -427,7 +433,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Draw Call Batching** — Groups rendering submissions to reduce overhead.
 - **Async Compute** — Overlaps suitable compute work with other GPU work.
 - **Shader Caching** — Reuses compiled shader results.
-- **PSO Precaching** — Prepares pipeline state objects to reduce runtime stalls.
+- **PSO (Pipeline State Object) Precaching** — Prepares pipeline state objects to reduce runtime stalls.
 - **Variable Rate Shading** — Varies shading frequency across image regions.
 - **Overdraw Reduction** — Avoids repeatedly shading the same pixels.
 - **Memory Streaming** — Manages resource residency as demand changes.
@@ -442,13 +448,18 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Spatial Partitioning** — Organizes objects by location for efficient queries.
 
 ## Gameplay & Systems Architecture
+- **Graceful Degradation** — Preserves essential functionality when resources or optional components fail.
+- **Liveness** — Property that a desired progress event eventually occurs under stated assumptions.
+- **Deadlock Freedom** — Guarantee that processes cannot become permanently blocked in a circular wait.
+- **Linearizability** — Concurrent operations appear atomic and respect real-time ordering.
+- **Vacuous Truth** — A logical implication is true when its premise is false; tests must exercise the premise to establish useful coverage.
 - **Core Loop** — Repeated player actions and rewards.
 - **Progression Loop** — Longer-term advancement through unlocks or capabilities.
 - **Emergent Gameplay** — Unscripted outcomes from interacting systems.
 - **Affordance** — Perceivable indication of possible interaction.
 - **Feedback Loop** — System output influences subsequent inputs.
 - **Economy Sink / Source** — Removes or introduces resources.
-- **Crafting Recipe / BOM** — Required inputs and quantities for production.
+- **Crafting Recipe / BOM (Bill of Materials)** — Required inputs and quantities for production.
 - **Throughput** — Output per unit time.
 - **Backpressure** — Downstream capacity limits upstream production.
 - **Finite State Machine (FSM)** — Defined states and transitions.
@@ -468,11 +479,11 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Behavior Tree** — Hierarchical decision structure.
 - **Blackboard** — Shared decision-making data store.
 - **Utility AI** — Scores candidate actions by desirability.
-- **GOAP** — Goal-oriented action planning searches for action sequences.
+- **GOAP (Goal-Oriented Action Planning)** — Goal-oriented action planning searches for action sequences.
 - **A* Pathfinding** — Searches paths using cost and heuristic estimates.
 - **Flow Field** — Direction field guiding many agents toward goals.
 - **Steering Behaviors** — Local movement rules such as avoidance and pursuit.
-- **EQS** — Environment query system evaluates candidate locations.
+- **EQS (Environment Query System)** — Environment query system evaluates candidate locations.
 - **Perception System** — Detects stimuli such as sight and sound.
 - **Influence Map** — Spatial representation of threat or opportunity.
 
@@ -491,6 +502,10 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Idempotency** — Repeating an operation does not duplicate its effect.
 
 ## UI (User Interface) & Accessibility
+- **Perceived Latency** — Delay as experienced by a user rather than measured processing time.
+- **Optimistic UI (User Interface)** — Shows an expected result before confirmation and corrects it if rejected.
+- **Progressive Disclosure** — Reveals advanced information or controls only when relevant.
+- **Information Scent** — Visual or textual cues indicating where an action or navigation path leads.
 - **HUD (Heads-Up Display)** — In-play information overlay.
 - **Diegetic UI** — Interface presented within the game world.
 - **Responsive Layout** — Adapts interface to display dimensions.

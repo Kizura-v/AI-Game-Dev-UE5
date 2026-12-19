@@ -64,3 +64,10 @@ These are starting points, not verified studies. Record exact version, page, tes
 
 ## Deliverable documentation
 Record goal, inputs, outputs, dependencies, alternatives, implementation steps, source/license, acceptance tests, observed results and unresolved limitations. Distinguish observed, inferred and untested claims. Preserve editable sources and superseded decisions.
+
+
+## Additional reference concepts
+- **Perceived Latency** — Delay as experienced by a user rather than measured processing time.
+- **Optimistic UI (User Interface)** — Shows an expected result before confirmation and corrects it if rejected.
+- **Progressive Disclosure** — Reveals advanced information or controls only when relevant.
+- **Information Scent** — Visual or textual cues indicating where an action or navigation path leads.
