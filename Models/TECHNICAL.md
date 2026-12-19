@@ -159,3 +159,102 @@ These are starting points, not verified studies. Record exact version, page, tes
 
 ## Deliverable documentation
 Record goal, inputs, outputs, dependencies, alternatives, implementation steps, source/license, acceptance tests, observed results and unresolved limitations. Distinguish observed, inferred and untested claims. Preserve editable sources and superseded decisions.
+
+
+## Component-first blueprinting
+
+### Terminology
+- **Assembly hierarchy** — Parent-child organization of parts.
+- **Interface contract** — Dimensions, axes, attachment and clearance rules.
+- **Exploded view** — Separated parts showing assembly order.
+- **Datum** — Reference plane or point for measurement.
+- **Tolerance** — Permitted dimensional variation.
+- **Bill of materials (BOM)** — Inventory of assembly components.
+- **Parametric modeling** — Geometry controlled by editable parameters.
+- **Bespoke mesh** — Unique geometry not intended for interchangeable assembly.
+
+### Technical workflow
+Research orthographic views, sections, real mechanisms and scale. Establish datum, component inventory, visible and functional internals, pivots, sockets, joint travel and material boundaries. Block out the whole silhouette before detailing components. Assemble and inspect clearances, then refine. Preserve editable parts even when exporting a merged runtime mesh. Choose modularity for reuse, customization, damage or construction; choose continuous bespoke geometry for unique silhouettes, organic continuity or reduced runtime overhead. Hybrid assets are often appropriate.
+
+### Verification
+Check assembly order, fit, interference throughout movement, consistent units, naming, snap compatibility and export reproducibility.
+
+## Anatomy and character construction
+
+### Terminology
+- **Anatomical landmarks** — Recognizable skeletal or surface reference points.
+- **Proportion** — Relative dimensions of body regions.
+- **Muscle origin and insertion** — Attachment points governing muscle action.
+- **Primary forms** — Large volumes defining silhouette.
+- **Edge loops** — Connected mesh edges supporting deformation.
+- **Bind pose** — Reference pose used for skinning.
+- **Corrective morph** — Shape adjustment compensating for deformation.
+- **Welding** — Joining coincident mesh vertices.
+- **Remeshing** — Rebuilding surface connectivity.
+
+### Technical workflow
+Study skeleton, joints, muscle masses, fat and skin. Establish whole-body proportions and gesture, then sculpt head, torso, pelvis, limbs, hands and feet as manageable components. Assemble in a shared coordinate system, correct proportions and transitions, then weld or remesh organic seams where continuous skin is required. Retopologize for deformation, unwrap, rig and weight. Keep eyes, teeth, hair, clothing and interchangeable equipment separate where useful. For modular characters use compatible skeletons, seam topology and skin weights; do not assume separate body meshes are always best for runtime.
+
+### Verification
+Test silhouette from multiple angles, joint bends, extreme poses, facial expressions, seam visibility, clipping, skin weights and material continuity.
+
+## Creature and ecology modeling
+
+### Terminology
+- **Comparative anatomy** — Study of structural differences across species.
+- **Quadruped** — Four-limbed locomotor.
+- **Digitigrade** — Locomotion supported on digits.
+- **Plantigrade** — Locomotion supported on the sole.
+- **Branch hierarchy** — Parent-child arrangement of plant branches.
+- **Phyllotaxis** — Arrangement of leaves around a stem.
+- **Allometry** — Changes in proportions with organism size.
+- **Growth stages** — Distinct developmental forms.
+- **Foliage cards** — Textured polygons representing leaves or clusters.
+
+### Technical workflow
+Research species, habitat, skeleton or plant morphology, locomotion and growth. Build creatures from body masses, limbs, jaw, tail, wings or other appendages; adapt joints to actual anatomy rather than forcing humanoid rigs. Build trees from trunk, branch hierarchy, twigs and foliage clusters; grasses from blade or clump variants; fungi from cap and stem where applicable; rocks from geological fracture and erosion references. Produce age, seasonal and damage variants as required. Coordinate biome rules with World, not duplicate placement logic.
+
+### Verification
+Check species silhouette, scale, attachment, deformation, wind response, masked material overdraw, collision and distance representations.
+
+## Architecture and manufactured objects
+
+### Terminology
+- **Modular kit** — Interchangeable building components.
+- **Grid snapping** — Alignment to fixed spatial increments.
+- **Structural bay** — Repeated interval between supports.
+- **Opening module** — Wall section accommodating a door or window.
+- **Hard-surface modeling** — Modeling manufactured rigid forms.
+- **Articulation** — Movement between connected parts.
+- **Service clearance** — Space needed for access or motion.
+
+### Technical workflow
+Use plans, elevations, sections and exploded diagrams. Define foundation, floor, wall, corner, opening, roof, stairs, trim and structural modules; coordinate grid, wall thickness, pivots and material transitions. For machinery and vehicles identify chassis, panels, hinges, suspension, wheels, controls and functional mechanisms. Model internal components only when visible, simulated, repairable or needed for assembly. Keep moving or replaceable parts independent; merge static assemblies when justified by profiling.
+
+### Verification
+Test kit permutations, corners, roof joins, door swing, stair traversal, collision, light leaks, mechanical clearance and material continuity.
+
+## Physics-ready assets and ragdolls
+
+### Terminology
+- **Rigid body** — Non-deforming simulated object.
+- **Soft body** — Deformable simulated object.
+- **Physics Asset** — Unreal asset defining skeletal collision bodies and constraints.
+- **Constraint** — Rule limiting relative motion.
+- **Joint limit** — Allowed angular or linear movement.
+- **Center of mass** — Effective balance point of a body.
+- **Inertia tensor** — Resistance to rotational acceleration.
+- **Convex hull** — Convex collision approximation.
+- **CCD (Continuous Collision Detection)** — Collision method reducing tunneling.
+- **Ragdoll** — Articulated rigid-body simulation of a skeleton.
+- **Physical animation** — Physics bodies driven toward animation poses.
+- **Self-collision** — Collision between parts of the same asset.
+- **Geometry Collection** — Unreal asset representing clustered fracture pieces.
+
+### Technical workflow
+Define collision and simulation intent during blueprinting. Use simplified collision shapes, sensible mass distribution and local joint axes. In UE5 (Unreal Engine 5), configure Chaos rigid bodies and skeletal Physics Assets; align bodies to bones, set joint limits and collision exclusions, test ragdoll transitions and recovery with Animation and Gameplay. Use cloth or deformable simulation only where justified. For destructible assets author fracture boundaries and intact-to-broken state contracts; use Geometry Collections where appropriate. Keep visual mesh, collision and simulation representation distinct.
+
+### Verification
+Test falls, contacts, extreme poses, constraint stability, tunneling, sleeping, collision filtering, recovery, performance and network authority where applicable.
+
+[Modeling reference library](REFERENCES.md)

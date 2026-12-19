@@ -678,3 +678,59 @@ See [genre taxonomy](Genres/README.md) and [system library](Systems/README.md) f
 - **CardGames** — Deck, hand, draw, discard, mulligan, stack, trigger, priority.
 - **Platforming** — Jump arc, moving platform, checkpoint, hazard, collectible.
 - **Social** — Party, guild, presence, chat, moderation, block, report.
+
+
+## Component-first modeling and asset engineering
+### Component-first blueprinting
+- **Assembly hierarchy** — Parent-child organization of parts.
+- **Interface contract** — Dimensions, axes, attachment and clearance rules.
+- **Exploded view** — Separated parts showing assembly order.
+- **Datum** — Reference plane or point for measurement.
+- **Tolerance** — Permitted dimensional variation.
+- **Bill of materials (BOM)** — Inventory of assembly components.
+- **Parametric modeling** — Geometry controlled by editable parameters.
+- **Bespoke mesh** — Unique geometry not intended for interchangeable assembly.
+
+### Anatomy and character construction
+- **Anatomical landmarks** — Recognizable skeletal or surface reference points.
+- **Proportion** — Relative dimensions of body regions.
+- **Muscle origin and insertion** — Attachment points governing muscle action.
+- **Primary forms** — Large volumes defining silhouette.
+- **Edge loops** — Connected mesh edges supporting deformation.
+- **Bind pose** — Reference pose used for skinning.
+- **Corrective morph** — Shape adjustment compensating for deformation.
+- **Welding** — Joining coincident mesh vertices.
+- **Remeshing** — Rebuilding surface connectivity.
+
+### Creature and ecology modeling
+- **Comparative anatomy** — Study of structural differences across species.
+- **Quadruped** — Four-limbed locomotor.
+- **Digitigrade** — Locomotion supported on digits.
+- **Plantigrade** — Locomotion supported on the sole.
+- **Branch hierarchy** — Parent-child arrangement of plant branches.
+- **Phyllotaxis** — Arrangement of leaves around a stem.
+- **Allometry** — Changes in proportions with organism size.
+- **Growth stages** — Distinct developmental forms.
+- **Foliage cards** — Textured polygons representing leaves or clusters.
+
+### Architecture and manufactured objects
+- **Modular kit** — Interchangeable building components.
+- **Grid snapping** — Alignment to fixed spatial increments.
+- **Structural bay** — Repeated interval between supports.
+- **Opening module** — Wall section accommodating a door or window.
+- **Hard-surface modeling** — Modeling manufactured rigid forms.
+- **Articulation** — Movement between connected parts.
+- **Service clearance** — Space needed for access or motion.
+
+### Physics-ready assets and ragdolls
+- **Rigid body** — Non-deforming simulated object.
+- **Soft body** — Deformable simulated object.
+- **Physics Asset** — Unreal asset defining skeletal collision bodies and constraints.
+- **Joint limit** — Allowed angular or linear movement.
+- **Center of mass** — Effective balance point of a body.
+- **Inertia tensor** — Resistance to rotational acceleration.
+- **Convex hull** — Convex collision approximation.
+- **CCD (Continuous Collision Detection)** — Collision method reducing tunneling.
+- **Physical animation** — Physics bodies driven toward animation poses.
+- **Self-collision** — Collision between parts of the same asset.
+- **Geometry Collection** — Unreal asset representing clustered fracture pieces.

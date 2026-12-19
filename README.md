@@ -9,7 +9,7 @@ Canonical cross-project library of specialist agent training, research, technica
 - [Management](Management/README.md): Overseer, scheduling, model routing, QA (Quality Assurance) and provenance.
 - [Art](Art/README.md): visual fundamentals, 16 styles, PBR (Physically Based Rendering) textures, pipeline, readability and technical budgets.
 - [World](World/README.md): terrain, geology, ecology, resources, settlements.
-- [Models](Models/README.md): architecture, mechanical design, hard surface, characters, vehicles.
+- [Models](Models/README.md): component-first blueprinting, anatomy, creatures, ecology, architecture, modular/bespoke assets, vehicles and physics-ready modeling.
 - [Animation](Animation/README.md): rigs, animation, IK (Inverse Kinematics), locomotion and machine motion.
 - [Gameplay](Gameplay/README.md): interaction, combat and quests.
 - [Factory](Factory/README.md): optional automation and production systems.

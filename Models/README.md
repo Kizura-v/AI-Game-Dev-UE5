@@ -1,7 +1,7 @@
 # Models — specialist foundation
 
 ## Scope
-Architecture and modular construction; industrial machines and mech mechanisms; hard-surface props, characters, creatures and vehicles.
+Human and comparative anatomy; characters, creatures, plants, fungi, rocks and ecological assets; architecture, modular and bespoke construction; industrial machinery, vehicles, props, components, collision and physics-ready assets.
 
 ## Concepts and blueprint method
 Learn the field's terminology and distinguish **purpose, visible result, underlying components, interfaces and production output**. Begin with firsthand references and measured plans where relevant; build front/side/top views or equivalent functional diagrams, identify component hierarchy, movement, snap and collision constraints. Determine which internals are visible or gameplay-functional before modeling. Choose final quality/material and integration constraints before mass authoring. Separate source assets from engine imports.
@@ -28,3 +28,8 @@ Measured plan/elevation/section, exploded component manifest, realistic visible 
 
 ## Technical handbook
 [Terminology, implementation workflows, failure modes and documentation](TECHNICAL.md).
+
+## Component-first production standard
+Blueprint the complete asset, establish proportions and interfaces, author manageable parts, assemble, refine and validate. Preserve editable components; weld or remesh continuous organic surfaces and choose modular runtime meshes only when requirements justify them. Coordinate rigging and ragdoll with Animation, placement with World, and simulation with Technical and Gameplay.
+
+[Anatomy, ecology, architecture and engineering reference library](REFERENCES.md)
