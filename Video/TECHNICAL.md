@@ -123,3 +123,10 @@ These are starting points, not verified studies. Record exact version, page, tes
 
 ## Deliverable documentation
 Record goal, inputs, outputs, dependencies, alternatives, implementation steps, source/license, acceptance tests, observed results and unresolved limitations. Distinguish observed, inferred and untested claims. Preserve editable sources and superseded decisions.
+
+
+## Cinematography and cinematic delivery
+- [Camera design, angles, lenses and movement](Camera.md)
+- [Cinematic production, capture and runtime playback](Cinematics.md)
+
+Prefer captured in-engine video for invariant noninteractive sequences when appropriate; retain real-time and hybrid options for dynamic content.

@@ -28,3 +28,10 @@ Storyboard, shot list, frame/aspect target, camera track, timing/motion contract
 
 ## Technical handbook
 [Terminology, implementation workflows, failure modes and documentation](TECHNICAL.md).
+
+
+## Cinematography and cinematic delivery
+- [Camera design, angles, lenses and movement](Camera.md)
+- [Cinematic production, capture and runtime playback](Cinematics.md)
+
+Prefer captured in-engine video for invariant noninteractive sequences when appropriate; retain real-time and hybrid options for dynamic content.

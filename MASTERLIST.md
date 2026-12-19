@@ -752,3 +752,17 @@ See [genre taxonomy](Genres/README.md) and [system library](Systems/README.md) f
 - **Graceful degradation** — preserving essential behavior under overload.
 
 See [Performance](Technical/Performance.md), [World streaming](Technical/WorldStreaming.md), [Networking capacity](Technical/NetworkingCapacity.md) and [Simulation scaling](Technical/SimulationScaling.md).
+
+
+## Cinematography and cinematic delivery
+- **Pre-rendered in-engine cinematic** — engine-authored scene captured to video for playback.
+- **Real-time cinematic** — authored scene rendered during gameplay.
+- **Animatic** — timed storyboard preview.
+- **Shot list** — planned shots with framing, timing and intent.
+- **Dolly** — camera translation toward or away from subject.
+- **Rack focus** — shift focus between subjects.
+- **Screen direction** — consistent apparent direction across shots.
+- **Movie Render Queue (MRQ)** — Unreal cinematic rendering workflow.
+- **Media Framework** — Unreal media playback facilities.
+
+See [camera terminology](Video/Camera.md) and [cinematic delivery](Video/Cinematics.md).
