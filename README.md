@@ -15,7 +15,7 @@ Canonical cross-project library of specialist agent training, research, technica
 - [Factory](Factory/README.md): optional automation and production systems.
 - [AI](AI/README.md): in-game AI and navigation.
 - [Technical](Technical/README.md): persistence, multiplayer, performance, testing and tools.
-- [UI](UI/README.md): menus, HUD (Heads-Up Display), accessibility and player feedback.
+- [UI/UX](UI/README.md): User Interface (UI), User Experience (UX), player research, interaction design, menus, accessibility and onboarding.
 - [Audio](Audio/README.md): Music, SFX (Sound Effects), Voices, Ambience and implementation.
 - [Video](Video/README.md): Cutscenes, Trailers, Cinematics and Cameras.
 - [Pictures](Pictures/README.md): References, Icons, Screenshots, Concepts and licensing.
@@ -34,7 +34,7 @@ Read [Overseer-AI.md](Overseer-AI.md) for the orchestration configuration, then 
 - [Factory](Factory/TECHNICAL.md)
 - [AI](AI/TECHNICAL.md)
 - [Technical](Technical/TECHNICAL.md)
-- [UI](UI/TECHNICAL.md)
+- [UI/UX](UI/TECHNICAL.md)
 - [Audio](Audio/TECHNICAL.md)
 - [Video](Video/TECHNICAL.md)
 - [Pictures](Pictures/TECHNICAL.md)

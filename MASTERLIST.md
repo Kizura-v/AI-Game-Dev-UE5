@@ -501,7 +501,7 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Snapshot** — Captured state at a particular time.
 - **Idempotency** — Repeating an operation does not duplicate its effect.
 
-## UI (User Interface) & Accessibility
+## UI (User Interface) / UX (User Experience) & Accessibility
 - **Perceived Latency** — Delay as experienced by a user rather than measured processing time.
 - **Optimistic UI (User Interface)** — Shows an expected result before confirmation and corrects it if rejected.
 - **Progressive Disclosure** — Reveals advanced information or controls only when relevant.
@@ -516,6 +516,60 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Screen Reader Support** — Exposes interface semantics to assistive technology.
 - **Localization** — Adapts content to languages and regions.
 - **Internationalization** — Designs systems to support localization.
+
+
+### Experience design and research
+- **Player Journey** — Sequence of player goals, actions, emotions and friction across a session.
+- **User Flow** — Paths and decisions needed to complete a task.
+- **Information Architecture** — Organization and labeling of information and navigation.
+- **Mental Model** — Player expectations about how a system works.
+- **Cognitive Load** — Mental effort required to understand or operate a system.
+- **Discoverability** — Ease of finding available actions.
+- **Signifier** — Perceptible cue communicating an available action.
+- **Usability Testing** — Observing representative players completing tasks without coaching.
+- **Heuristic Evaluation** — Review against established usability principles.
+- **Think-Aloud Protocol** — Participants verbalize their reasoning during a test.
+- **Friction** — Unnecessary effort or delay obstructing a goal.
+- **FTUE (First-Time User Experience)** — Initial experience introducing controls, goals and systems.
+- **Onboarding** — Progressive teaching of game mechanics through contextual practice.
+
+### Interaction and feedback
+- **Interaction Design** — Defines actions, responses, transitions and error recovery.
+- **Feedback Loop** — Communicates action outcomes and subsequent opportunities.
+- **Microinteraction** — Small interaction with a clear trigger, response and state.
+- **Mapping** — Relationship between a control and its effect.
+- **Error Prevention** — Constraints or cues that prevent invalid actions.
+- **Error Recovery** — Clear route to correct or undo a mistake.
+- **Empty State** — Useful presentation when no content exists.
+- **Loading State** — Communicates pending work and available actions.
+- **Input Modality** — Method of interaction such as touch, controller or keyboard.
+- **Focus Restoration** — Returns focus to a meaningful control after closing or rebuilding a view.
+- **Input Glyph** — Symbol representing the currently bound input.
+
+### Visual interface and accessibility
+- **Visual Hierarchy** — Relative prominence of information through size, contrast and position.
+- **Design System** — Reusable components, tokens and interaction rules.
+- **Design Token** — Named reusable visual value such as spacing or color.
+- **Wireframe** — Low-detail representation of layout and structure.
+- **Interactive Prototype** — Testable representation of navigation and behavior.
+- **DPI (Dots Per Inch) Scaling** — Adjusts interface scale for display density or configured viewport rules.
+- **Text Scaling** — Allows readable text size without clipping or loss of function.
+- **Reduced Motion** — Alternative presentation limiting potentially uncomfortable motion.
+- **Subtitle and Caption Design** — Readable speech and relevant sound descriptions.
+- **Accessible Focus Indicator** — Visible indication of the currently selected control.
+- **Fitts's Law** — Target acquisition time depends on target size and distance.
+- **Hick–Hyman Law** — Decision time generally increases with choice uncertainty.
+
+### Unreal Engine interface architecture
+- **UMG (Unreal Motion Graphics)** — Unreal Engine widget authoring framework.
+- **Slate** — Unreal Engine native C++ interface framework.
+- **Common UI (Common User Interface)** — Unreal plugin for layered interfaces and cross-platform input routing.
+- **MVVM (Model–View–ViewModel)** — Separates presentation state and commands from views and domain logic.
+- **Enhanced Input** — Unreal input actions, mapping contexts, modifiers and triggers.
+- **Widget Lifecycle** — Creation, activation, deactivation and destruction of interface components.
+- **Invalidation** — Caches widget work until relevant properties change.
+- **List Virtualization** — Creates visible list entries rather than every item at once.
+- **Input Routing** — Determines which active interface or gameplay layer receives input.
 
 ## Production & QA (Quality Assurance)
 - **Vertical Slice** — Representative end-to-end segment at target quality.

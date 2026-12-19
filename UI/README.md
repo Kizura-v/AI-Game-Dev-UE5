@@ -1,7 +1,7 @@
-# UI (User Interface) — specialist foundation
+# UI (User Interface) / UX (User Experience) — specialist foundation
 
 ## Scope
-Input systems, menus, HUD (Heads-Up Display), inventory, navigation, status displays, accessibility and player onboarding.
+Own player-facing interface and experience design: player journeys, usability research, information architecture, interaction flows, input systems, menus, HUD (Heads-Up Display), inventory, navigation, status displays, accessibility and onboarding. UX covers the whole player experience; collaborate with Gameplay, Art, Audio and Technical rather than treating UX as widget styling.
 
 ## Concepts and blueprint method
 Learn the field's terminology and distinguish **purpose, visible result, underlying components, interfaces and production output**. Begin with firsthand references and measured plans where relevant; build front/side/top views or equivalent functional diagrams, identify component hierarchy, movement, snap and collision constraints. Determine which internals are visible or gameplay-functional before modeling. Choose final quality/material and integration constraints before mass authoring. Separate source assets from engine imports.
@@ -28,3 +28,6 @@ Information hierarchy, action/focus graph, real view-model bindings, contrast/re
 
 ## Technical handbook
 [Terminology, implementation workflows, failure modes and documentation](TECHNICAL.md).
+
+## Production workflow
+Research player goals → map journeys and task flows → define information hierarchy → wireframe → prototype → usability test → implement reusable widgets and authoritative state bindings → accessibility and regression review. Deliver journey maps, flow diagrams, component specifications, input/focus matrix, research evidence and prioritized usability findings.
