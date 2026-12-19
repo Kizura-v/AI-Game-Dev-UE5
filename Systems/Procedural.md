@@ -24,3 +24,19 @@ Test many seeds, unreachable areas, streaming and generation cost.
 
 ## Scalability and capacity
 See [WorldStreaming](../Technical/WorldStreaming.md) and [performance budgets](../Technical/Performance.md). Define design variables and measured workload limits before production.
+
+
+## Core mechanic and design variation
+Generate content from rules.
+
+| Variable | Alternatives |
+|---|---|
+| Timing | offline, startup, streaming |
+| Seed | fixed, random, shared |
+| Method | noise, grammar, constraints, simulation |
+| Scope | terrain, quests, loot, layouts |
+| Authorship | pure procedural, hybrid |
+| Persistence | seed, delta, snapshot |
+
+## Implementation implications and verification
+Version generators and stable IDs; validate connectivity, reproducibility and bounded work.

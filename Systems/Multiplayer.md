@@ -24,3 +24,20 @@ Test loss, latency, reconnect, cheating boundaries and host departure.
 
 ## Scalability and capacity
 See [NetworkingCapacity](../Technical/NetworkingCapacity.md) and [performance budgets](../Technical/Performance.md). Define design variables and measured workload limits before production.
+
+
+## Core mechanic and design variation
+Coordinate shared play.
+
+| Variable | Alternatives |
+|---|---|
+| Hosting | listen, dedicated, peer |
+| Session | match, persistent, instanced |
+| Authority | server, distributed |
+| Replication | snapshot, delta, events |
+| Interest | distance, team, ownership |
+| Progression | shared, personal |
+| Join | drop-in, lobby, reconnect |
+
+## Implementation implications and verification
+See Technical/NetworkingCapacity.md; test clustering, loss and reconnect.

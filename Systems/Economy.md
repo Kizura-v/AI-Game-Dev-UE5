@@ -14,3 +14,19 @@ Test conservation, exploits, negative balances and bottlenecks.
 
 ## References
 [UE5 documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/) · [Master terminology](../MASTERLIST.md) · [Genre taxonomy](../Genres/README.md). Procedures are design guidance, not runtime-tested implementations.
+
+
+## Core mechanic and design variation
+Allocate scarce resources through exchange.
+
+| Variable | Alternatives |
+|---|---|
+| Prices | fixed, dynamic, negotiated |
+| Currency | single, multiple, barter |
+| Markets | NPC (Non-Player Character), player, auction |
+| Supply | finite, renewable, generated |
+| Sinks | tax, upkeep, crafting, decay |
+| Ownership | personal, faction, shared |
+
+## Implementation implications and verification
+Use atomic transactions, conservation and audit records; test inflation, exploits and concurrent purchases.

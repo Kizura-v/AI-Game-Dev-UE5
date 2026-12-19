@@ -14,3 +14,19 @@ Test missing localization, unavailable choices and save/resume.
 
 ## References
 [UE5 documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/) · [Master terminology](../MASTERLIST.md) · [Genre taxonomy](../Genres/README.md). Procedures are design guidance, not runtime-tested implementations.
+
+
+## Core mechanic and design variation
+Exchange narrative information and choices.
+
+| Variable | Alternatives |
+|---|---|
+| Presentation | text, voiced, cinematic, ambient |
+| Structure | linear, branching, hub |
+| Conditions | skills, reputation, items, flags |
+| Timing | paused, live, timed |
+| Choices | explicit, hidden, free text |
+| Consequences | local, persistent, delayed |
+
+## Implementation implications and verification
+Separate dialogue graph, conditions, effects and localization; validate branches and interruption.

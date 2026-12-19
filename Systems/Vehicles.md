@@ -21,3 +21,20 @@ Test braking, slopes, collisions, network correction and frame-rate sensitivity.
 
 ## References
 [UE5 documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/) · [Master terminology](../MASTERLIST.md) · [Genre taxonomy](../Genres/README.md). Procedures are design guidance, not runtime-tested implementations.
+
+
+## Core mechanic and design variation
+Enable transport or vehicle operation.
+
+| Variable | Alternatives |
+|---|---|
+| Control | arcade, simulation, hybrid |
+| Locomotion | wheels, tracks, legs, flight, water |
+| Construction | fixed, modular, procedural |
+| Energy | fuel, battery, unlimited |
+| Damage | health, components, deformation |
+| Crew | single, multi-seat, autonomous |
+| Camera | cockpit, chase, orbit |
+
+## Implementation implications and verification
+Separate vehicle state, control, physics and visual components; test occupancy and authority.

@@ -60,3 +60,6 @@ Focal length and sensor size determine field of view; camera position determines
 
 ## Editing and visual storytelling
 Storyboard, shot list, blocking, animatic, continuity, match cut, jump cut, montage, cross-cutting, J-cut (next audio precedes image), L-cut (previous audio continues), dissolve, fade, pacing and motivated cuts. Record shot ID, intent, duration, lens, transform, focus, action, dialogue, lighting, dependencies and acceptance criteria. Review geography, eyelines, action continuity and audio sync.
+
+
+For interactive camera architecture, mode variables and acceptance tests see [Camera systems](../Systems/Camera.md).

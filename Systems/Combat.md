@@ -23,3 +23,20 @@ Test interruption, duplicate hits, latency, stamina and invulnerability boundari
 
 ## References
 [UE5 documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/) · [Master terminology](../MASTERLIST.md) · [Genre taxonomy](../Genres/README.md). Procedures are design guidance, not runtime-tested implementations.
+
+
+## Core mechanic and design variation
+Resolve hostile interactions.
+
+| Variable | Alternatives |
+|---|---|
+| Timing | real-time, turn-based, simultaneous, pause-and-plan |
+| Targeting | manual, lock-on, tab, area |
+| Resolution | hitscan, projectile, overlap, statistical |
+| Defense | block, dodge, parry, armor |
+| Damage | health, limbs, shields, stagger |
+| Friendly fire | none, partial, full |
+| Resources | stamina, ammo, cooldown, action points |
+
+## Implementation implications and verification
+Separate attack intent, hit resolution and presentation; test latency, simultaneous hits and interruption.

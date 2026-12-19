@@ -766,3 +766,13 @@ See [Performance](Technical/Performance.md), [World streaming](Technical/WorldSt
 - **Media Framework** — Unreal media playback facilities.
 
 See [camera terminology](Video/Camera.md) and [cinematic delivery](Video/Cinematics.md).
+
+
+## Gameplay camera systems
+- **Camera-relative movement** — movement axes derived from camera orientation.
+- **Dead zone** — region where target movement does not move the camera.
+- **Camera boom** — offset arm connecting camera to target.
+- **Parallax** — apparent relative displacement from different viewpoints.
+- **Cursor-centered zoom** — zoom maintaining the world point under cursor.
+- **Fog of war** — visibility restriction based on gameplay knowledge.
+See [Camera systems](Systems/Camera.md).

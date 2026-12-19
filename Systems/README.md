@@ -32,3 +32,5 @@ Select only systems required by the game design. Genre guides compose these modu
 
 ## System design standard
 Every system must describe its core mechanic, terminology, independent design variables and alternatives, reference examples (with version and evidence status), trade-offs, dependencies, technical architecture, production contract and verification. Do not prescribe a genre's usual implementation as the only option. Select combinations against player goals, accessibility, performance and scope; record selected and rejected alternatives before implementation. Separate authoring, presentation and authoritative runtime rules. Reuse shared inventory, transactions, persistence and input contracts. Existing short system pages are baseline entries awaiting detailed variation analysis.
+
+- [Camera systems](Camera.md)

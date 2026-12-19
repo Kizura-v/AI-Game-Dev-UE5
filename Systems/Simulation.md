@@ -18,3 +18,19 @@ Test time scaling, stability, reproducibility and large populations.
 
 ## Scalability and capacity
 See [SimulationScaling](../Technical/SimulationScaling.md) and [performance budgets](../Technical/Performance.md). Define design variables and measured workload limits before production.
+
+
+## Core mechanic and design variation
+Advance world state over time.
+
+| Variable | Alternatives |
+|---|---|
+| Time | fixed, variable, event-driven |
+| Representation | actor, data, aggregate |
+| Scope | local, global, offline |
+| Fidelity | full, reduced, abstract |
+| Determinism | required, approximate |
+| Scheduling | continuous, staggered, catch-up |
+
+## Implementation implications and verification
+See Technical/SimulationScaling.md; test conservation and tier transitions.

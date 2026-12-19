@@ -14,3 +14,19 @@ Test slopes, ledges, transitions, input latency and network prediction.
 
 ## References
 [UE5 documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/) · [Master terminology](../MASTERLIST.md) · [Genre taxonomy](../Genres/README.md). Procedures are design guidance, not runtime-tested implementations.
+
+
+## Core mechanic and design variation
+Move entities through the world.
+
+| Variable | Alternatives |
+|---|---|
+| Control | direct, click-to-move, grid, waypoint |
+| Dynamics | kinematic, physics, hybrid |
+| Speed | fixed, acceleration, momentum |
+| Traversal | jump, climb, swim, fly, grapple |
+| Constraints | stamina, terrain, encumbrance |
+| Orientation | camera, movement, aim, independent |
+
+## Implementation implications and verification
+Define collision, input mapping, movement authority and prediction; test slopes, steps and transitions.
