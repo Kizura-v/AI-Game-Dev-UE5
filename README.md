@@ -1,2 +1,43 @@
-# AI-Game-Dev-UE5
-AI References, Terminology, technical breakdown &amp; agent orchestration for UE5 games. 
+# AI Game Development — Unreal Engine 5
+
+Canonical cross-project library of specialist agent training, research, technical references and licensed source links. Project-specific locked decisions and runtime code remain in the game repository.
+
+## Shared terminology
+[Game Development Terminology Masterlist](MASTERLIST.md) — concise cross-disciplinary definitions for developers and specialist agents. Consult it when writing briefs, design contracts and reviews; extend it when new terminology is needed. Terms are not mandatory features.
+
+## Categories
+- [Management](Management/README.md): Overseer, scheduling, model routing, QA and provenance.
+- [Art](Art/README.md): visual fundamentals, 16 styles, PBR textures, pipeline, readability and technical budgets.
+- [World](World/README.md): terrain, geology, ecology, resources, settlements.
+- [Models](Models/README.md): architecture, mechanical design, hard surface, characters, vehicles.
+- [Animation](Animation/README.md): rigs, animation, IK, locomotion and machine motion.
+- [Gameplay](Gameplay/README.md): interaction, combat and quests.
+- [Factory](Factory/README.md): optional automation and production systems.
+- [AI](AI/README.md): in-game AI and navigation.
+- [Technical](Technical/README.md): persistence, multiplayer, performance, testing and tools.
+- [UI](UI/README.md): menus, HUD, accessibility and player feedback.
+- [Audio](Audio/README.md): Music, SFX, Voices, Ambience and implementation.
+- [Video](Video/README.md): Cutscenes, Trailers, Cinematics and Cameras.
+- [Pictures](Pictures/README.md): References, Icons, Screenshots, Concepts and licensing.
+
+Every guide should define fundamentals for beginners and include a component blueprint, technical terms, interfaces/dependencies, reference sources, production method, failure modes and acceptance evidence. Study and licensing status must be explicit. Linked sources are not proof they were studied.
+
+## Getting started
+Read [Overseer-AI.md](Overseer-AI.md) for the orchestration configuration, then select the relevant specialist guides. Pin the installed UE5 version, target platforms, project architecture and available AI tools before implementation. These guides are reference material, not a runnable game or an agent runtime. Engine-independent principles remain useful; validate engine-specific features against the installed version.
+
+## Specialist technical handbooks
+- [Art](Art/TECHNICAL.md)
+- [Models](Models/TECHNICAL.md)
+- [World](World/TECHNICAL.md)
+- [Animation](Animation/TECHNICAL.md)
+- [Gameplay](Gameplay/TECHNICAL.md)
+- [Factory](Factory/TECHNICAL.md)
+- [AI](AI/TECHNICAL.md)
+- [Technical](Technical/TECHNICAL.md)
+- [UI](UI/TECHNICAL.md)
+- [Audio](Audio/TECHNICAL.md)
+- [Video](Video/TECHNICAL.md)
+- [Pictures](Pictures/TECHNICAL.md)
+- [Management](Management/TECHNICAL.md)
+
+Factory and AI are independent specialist categories; Gameplay remains the cross-system design reference. MASTERLIST.md remains the canonical shared vocabulary; handbook terminology snapshots must be reconciled when definitions change. All handbooks are project-independent.
