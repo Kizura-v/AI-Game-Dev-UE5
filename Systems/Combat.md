@@ -21,6 +21,12 @@ Specify rules, state ownership, data schemas, inputs, outputs, failure states, p
 ## Verification
 Test interruption, duplicate hits, latency, stamina and invulnerability boundaries.
 
+## Survivor-like and horde combat application
+
+Build pressure through distinct enemy roles and encounter composition, not only increasing enemy health. Each role needs a readable cue, a primary threat and a fair counter. Introduce roles separately before mixing them; limit overlapping high-damage telegraphs so the player can still identify a safe response. Keep boss tells legible with crowd effects present.
+
+For a reusable role and encounter pattern, see [Survivor-like / Horde-survival action roguelite](../Genres/Survivors-like.md).
+
 ## References
 [UE5 documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/) · [Master terminology](../MASTERLIST.md) · [Genre taxonomy](../Genres/README.md). Procedures are design guidance, not runtime-tested implementations.
 
