@@ -61,7 +61,7 @@ Introduce roles separately, then combine familiar ones. Keep simultaneous high-d
 
 ## Third-person melee and vertical enemy access
 
-In a 3D game with melee-only characters, flying enemies should create approach and swarm pressure rather than stay out of reach and fire projectiles. Make every flying attack close-range: the enemy approaches, dives or lands into a clearly telegraphed melee window, then exposes a counter or recovery window. Do not combine ranged fire with flight while the enemy remains outside melee reach. A boss may use a grounded ranged phase, but its airborne attacks must still commit into melee reach.
+In a 3D game with melee-only characters, flying enemies should create approach and swarm pressure rather than stay out of reach and fire projectiles. Every attack made while airborne is melee-only: the enemy approaches, dives or lands into a clearly telegraphed melee window, then exposes a counter or recovery window. Flying enemies do not use ranged attacks. A boss with ranged attacks must land or enter a grounded phase before firing.
 
 Validate encounter recipes with the most reach-limited melee character. Check attack reach, height, approach path, lock-on or targeting behavior, collision, camera framing and boss recovery windows. A safe-looking ground lane is not sufficient if the threat cannot be reached or answered.
 
