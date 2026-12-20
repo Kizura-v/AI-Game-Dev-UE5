@@ -7,6 +7,7 @@ Canonical cross-project library of specialist agent training, research, technica
 
 ## Categories
 - [Management](Management/README.md): Overseer, scheduling, model routing, QA (Quality Assurance) and provenance.
+- [Production](Production/README.md): GDD (Game Design Document), product scope, release gates, publishing, multiplayer shipping and post-launch updates.
 - [Art](Art/README.md): visual fundamentals, 16 styles, PBR (Physically Based Rendering) textures, pipeline, readability and technical budgets.
 - [World](World/README.md): terrain, geology, ecology, resources, settlements.
 - [Models](Models/README.md): component-first blueprinting, anatomy, creatures, ecology, architecture, modular/bespoke assets, vehicles and physics-ready modeling.
@@ -23,7 +24,7 @@ Canonical cross-project library of specialist agent training, research, technica
 Every guide should define fundamentals for beginners and include a component blueprint, technical terms, interfaces/dependencies, reference sources, production method, failure modes and acceptance evidence. Study and licensing status must be explicit. Linked sources are not proof they were studied.
 
 ## Getting started
-Read [Overseer-AI.md](Overseer-AI.md) for the orchestration configuration, then select the relevant specialist guides. Pin the installed UE5 (Unreal Engine 5) version, target platforms, project architecture and available AI tools before implementation. These guides are reference material, not a runnable game or an agent runtime. Engine-independent principles remain useful; validate engine-specific features against the installed version.
+Read [Overseer-AI.md](Overseer-AI.md) for the orchestration configuration, then select the relevant specialist guides. For product definition through launch and post-launch support, start with [Production](Production/README.md). Pin the installed UE5 (Unreal Engine 5) version, target platforms, project architecture and available AI tools before implementation. These guides are reference material, not a runnable game or an agent runtime. Engine-independent principles remain useful; validate engine-specific features against the installed version.
 
 ## Specialist technical handbooks
 - [Art](Art/TECHNICAL.md)
