@@ -584,6 +584,12 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Asset Pipeline** — Process from source assets to runtime-ready content.
 - **Technical Debt** — Future cost caused by current implementation compromises.
 - **Definition of Done** — Shared completion and verification standard.
+- **GDD (Game Design Document)** — Living, linked design contract for a product's experience, rules, scope and evidence.
+- **Release Candidate** — Packaged build believed ready for release after final checks.
+- **Hotfix** — Urgent update for a high-impact defect or security issue.
+- **Patch Pipeline** — Repeatable build, test, promotion, deployment and monitoring process for updates.
+- **Content Reserve** — Completed, tested post-launch content held for a planned future update.
+- **Staged Rollout** — Gradual distribution of an update to a subset of users before wider release.
 
 ## Reference starting points
 - [Unreal Engine documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/)
