@@ -31,6 +31,8 @@ Test blocked routes, competing goals, agent crowds and bounded decision cost.
 
 A wave or encounter director should control composition, timing and milestone transitions; individual enemy AI should control local movement and attack state. Keep common enemies' decision loops simple and bounded. Consider shared steering or flow fields for large groups, with individual decisions for elites and bosses. Stagger noncritical perception and target selection; preserve immediate reactions for attacks and player-facing telegraphs. Test chokepoints, surround behavior, blocked paths and boss support spawns. Select crowd techniques by measured behavior and cost, not by genre convention.
 
+For third-person games with melee-only characters, a flying enemy's AI should close into a reachable attack window and commit to a readable melee approach. Do not let standard flyers maintain ranged pressure from an unreachable height. Validate approach paths, vertical attack range, landing/dive states and recovery windows with the shortest-reach melee kit.
+
 See [Survivor-like / Horde-survival action roguelite](../Genres/Survivors-like.md) and [performance planning](../Technical/PerformancePlanning.md).
 
 ## Gameplay & Systems Architecture
