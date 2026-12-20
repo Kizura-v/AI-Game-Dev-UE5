@@ -25,7 +25,7 @@ Test interruption, duplicate hits, latency, stamina and invulnerability boundari
 
 Build pressure through distinct enemy roles and encounter composition, not only increasing enemy health. Each role needs a readable cue, a primary threat and a fair counter. Introduce roles separately before mixing them; limit overlapping high-damage telegraphs so the player can still identify a safe response. Keep boss tells legible with crowd effects present.
 
-For a third-person roster with melee-only builds, all airborne enemies must close into melee reach to attack; do not combine ranged fire with sustained unreachable flight. Ranged boss attacks should use grounded or otherwise melee-reachable phases. Check bosses and encounter mixes against the most reach-limited melee kit.
+For a third-person roster with melee-only builds, all attacks made while airborne are melee-only and must close into melee reach. Flying enemies do not use ranged attacks; a boss with ranged attacks must be grounded before firing. Check bosses and encounter mixes against the most reach-limited melee kit.
 
 For a reusable role and encounter pattern, see [Survivor-like / Horde-survival action roguelite](../Genres/Survivors-like.md).
 
