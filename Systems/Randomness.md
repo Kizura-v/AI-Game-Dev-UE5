@@ -18,5 +18,13 @@ Specify rules, state ownership, data schemas, inputs, outputs, failure states, p
 ## Verification
 Test distributions, zero weights, reproducibility and save restoration.
 
+## Survivor-like run and challenge application
+
+Use independent random streams for enemy schedules, card offers, drops and presentation. A fixed-seed challenge should reproduce all gameplay-relevant outcomes, including offer order. Keep eligibility checks outside weighted selection so invalid cards do not silently distort the advertised odds. Test duplicate offers, empty pools, rerolls and progression-phase transitions.
+
+For daily or ranked runs, publish the character, seed policy, modifiers and score rules. Keep the challenge accessible when an account has not unlocked the featured character, and define offline, clock-change and service-outage behavior in [LiveOps](LiveOps.md).
+
+See [Survivor-like / Horde-survival action roguelite](../Genres/Survivors-like.md).
+
 ## References
 [UE5 documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/) · [Master terminology](../MASTERLIST.md) · [Genre taxonomy](../Genres/README.md). Procedures are design guidance, not runtime-tested implementations.
