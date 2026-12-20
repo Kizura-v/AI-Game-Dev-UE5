@@ -23,6 +23,8 @@ Engine-independent workflows. These are reference procedures, not tested project
 - **Mesh Simplification** — Reduces polygons while preserving shape.
 - **Bevel / Chamfer Edges** — Replaces sharp edges with rounded or angled faces.
 - **Weighted Normals** — Weights vertex normals to improve hard-surface shading.
+- **Marked Sharp Edge** — An edge attribute used by compatible smoothing and normal workflows to preserve a hard shading boundary without adding geometry.
+- **Split Normal** — A face-corner normal that can differ across an edge to create a shading break while the mesh remains connected.
 - **Smoothing Groups** — Define which adjacent faces share smooth shading.
 - **Silhouette Detail** — Geometry affecting the visible outline.
 - **Kitbashing** — Combines existing parts into new assets.
@@ -40,6 +42,33 @@ Engine-independent workflows. These are reference procedures, not tested project
 - **Boolean Modeling** — Combines or subtracts solid shapes.
 - **Collision Proxy** — Simplified geometry used for physics.
 - **Socket / Pivot** — Attachment transform or object transformation origin.
+
+### Optional workflow: selective sharp edges
+
+This is an asset-specific shading option, not a modeling standard. The cyan/blue lines shown in Blender Edit Mode are an editor overlay for marked edges in this workflow; their exact color depends on Blender's theme and selection state. The overlay itself is not part of the rendered model.
+
+A marked sharp edge is a normal/shading boundary. On a smoothly shaded hard-surface mesh, it can keep adjacent planes from blending across a corner, so the lighting transition reads crisp and the object can appear more sharply defined. The mark does not add geometry, alter the silhouette, or create a bevel. It changes how compatible shading and normal workflows treat the edge.
+
+Use it selectively when:
+- a hard-surface corner should separate two planar faces under smooth shading;
+- you need a specific hard boundary for a smooth-by-angle or weighted-normal workflow;
+- an asset's shading or export setup needs explicit edge boundaries.
+
+Leave edges unmarked when:
+- the surface should shade continuously, such as a rounded or organic form;
+- the mesh is intentionally using flat face shading already;
+- a marked boundary would introduce unwanted faceting or a visible shading seam.
+
+Do not mark every edge by default. Over-marking can make curved forms look faceted and can create harsh, distracting breaks. For a narrow highlight that physically catches light, use a small bevel/chamfer: it adds faces and changes the geometry, while a sharp mark only changes shading treatment. The two techniques can be combined on hard-surface assets, but inspect the result rather than stacking modifiers automatically.
+
+Workflow:
+1. Decide which corners should read as continuous and which should read as hard breaks.
+2. Smooth the intended surfaces, then mark only the hard boundaries that need it; use the current Blender version's sharp-edge and Smooth by Angle workflow.
+3. Add a restrained bevel only where the silhouette or a real edge highlight needs geometry.
+4. Preview under neutral and grazing light, then check normals, bevels, normal maps and seams.
+5. Export a test and inspect the mesh in the target engine. Edge attributes and smoothing data can be interpreted differently by exporters and importers.
+
+Blender 4.1 replaced the old Auto Smooth mesh checkbox workflow with sharp-edge data and a Smooth by Angle modifier workflow. Follow documentation for the Blender version in use instead of copying steps written for the legacy checkbox.
 
 ### Technical how-to
 Block out silhouette at real scale, set pivots and attachment transforms, build clean topology and collision, unwrap, create LODs (Levels of Detail) or evaluate virtual geometry, then import and inspect runtime bounds.
