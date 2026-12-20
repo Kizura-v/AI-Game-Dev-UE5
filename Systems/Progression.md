@@ -36,5 +36,11 @@ Specify rules, state ownership, data schemas, inputs, outputs, failure states, p
 ## Verification
 Test thresholds, respec, migration and runaway scaling.
 
+## Survivor-like run progression application
+
+Separate persistent unlocks from the current run build. A pre-run loadout can narrow the eligible pool, while the run draft decides which synergies develop. Define card eligibility for every build phase and remove completed, incompatible or dead-end offers. Give upgrades visible effects across damage, space control, defense, movement, resource use and interactions; do not make permanent stat grind the only route to viability.
+
+See [Survivor-like / Horde-survival action roguelite](../Genres/Survivors-like.md) for run-build and mode patterns.
+
 ## References
 [UE5 documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/) · [Master terminology](../MASTERLIST.md) · [Genre taxonomy](../Genres/README.md). Procedures are design guidance, not runtime-tested implementations.
