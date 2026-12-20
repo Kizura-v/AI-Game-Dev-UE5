@@ -27,7 +27,7 @@ Store 100,000 fungible items as quantities in a ledger, not 100,000 actors. Repr
 
 For survivors-like combat, budget the peak encounter rather than average enemies per wave. Record alive, visible, simulated and colliding counts separately. Include spawn bursts, target queries, pathing, skeletal animation, shadows, hit resolution, Niagara effects and screen overdraw in the same packaged-build workload. Measure a regular dense wave and the worst boss-plus-support encounter. Set graceful density and visual-effect fallbacks while preserving attack telegraphs and combat collision.
 
-The [Survivor-like genre guide](../Genres/Survivors-like.md) lists candidate measurements; apply the [performance feasibility gate](PerformancePlanning.md) before committing to production density.
+The [Survivor-like genre guide](../Genres/Survivors-like.md) lists candidate measurements; apply the [performance feasibility gate](PerformancePlanning.md) before committing to production density. For Mass Entity and the third-party MassBattle study, see [SimulationScaling](SimulationScaling.md#mass-entity-and-massbattle-references).
 
 ## Production and verification
 Profile first, identify bottleneck, change one meaningful variable, repeat identical workload, compare correctness and performance. Use Unreal Insights, stat unit, stat GPU, GPU profiling, memory reports and packaged-build captures. Test normal, peak, worst-case and sustained workloads; define hardware, resolution, player count, density, duration and acceptance thresholds. Record measured limits, headroom and degradation behavior. No universal actor or player capacity exists.
