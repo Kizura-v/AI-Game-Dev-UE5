@@ -183,6 +183,8 @@ A shared vocabulary for developers, artists, designers and agents. Each term des
 - **Mesh Simplification** — Reduces polygons while preserving shape.
 - **Bevel / Chamfer Edges** — Replaces sharp edges with rounded or angled faces.
 - **Weighted Normals** — Weights vertex normals to improve hard-surface shading.
+- **Marked Sharp Edge** — Edge attribute used by compatible smoothing and normal workflows to preserve a hard shading boundary without adding geometry.
+- **Split Normal** — Face-corner normal that can differ across an edge to create a shading break while the mesh remains connected.
 - **Smoothing Groups** — Define which adjacent faces share smooth shading.
 - **Silhouette Detail** — Geometry affecting the visible outline.
 - **Kitbashing** — Combines existing parts into new assets.
