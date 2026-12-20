@@ -24,6 +24,10 @@ For large populations in Unreal Engine, start with Epic's version-matched [MassE
 - [MassBattle network sync guide](https://massbattle-doc.netlify.app/networksync) — command-driven deterministic simulation and recovery design.
 - [MassBattle feature/API index](https://massbattle-doc.netlify.app/features) — map of the plugin's feature groups and API documentation.
 
+High-value topics to compare with native Mass Entity include data-driven entity configuration and processor batches; flow fields for crowd movement versus A* for individual paths; separating simulation state from rendering; and the costs of deterministic lockstep and resynchronization.
+
+The feature index maps the Fab listing claim of 100,000+ crowd units at 60 FPS to plugin source, while the network guide separately describes a demo running up to 10,000 agents at a 30 Hz fixed step. These refer to different advertised/demo contexts; neither is independently measured here or a universal engine capacity guarantee.
+
 Use MassBattle to study one concrete approach to processing and representing large populations. Do not treat it as a universal Mass Entity recipe: it is a third-party plugin with its own APIs and networking model. Its stated 10,000-agent demo cap and fixed-step/network figures are claims about that plugin's demo, not general Unreal limits or measured capacity for another project. Confirm the plugin's current engine compatibility and installed source before relying on an API. Adopt deterministic lockstep only when the game's networking requirements justify its determinism and resynchronization costs.
 
 For a hybrid action game, Mass Entity may suit large groups of simple, mostly interchangeable units; nearby high-interaction enemies, elites, bosses and the player may need richer Actor-based or hybrid representation. Profile representative workloads before choosing the split.
