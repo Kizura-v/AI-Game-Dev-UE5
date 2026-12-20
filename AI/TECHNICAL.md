@@ -33,7 +33,7 @@ A wave or encounter director should control composition, timing and milestone tr
 
 For third-person games with melee-only characters, any flying enemy's AI should close into a reachable attack window and commit to a readable melee approach. All attacks made while airborne are melee-only; flying enemies do not use ranged attacks. A boss with ranged attacks must land or enter a grounded phase before firing. Validate approach paths, vertical attack range, landing/dive states and recovery windows with the shortest-reach melee kit.
 
-See [Survivor-like / Horde-survival action roguelite](../Genres/Survivors-like.md) and [performance planning](../Technical/PerformancePlanning.md).
+See [Survivor-like / Horde-survival action roguelite](../Genres/Survivors-like.md), [Mass Entity and MassBattle references](../Technical/SimulationScaling.md#mass-entity-and-massbattle-references), and [performance planning](../Technical/PerformancePlanning.md).
 
 ## Gameplay & Systems Architecture
 
