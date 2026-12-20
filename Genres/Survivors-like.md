@@ -59,6 +59,12 @@ An enemy should have a clear silhouette or movement cue, an attack tell, a prima
 
 Introduce roles separately, then combine familiar ones. Keep simultaneous high-damage warnings limited enough that the player can identify a safe answer. A boss mechanic should remain readable while ordinary enemies and visual effects are present.
 
+## Third-person melee and vertical enemy access
+
+In a 3D game with melee-only characters, flying enemies should create approach and swarm pressure rather than stay out of reach and fire projectiles. Make them close in, dive or land into a clearly telegraphed melee attack window, then expose a counter or recovery window. If a special enemy or boss uses ranged attacks while airborne, it must also provide reliable close-range engagement windows and an available response for melee-only builds.
+
+Validate encounter recipes with the most reach-limited melee character. Check attack reach, height, approach path, lock-on or targeting behavior, collision, camera framing and boss recovery windows. A safe-looking ground lane is not sufficient if the threat cannot be reached or answered.
+
 ## Wave and encounter composition
 
 A wave director should author the order, density, mix and timing of threats, not simply increase a global enemy-health multiplier. Use a compact recipe such as:
