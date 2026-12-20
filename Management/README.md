@@ -28,6 +28,9 @@ See [reference template](reference-cards.md).
 
 The specialist catalog is extensible. Overseer creates a new permanent specialty only when it has a distinct durable field, ownership, prerequisites and acceptance standards. Each field specialist owns continuing research and updates to its matching category/subcategory in this repository. Read the existing field guide before starting; add validated sources, field theory, blueprint/component methods, glossary, production checkpoints and lessons learned. Use explicit file ownership when multiple agents share one category. Return exact cross-repo commits to Overseer for review. Never let generic guidance silently override a game's locked decisions.
 
+## Production lifecycle
+For GDD structure, product scope, platform release, multiplayer shipping, patches and expansion planning, use the dedicated [Production and shipping guides](../Production/README.md). Keep project-specific release decisions in the game repository.
+
 ## Technical handbook
 [Terminology, implementation workflows, failure modes and documentation](TECHNICAL.md).
 
