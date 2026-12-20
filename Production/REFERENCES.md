@@ -29,7 +29,7 @@ Checked 2026-12-21. Platform rules, API names, review steps and limits can chang
 - [Apple: Submit an app](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-app) — metadata, build choice, review notes and submission.
 - [Apple: Release a version update in phases](https://developer.apple.com/help/app-store-connect/update-your-app/release-a-version-update-in-phases) — phased release controls for updates.
 - [Google Play: Prepare and roll out a release](https://support.google.com/googleplay/android-developer/answer/9859348?hl=en) — testing tracks and production releases.
-- [Google Play: Staged rollouts](https://support.google.com/googleplay/android-developer/answer/6346149?hl=en-US-u-mu-fahrenhe) — gradual updates, monitoring, halt and resume.
+- [Google Play: Staged rollouts](https://support.google.com/googleplay/android-developer/answer/6346149?hl=en-US) — gradual updates, monitoring, halt and resume.
 
 ## Public production examples
 
