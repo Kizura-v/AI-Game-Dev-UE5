@@ -16,10 +16,10 @@ These guides are reusable references. Each game repository remains authoritative
 
 ## Recommended order
 
-1. Write a short product brief and scope the smallest complete player experience.
-2. Build the living GDD, system contracts, risks and traceable acceptance criteria.
-3. Lock platform and online requirements before technical architecture hardens.
-4. Play the smallest version of the loop. Test a representative slice with intended players and measure the cost of making another. Use the results to build the release checklist and content matrix.
+1. Choose the player experience & core loop. Play the smallest version that can test why someone would care. Include any platform or online behaviour essential to that test.
+2. Set target hardware, frame rate, memory reserve, developer time & tool constraints. Check expensive assumptions before expanding scope.
+3. Write the brief and build the living design document, system contracts, risks & acceptance criteria. Lock platform and online requirements before the architecture hardens.
+4. Test a representative vertical slice with intended players. Measure the cost of making another encounter. Use the results to build the release checklist and content matrix.
 5. Build the content pipeline and release process before the first store submission.
 6. Plan support and future updates as part of production, while keeping launch promises separate from post-launch content.
 

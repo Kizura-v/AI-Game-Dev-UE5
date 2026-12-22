@@ -18,35 +18,35 @@ Start here before committing to scale. Use the [existing feasibility gates](../P
 
 ## Price the busy minute
 
-Here’s a fictional harbour in which the player can run two cranes, queue deliveries & track cargo while a storm rolls in. The second ship arrives at the same time a truck lane closes. This matters because queues, routing, camera effects, audio & loading all compete at once.
+Suppose the player can shut a town gate to divert an approaching force. Test the moment a second group arrives as the gate closes. Pathfinding, animation, combat, sound, effects & loading may all compete for the same resources.
 
-**Protect the player’s decision.** Keep both ships, exact cargo accounting, the visible warning, the ability to intervene & the same deadline on all supported settings. Spray density, distant rigging shadows & decorative workers can vary. If the player steers by a shadow or identifies danger by the spray, move that cue to the protected list.
+**Protect the player’s decision.** The gate must block entry immediately. Keep attack cues, valid targets, the route change & the outcome intact across supported settings. Decorative flags, distant shadows & dust can vary. If a shadow is the player’s only warning of an attack, protect it or provide another readable cue.
 
 **Write down the machine.** Pin the exact engine build, platform, processor, graphics card, driver, system & graphics memory, storage class, power mode, display mode, input device, resolution, internal render scale, upscaler, frame generation, quality tier, frame cap & synchronisation. Include server hardware and connection conditions when applicable. A label like “mid-range” can’t reproduce a result. Unspecified minimum hardware leaves feasibility open.
 
 **Make three saves before decorating the whole world.** Keep the same route & actions across builds.
 
-| Scenario | Ordinary shift | Busy shift | Deliberate stress case |
+| Scenario | Ordinary encounter | Busy encounter | Deliberate stress case |
 | --- | ---: | ---: | ---: |
-| Boats in view | 1 | 2 | 2 |
-| Trucks in yard | 40 | 160 | 320 |
-| Trucks affected by closure | 5 | 80 | 320 |
-| Visible loads | 120 | 600 | 1,200 |
+| Groups approaching | 1 | 2 | 2 |
+| Active fighters | 40 | 160 | 320 |
+| Fighters affected by gate closure | 5 | 80 | 320 |
+| Visible scenery instances | 120 | 600 | 1,200 |
 | Conditions | Day, clear | Rain, dusk, second arrival | Same arrival during save & zone crossing |
 
 The middle column is the intended peak here. The last tests failure behaviour. Label anything a real player can reach as supported or explicitly constrained by a design rule. Calling an attainable workload a stress test doesn't excuse a broken game.
 
 ### Find what multiplies
 
-Suppose each truck looks at every other truck once per decision. With 40 trucks that’s 40 × 39 = 1,560 directed checks. At 160 it’s 25,440. Four times the trucks gave us over sixteen times the checks. If only trucks in the same lane can block one another, maintain ordered lane membership as trucks enter, leave & change lanes. Check intersections separately. If a truck can turn across lanes, a lane-only test is incomplete. [Build the comparison test](Simulation.md#find-nearby-targets).
+Suppose every fighter checks every other fighter once per decision. At 40 fighters that’s 40 × 39 = 1,560 directed checks. At 160 it’s 25,440. Four times the fighters gave us over sixteen times the checks. If attacks have a limited reach, use a spatial query to rule out distant targets. Include large creatures & attacks that reach across obstacles. [Compare against a full search](Simulation.md#find-nearby-targets).
 
-Now suppose one route calculation costs an **assumed** 80 microseconds on a single thread. Eighty simultaneous requests cost 6.4 milliseconds before overhead. At a budget of 1.6 milliseconds per frame, the arithmetic suggests 20 requests per frame, four frames to drain the original queue. This assumes equal costs & no new arrivals. At 60 frames per second that’s roughly 67 milliseconds across four frame periods. Can the last truck safely wait that long? It must stop before the closed lane even if the new route takes longer.
+Now suppose one route calculation costs an **assumed** 80 microseconds on a single thread. Eighty simultaneous requests cost 6.4 milliseconds before overhead. At a budget of 1.6 milliseconds per frame, the arithmetic suggests 20 requests per frame, four frames to drain the original queue. This assumes equal costs & no new arrivals. At 60 frames per second that’s roughly 67 milliseconds across four frame periods. Can the last fighter safely wait that long? They must stop before the gate even if the new route takes longer.
 
 An allocation is a spending decision. Measure the distribution of actual route costs, oldest waiting job & new requests per frame. If 25 arrive every frame and 20 finish, you're falling behind by five every frame. A smoother picture can hide a growing queue.
 
 ### Build a budget you can revise
 
-At 60 frames per second the frame interval is 1,000 / 60 ≈ 16.67 milliseconds (ms). Here is one possible planning exercise for the busy shift. Replace every number after capture.
+At 60 frames per second the frame interval is 1,000 / 60 ≈ 16.67 milliseconds (ms). Here is one possible planning exercise for the busy encounter. Replace every number after capture.
 
 | Resource | Proposed ceiling | Proposed use | What to measure |
 | --- | ---: | --- | --- |
@@ -57,23 +57,29 @@ At 60 frames per second the frame interval is 1,000 / 60 ≈ 16.67 milliseconds 
 
 The game thread has roughly 3.67 ms spare against the frame interval, the GPU 2.67 ms. Those reserves aren't interchangeable. Stages work on different frames concurrently. A wait can make the slowest-looking thread the victim. Inspect the chain of work that actually delays completion. Budget memory at peak overlap, storage by deadline & network by recipient using [the other resource budgets](Residency.md).
 
+### Installed memory and usable memory
+
+If the minimum computer has 16 gigabytes (GB) of system memory, start by measuring how much of it other software uses in realistic sessions. Choose a reserve for variation. An example allowance of 5 GB for the system & other applications plus 2 GB in reserve leaves 9 GB for the game’s peak. These are planning assumptions. Test on the actual configuration with representative background activity.
+
+Record peak use during travel, saves & large spawns, including temporary buffers and resources shared with the graphics processor. Compare platform memory accounting, paging activity, hitch duration & time to usable play. A machine can keep the process alive by moving memory pages to storage while the player experiences severe stalls. Check [peak overlap](Residency.md#budget-peak-memory) before promising a minimum specification.
+
 ### Plan for the next two changes
 
 | Commitment | Cheap preparation now | Evidence that justifies more work |
 | --- | --- | --- |
-| Larger yards | Keep cargo identity independent of the visible model. Track occupied lanes. | Query time climbs sharply with density or activation stalls |
-| More vehicle types | Store clearance, turning radius & lane permissions in data. Validate routes on import. | Shared route caches need keys for different capabilities |
+| Larger battles | Keep fighter identity independent of the visible model. Track combat participation & route ownership. | Query time climbs sharply with density or activation stalls |
+| More unit types | Store clearance, movement abilities & traversal permissions in data. | Shared route caches need keys for different capabilities |
 | New camera or weather | Save worst views and identify critical signals. | A new view exposes hidden geometry or fills the screen with translucency |
 | Faster travel | Measure time from request to usable ground. | Arrival routinely beats readiness or overlapping zones exhaust memory |
 | Online play, if planned | Define authority, atomic transfers & join state before production. | Crowds, reconnects or late joins exceed measured server or bandwidth targets |
 
-Don't build every possible future system. Preserve the information that would be expensive to recover if a likely change happens. A stable cargo number is cheap. A second inventory implementation to support a hypothetical expansion has its own maintenance cost.
+Don't build every possible future system. Preserve the information that would be expensive to recover if a likely change happens. A stable unit identifier is cheap. A second inventory implementation to support a hypothetical expansion has its own maintenance cost.
 
 ## Work through the existing gates
 
 1. **Concept.** Record the protected behaviour, expected scale, peak, budget, uncertainty & alternatives. A solo developer can own all these decisions.
 2. **Risk experiment.** Put one representative asset or rule under the expected load. Vary a single count at a time to reveal how costs grow. Include an easy case to expose overhead.
-3. **Integrated play.** Run the busy shift with final-quality assets, real input, saving, sound & any required clients together. Capture the transition as well as steady play.
+3. **Integrated play.** Run the busy encounter with final-quality assets, real input, saving, sound & any required clients together. Capture the transition as well as steady play.
 4. **Production.** Keep the route, comparison record & content checks with the game. Re-run when counts, camera, engine, assets or rules change. Give the artificial intelligence (AI) assistant a specific failed check to investigate.
 5. **Release & patches.** Repeat on minimum and recommended hardware with cold starts, warm repeats, a long session & an older save. Check the shipping configuration separately. Instrumentation can change the cost.
 

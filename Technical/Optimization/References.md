@@ -4,7 +4,7 @@
 
 **Review date** 2026-12-22 · **Owners** Design for the history notes, Technical for the engineering notes. The section names and linked titles identify each reference.
 
-**Status & rights.** Inspected the relevant public text, source excerpts or slides for the points below. Each entry identifies what the source supports. Applications to the fictional harbour are original suggestions. No engine comparison, adoption of third-party code or asset clearance is implied. Links are for reading. No permission to redistribute material or use it for model training is assumed. Check the rights holder’s terms separately before reusing code, art, recordings or data.
+**Status & rights.** Inspected the relevant public text, source excerpts or slides for the points below. Each entry identifies what the source supports. The worked game scenarios are original examples. No engine comparison, adoption of third-party code or asset clearance is implied. Links are for reading. No permission to redistribute material or use it for model training is assumed. Check the rights holder’s terms separately before reusing code, art, recordings or data.
 
 ## History and design
 
@@ -45,4 +45,4 @@ Epic Games documentation for Unreal Engine 5. The inspected results included 5.8
 - [Networking Insights](https://dev.epicgames.com/documentation/unreal-engine/networking-insights-in-unreal-engine?lang=en-US) documents recording verbosity, connections, packets & event sizes.
 - [Actor Network Dormancy](https://dev.epicgames.com/documentation/unreal-engine/actor-network-dormancy-in-unreal-engine?lang=en-US) describes waking or flushing the owner before changes to replicated state.
 
-Treat each source as evidence for its particular mechanism. All sample timings, counts, quality targets, harbour rules & test thresholds in this handbook are examples. A project's own target-device captures decide whether a technique helps.
+Treat each source as evidence for its particular mechanism. All sample timings, counts, quality targets, game rules & test thresholds in this handbook are examples. A project's own target-device captures decide whether a technique helps.

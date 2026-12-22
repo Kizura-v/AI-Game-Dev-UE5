@@ -9,7 +9,7 @@ Checked 2026-12-21. Platform rules, API names, review steps and limits can chang
 
 ## Player experience and playtesting
 
-Reviewed 2026-12-22 for [the guide](../Game-Dev-Guide.md#what-did-i-get-out-of-playing-it) & [playtest sheet](Playtesting.md). The first two sources describe the games. The possible player reactions, harbour scenarios & test designs are our interpretations. No player study of either title is claimed. These are reading links. No game assets, recordings or third-party material are licensed for reuse by this list.
+Reviewed 2026-12-22 for [the guide](../Game-Dev-Guide.md#what-did-i-get-out-of-playing-it) & [playtest sheet](Playtesting.md). The first two sources describe the games. The possible player reactions, combat examples & test designs are our interpretations. No player study of either title is claimed. These are reading links. No game assets, recordings or third-party material are licensed for reuse by this list.
 
 - CD Projekt Red, [The Witcher 3: Wild Hunt](https://www.thewitcher.com/us/en/witcher3) — the official overview describes combat, the world, relationships, choices & consequences. Consider what a player remembers beyond the contract reward.
 - [Megabonk on Steam](https://store.steampowered.com/app/3405340/Megabonk/) — the developer’s description covers waves, random upgrade offers, rarity & unlocks. Distinguish the appeal of one run from progression between runs.

@@ -17,6 +17,12 @@ Before detailed design, write a one-page brief with:
 
 If the audience, platform or core loop is unknown, record it as a decision gate. Do not make detailed production estimates on a hidden assumption.
 
+## Before expanding scope
+
+[Play the core interaction](../Game-Dev-Guide.md#3-play-the-part-youre-counting-on) before committing to a catalogue of content. Record what the player tried, what held their attention & what would change the design. Use the [hardware budget](../Technical/Optimization/README.md#build-a-budget-you-can-revise) and the time it took to finish a second representative encounter to check the proposed scale.
+
+For an optional idea, keep the intended player benefit, a lower-cost alternative & the condition that would justify reopening it. If the appeal depends on a custom system, cooperative play or a specific device, put that dependency in the earliest useful test.
+
 ## Living design document structure
 
 Use local pages by system and link them from the GDD index. A useful structure is:
@@ -50,7 +56,8 @@ Use stable requirement IDs where useful. A release feature should trace from des
 
 For each feature, record:
 
-- Player value and connection to a product pillar.
+- What the player can notice, decide, feel or change. Identify the smallest test of that value & a cheaper way to achieve it.
+- What the feature costs on the minimum machine and in developer hours. Include custom tools, repeat authoring, integration, testing & maintenance. Name what would get less time if the feature goes ahead.
 - Required dependencies and what it may block.
 - [Smallest playable test](Playtesting.md), what would change the decision, first complete playable version and final release version.
 - Content, animation, UI, audio, accessibility, localization and platform cost.

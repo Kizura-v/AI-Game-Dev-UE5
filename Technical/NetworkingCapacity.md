@@ -1,6 +1,6 @@
 # Multiplayer replication and server capacity
 
-The [crowded dock example](Optimization/Residency.md#when-everyone-meets-at-the-dock) works through recipient growth, tracing, dormancy & competing requests for one load.
+The [crowded battle example](Optimization/Residency.md#when-everyone-meets-at-the-gate) works through recipient growth, tracing, dormancy & competing claims on one reward.
 
 ## Fundamentals
 Authority determines who may change game state. Replication distributes relevant state to clients. RPC (Remote Procedure Call) requests or communicates events across machines; validate client requests. RTT (Round-Trip Time) is network travel time for a request and response. Jitter is variation in delay; packet loss is missing traffic. Server tick rate is simulation updates per second, distinct from client FPS (Frames Per Second).

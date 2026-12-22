@@ -2,7 +2,7 @@
 
 [Optimization](README.md) · [World streaming](../WorldStreaming.md) · [Networking capacity](../NetworkingCapacity.md) · [Tool references](References.md#loading--multiplayer)
 
-A truck can be on time according to the schedule & still fall through the pier because collision arrived late. Give every streamed area a definition of **ready**. For this harbour it includes solid ground, the correct road closures, active routes, restored cargo, usable controls & enough visual information to drive.
+A player can fall through a bridge if collision arrives late. Give every streamed area a definition of **ready**. For a fortified town that includes solid ground, the correct gate state, usable routes, restored characters, working controls & enough visual information to navigate.
 
 ## Work backwards from arrival
 
@@ -15,7 +15,7 @@ Consider a hypothetical approach to a new area.
 - Allow 0.2 seconds for a delayed request check & 0.5 seconds of reserve.
 - Start with `40 × (1.8 + 0.2 + 0.5) = 100 metres` of lead **before the point of first need**.
 
-If the player sees the pier 150 metres before reaching it, visual readiness may need a request 250 metres out. Test camera cuts, a downhill shortcut & an immediate reversal. Distance along a road can differ from distance to a cell edge. A percentile still admits misses. Keep the old ground valid or hold entry at a safe transition until mandatory state is ready.
+If the player sees the bridge 150 metres before reaching it, visual readiness may need a request 250 metres out. Test camera cuts, a downhill shortcut & an immediate reversal. Distance along a road can differ from distance to a cell edge. A percentile still admits misses. Keep the old ground valid or hold entry at a safe transition until mandatory state is ready.
 
 At 80 metres per second the same timing suggests 200 metres. Doubling a circular loading radius can roughly quadruple covered area at uniform density. More simultaneous reads can lengthen readiness again. Try a directional look-ahead plus a smaller safety region, then test sharp turns & reverse travel.
 
@@ -56,19 +56,19 @@ Use the [startup memory capture](Profiling.md#2-record-only-what-you-need). Trav
 
 A pool that reaches its cap & levels out differs from a list that grows forever. Allocations freed internally may still leave memory reserved by the allocator. Check both live allocations & the platform’s process totals. Watch the peak even when nothing leaks.
 
-## Save without freezing the dock
+## Save without interrupting play
 
 Take a consistent snapshot at a known simulation revision. Copy or pin only the required immutable data. Serialise safe data off-thread where the existing save system permits it. Never traverse mutable engine objects from an arbitrary worker. Commit through the project's existing durable save path, retain the last known-good version & acknowledge success only after the promised write completes.
 
-Coalesce redundant pending autosaves only within the allowed loss window. Keep explicit save requests distinguishable. Measure snapshot time, temporary memory, write duration, queue age & main-thread completion. Interrupt a write in a disposable test profile, fill the test volume using a controlled quota, load an older save & request a second save during the first. Check cargo identity, simulation time & which revision actually survived.
+Coalesce redundant pending autosaves only within the allowed loss window. Keep explicit save requests distinguishable. Measure snapshot time, temporary memory, write duration, queue age & main-thread completion. Interrupt a write in a disposable test profile, fill the test volume using a controlled quota, load an older save & request a second save during the first. Check character identity, simulation time & which revision actually survived.
 
-## When everyone meets at the dock
+## When everyone meets at the gate
 
-Suppose 80 moving loads each produce 24 bytes of application data ten times per second for six interested clients. That’s `80 × 24 × 10 × 6 = 115,200 bytes/second` of server outbound payload. If all 40 clients crowd in, it becomes 768,000 bytes/second. Neither estimate includes packet headers, resends, initial state or compression. Verify actual traffic at the transport boundary.
+Suppose 80 moving fighters each produce 24 bytes of application data ten times per second for six interested clients. That’s `80 × 24 × 10 × 6 = 115,200 bytes/second` of server outbound payload. If all 40 clients crowd in, it becomes 768,000 bytes/second. Neither estimate includes packet headers, resends, initial state or compression. Verify actual traffic at the transport boundary.
 
 - **Measure separately.** At 30 server updates per second each step has about 33.33 milliseconds. Record step duration, backlog & time to confirm an action alongside the client frame trace. Open the [network capture](Profiling.md) in Networking Insights. Select the connection, direction, packets & largest contributors. Compare a scattered group, everyone together & a late join.
-- **Send the minimum correct state.** A crane on a fixed path might send a job, start time, duration & interruptions. Clients can interpolate the hook if they share the path and clock model. The server still settles pickup, cancellation & payment. Free-swinging physics may require more frequent correction.
+- **Send the minimum correct state.** A moving platform on a fixed path might send its start time, route, duration & interruptions. Clients can interpolate its position if they share the path and clock model. The server still resolves boarding, collision & arrival. Free movement may require more frequent correction.
 - **Stop sending unchanged state carefully.** Dormancy lets the server skip consideration of inactive actors. For the actor replication path covered by Epic, wake or flush the owning actor **before** changing replicated properties, including component state. Check the installed replication system. Test the first change after sleep, a late join, ownership transfer & repeated wake-ups.
-- **Stress correctness.** Add representative latency, variation in delay & loss. Have two clients reserve the same load while one disconnects. Retry the same request. Verify one owner, one payment, a usable recovery path & eventual agreement. Relevancy must include remote owners or observers who need updates even across unloaded areas.
+- **Stress correctness.** Add representative latency, variation in delay & loss. Have two clients claim the same reward while one disconnects. Retry the same request. Verify one owner, one award, a usable recovery path & eventual agreement. Relevancy must include remote owners or observers who need updates even across unloaded areas.
 
-If the server misses its step budget while the client draws smoothly, reducing client shadows won’t help. If the server is healthy & a client freezes on the first crane model, follow the local load timeline. Keep the evidence for both in the [same run record](Evidence.md).
+If the server misses its step budget while the client draws smoothly, reducing client shadows won’t help. If the server is healthy & a client freezes on the first enemy model, follow the local load timeline. Keep the evidence for both in the [same run record](Evidence.md).

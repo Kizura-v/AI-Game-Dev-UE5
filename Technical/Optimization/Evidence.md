@@ -8,7 +8,7 @@ Keep one copy of this record in the game repository per decision. Link the captu
 
 The next table is **invented teaching data** for one matched pair of runs. It demonstrates the review process. No game was profiled for these numbers.
 
-An artificial intelligence (AI) assistant spread a road closure’s rerouting work over several frames. In the same 120-second busy shift the second ship arrived, 80 trucks needed a route & both cranes kept moving. The example requires the affected lane to close immediately, a maximum route wait of 100 milliseconds (ms), 24 deliveries, zero duplicate payments, a 99th percentile frame time under 20 ms & no frames over 50 ms.
+An artificial intelligence (AI) assistant spread rerouting work over several frames. In the same 120-second battle a second group arrived, the player closed the gate & 80 fighters needed a route. The test requires immediate closure, a maximum route wait of 100 milliseconds (ms), 24 surviving defenders reaching the rally point, zero duplicated units, a 99th percentile frame time under 20 ms & no frames over 50 ms.
 
 | Observation | Original | Candidate | What changed |
 | --- | ---: | ---: | --- |
@@ -17,11 +17,11 @@ An artificial intelligence (AI) assistant spread a road closure’s rerouting wo
 | Worst frame | 72 ms | 34 ms | Worst observed delay improved |
 | Frames over 50 ms | 2 | 0 | Pass in this window |
 | Oldest route request | 8 ms | 240 ms | Missed deadline |
-| Trucks entering the closed lane | 0 | 2 | Broken rule |
-| Completed deliveries | 24 | 23 | Different outcome |
-| Duplicate payments | 0 | 0 | Unchanged |
+| Fighters entering through the closed gate | 0 | 2 | Broken rule |
+| Defenders reaching the rally point | 24 | 23 | Different outcome |
+| Duplicated units | 0 | 0 | Unchanged |
 
-**Reject this version.** Less work finished, so the speed comparison is compromised as well. Make closure immediately block entry. Check for stale route results before applying them. Prioritise vehicles near the junction & measure whether requests drain before the deadline. Repeat under the same load. If the safe version still falls behind, reduce duplicate searches or revisit the route algorithm. Keep the deadline until its owner changes it.
+**Reject this version.** Different units reached the objective, so the workloads may have diverged as well. Make closure immediately block entry. Check for stale route results before applying them. Prioritise units near the gate & measure whether requests drain before the deadline. Repeat under the same load. If the safe version still falls behind, reduce duplicate searches or revisit the route algorithm. Keep the deadline until its owner changes it.
 
 ## Compare like with like
 

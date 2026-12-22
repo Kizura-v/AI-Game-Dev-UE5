@@ -4,13 +4,17 @@
 
 What would make you change your mind about building the rest of this feature? Decide that while the test is still cheap.
 
+## What would engagement look like?
+
+A tense encounter might make someone hesitate, a mystery might prompt them to revisit a conversation & a short run might leave them satisfied enough to quit. Write down the response you’re hoping for & a competing explanation for the same behaviour. Someone standing outside a door might dread what’s inside or have no idea how to open it. Ask what they were considering. Time spent alone can’t settle that question.
+
 ## Pick the question
 
 | Test | Smallest useful build | What to watch | What remains open |
 | --- | --- | --- | --- |
-| Functional check | One lift, a cancelled job & a reload | Load identity, position, payment & failure handling | Whether anyone enjoys operating it |
-| Game feel | One controllable crane with representative input, camera, motion & feedback | When the player recognises an accepted order, stops precisely or recovers from a miss | Whether the action stays interesting across a shift |
-| Playable loop | One winnable shift, a meaningful loss, a choice & a fast reset | What they change on the next attempt and why, or why they’re satisfied stopping | Whether the final presentation works & the content can be produced affordably |
+| Functional check | One attack, a miss, a hit & a restart | Damage, timing, stamina cost & reset state | Whether the fight engages anyone |
+| Game feel | One controllable fighter with representative input, camera, motion & feedback | When the player recognises a commitment, adjusts distance or recovers from a miss | Whether the action holds their attention over a whole fight |
+| Playable loop | One winnable fight, a meaningful loss, a choice & a fast reset | What they change on the next attempt and why, or why they’re satisfied stopping | Whether the final presentation works & the content can be produced affordably |
 | Vertical slice | One complete section at intended quality in a packaged build, including the way out | Does the intended player experience survive real controls, art, sound, decisions, performance, failure & recovery? | Long-term pacing, variety & cost at full scale |
 | Return session | A real earlier decision, saved consequences & a later encounter | What they remember, how they reorient & what they do with the consequence | Whether that interest holds over an entire campaign |
 
@@ -18,7 +22,7 @@ Use the existing project systems wherever possible. A temporary fixture can stag
 
 ## Set up a test you can run on your own
 
-1. **Write the intended result in the player’s words.** “I got the last crate aboard because I worked out when to cut the power.” Keep this sentence away from the tester. It’s your prediction.
+1. **Write the intended result in the player’s words.** “I stayed close enough to draw the swing & got behind them before they recovered.” Keep this sentence away from the tester. It’s your prediction.
 2. **Choose the audience.** Record relevant genre experience, device, control familiarity & access needs. Someone who likes uninterrupted building may value different things from someone who enjoys short score attacks. Keep those reactions distinguishable.
 3. **Play it yourself.** Start cold, deliberately fail, recover, stop & resume. Remove developer shortcuts from the normal path. Fix blockers that would prevent anyone reaching the decision. Record what you already knew.
 4. **Prepare a repeatable start.** Record build, map, save, seed, settings, control device & time available. Use a quick reset. For a comparison, vary one thing. Let some people try the second version first to expose learning effects. Use fresh players for first impressions.
@@ -32,9 +36,9 @@ One session can reveal a concrete failure. It cannot establish how common that f
 
 ### Can the player feel the weight?
 
-Keep the same half-second delay before lift-off. Compare a silent delay with an immediate brake sound, cable tension & motor response. The first comparison tests that feedback package as a whole. If it helps, separate sound from motion in the next pass.
+Keep the same half-second interval between input & impact for a heavy attack. Compare a version that stays still briefly before swinging with one where the fighter immediately shifts their weight into the wind-up. Keep the reach, damage, cancellation window & recovery the same.
 
-Record order accepted, first visible or audible response, lift-off, repeated input, cancellation & placement error. In Unreal Engine 5, use the existing event log or [timing bookmarks](../Technical/Optimization/Profiling.md#2-record-only-what-you-need) to distinguish a late simulation update from delayed presentation. Engine events alone can't tell you when somebody noticed. Ask the player. Check the same lift with sound off, reduced motion & the intended camera distance.
+Record input accepted, first visible response, contact, repeated input, cancellation & recovery. In Unreal Engine 5, use the existing event log or [timing bookmarks](../Technical/Optimization/Profiling.md#2-record-only-what-you-need) to distinguish a late simulation update from delayed presentation. Ask when the player knew the attack had started & when they thought they could still change direction. Compare a hit with a miss. Check the same attack with sound off, reduced motion & the intended camera distance.
 
 ### Is the next upgrade interesting?
 
@@ -46,9 +50,9 @@ Test the end of a run as carefully as the first upgrade. Make the result, retain
 
 ### Does yesterday matter today?
 
-Let a driver help with an early delivery. Offer a useful improvement that occupies her usual parking space. Save the actual choice. On the next visit, show how the route changed. On a later shift let the driver arrive on foot.
+Let a healer treat the player early on. Later offer a choice between taking the last medicine on a dangerous trip or leaving it with the healer. Save the actual decision. When the player returns, show who could get treatment & what changed in the town.
 
-First observe what the player does without a prompt. Then ask what they noticed & what they expected to happen. Distinguish recognising the driver, remembering the decision, understanding its effect & caring about the person. Check both save branches and whether the normal journal or schedule helps after time away. Run a separate test with a preloaded save if you only need to check navigation or scene readability.
+Observe what the player does without a prompt. Ask what they noticed & what they expected to happen. Distinguish recognising the healer, remembering the decision, understanding its effect & caring about the people involved. Check both branches and whether the normal journal helps after time away. A preloaded save can test scene readability but skips the relationship that gives the choice weight.
 
 ## Decide before multiplying the content
 
@@ -92,6 +96,6 @@ An artificial intelligence (AI) assistant can prepare controlled starts, instrum
 
 > Group the observations by the decision we’re testing. Keep direct quotes, observed actions & your interpretation separate. Cite participant codes and events. Flag anything prompted, missing or contradicted. Give one competing explanation for each finding & the smallest test that would distinguish them. Do not invent reactions or infer enjoyment from playtime alone.
 
-If only the developer has played, label the result a self-test. An automated run can verify the crane completed a job. It can’t tell you how it felt to land the load.
+If only the developer has played, label the result a self-test. An automated run can verify the attack dealt damage. It can’t tell you how it felt to land the blow.
 
 [Design, game examples & playtest references](REFERENCES.md#player-experience-and-playtesting) · [Production index](README.md)

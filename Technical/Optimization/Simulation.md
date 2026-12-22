@@ -6,20 +6,20 @@ A useful question for an artificial intelligence (AI) assistant is “Which fact
 
 ## Skip quiet time without losing consequences
 
-In the [harbour example](../../Game-Dev-Guide.md#6-the-first-playable-night), the freezer removes one unit of warming per powered minute. A minute without cooling adds one. Warming can't fall below zero. Crossing **above** six permanently spoils the cargo. This is an invented game rule using whole simulation minutes.
+In a survival game a powered freezer removes one unit of warming per minute from a stack of rations. A minute without cooling adds one. Warming can't fall below zero. Crossing **above** six permanently spoils the rations. This is an invented game rule using whole simulation minutes.
 
-Consider an unloaded dock starting at minute 0 with two units of warming. The crane takes power until minute 6. The freezer runs from minute 6 to minute 7.
+Consider an unloaded settlement starting at minute 0 with two units of warming. Power fails for six minutes. Cooling resumes from minute 6 to minute 7.
 
 | Minute | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Warming | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 7 |
 | Spoiled | No | No | No | No | No | Yes | Yes | Yes |
 
-At minute 10 the temperature would be back down to four. The load would **still** be spoiled. Sampling only the final temperature loses that history.
+At minute 10 the temperature would be back down to four. The food would **still** be spoiled. Sampling only the final temperature loses that history.
 
 Store the last committed minute, warming, current cooling state, permanent spoil minute if any, and ordered future changes or an authoritative event history. A paused game advances zero simulation minutes. Split the interval at every change of power, location or rule. Resolve ties in the same order as the live simulation. Here the previous state applies up to the boundary, then we apply changes for the next interval.
 
-The following Python example is a reproducible arithmetic check, independent of Unreal Engine. The slow version is the reference for this one rule. Each pair gives a duration and whether the cargo is cooling.
+The following Python example is a reproducible arithmetic check, independent of Unreal Engine. The slow version is the reference for this one rule. Each pair gives a duration and whether the food is cooling.
 
 ```python
 from itertools import product
@@ -52,9 +52,9 @@ for start, a, b, c in product(range(7), options, options, options):
     assert advance(start, case, True) == advance(start, case, False)
 ```
 
-This checks all 40,824 three-interval combinations with initial warming from zero to six and durations from zero to eight. It assumes a fresh unspoiled load and no interactions during an interval. Runtime work in the fast version grows with the number of intervals. If power flips every minute, there’s little to skip.
+This checks all 40,824 three-interval combinations with initial warming from zero to six and durations from zero to eight. It assumes fresh unspoiled rations and no interactions during an interval. Runtime work in the fast version grows with the number of intervals. If power flips every minute, there’s little to skip.
 
-**Where this shortcut breaks.** Suppose a spoiled load frees a truck immediately. At minute 5 another waiting job can take that truck. Computing the correct spoil minute at minute 10 is too late for the scheduler. Queue the minute-5 event when warming starts. Cancel or invalidate it if power returns sooner. Process consequences in time order before advancing dependent jobs. Save the queue or enough state to reconstruct it once. Verify reload exactly on the threshold, duplicate events, time jumps, multiple observers & stale jobs.
+**Where this shortcut breaks.** Suppose a settlement automatically buys food as soon as its last ration spoils. At minute 5 another buyer can compete for the same stock. Computing the correct spoil minute at minute 10 is too late for the market. Queue the minute-5 event when warming starts. Cancel or invalidate it if power returns sooner. Process consequences in time order before advancing dependent jobs. Save the queue or enough state to reconstruct it once. Verify reload exactly on the threshold, duplicate events, time jumps, multiple observers & stale jobs.
 
 ## Find nearby targets
 
@@ -72,7 +72,7 @@ If enemies can cross the entire attack area between decisions, reduced frequency
 
 In Unreal Engine 5, Tick is recurring update work. Keep it where continuous input or motion needs it. Let a sleeping machine wake on inventory, power or schedule changes. A timer per object set to expire simultaneously still makes a burst.
 
-For a road closure, mark the lane unavailable immediately. Use a reverse lookup from lane to dependent routes. Mark those routes stale & combine duplicate requests for the same vehicle and state revision. Calculate on immutable data where worker threads are safe. Commit through the game’s authority after checking vehicle identity, lane revision & request version again. A worker finishing late cannot reopen a closed road.
+For a gate closure, block entry immediately. Use a reverse lookup from gate to dependent routes. Mark those routes stale & combine duplicate requests for the same unit and state revision. Calculate on immutable data where worker threads are safe. Commit through the game’s authority after checking unit identity, gate revision & request version again. A worker finishing late cannot reopen a closed gate.
 
 Track queue length, oldest job, average arrivals, completions & deadline misses. Reserve capacity for urgent work and age waiting jobs so they get a turn. One expensive indivisible job can exceed a time allowance. Break it into resumable steps or choose another algorithm. If outcomes must be reproducible, use stable ordering & deterministic simulation boundaries. Wall-clock budgets can schedule cosmetic work. They mustn't decide which player gets paid.
 

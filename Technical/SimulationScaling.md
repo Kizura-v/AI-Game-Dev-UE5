@@ -34,7 +34,7 @@ For a hybrid action game, Mass Entity may suit large groups of simple, mostly in
 
 ## Worked examples
 
-[Simulation, queries & scheduling](Optimization/Simulation.md) compares two ways of advancing a perishable load, tests the exact time of failure & explains when a shortcut changes another system’s result.
+[Simulation, queries & scheduling](Optimization/Simulation.md) compares two ways of calculating food spoilage, tests the exact time of failure & explains when a shortcut changes another system’s result.
 
 ## Verification
 Compare full and abstract simulation outcomes under equivalent inputs; test promotion/demotion, multiple observers, time jumps, save/load, resource conservation, pending interactions and network authority. Avoid approximations that alter competitive outcomes or create exploitable resources. Document acceptable approximation error.
