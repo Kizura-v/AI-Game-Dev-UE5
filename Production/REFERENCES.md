@@ -7,6 +7,16 @@ Checked 2026-12-21. Platform rules, API names, review steps and limits can chang
 - [Creative Assembly — Game Development Process crib sheet](https://creative-assembly.s3.eu-west-1.amazonaws.com/inline-files/GameDevelopmentProcess_Cribsheet_v1.pdf) — studio-authored lifecycle overview from conception through release and post-release; includes GDD, prototype and long-term content considerations.
 - [Production and release guides](README.md) — this repository's local GDD, release-gate and post-launch structure.
 
+## Player experience and playtesting
+
+Reviewed 2026-12-22 for [the guide](../Game-Dev-Guide.md#what-did-i-get-out-of-playing-it) & [playtest sheet](Playtesting.md). The first two sources describe the games. The possible player reactions, harbour scenarios & test designs are our interpretations. No player study of either title is claimed. These are reading links. No game assets, recordings or third-party material are licensed for reuse by this list.
+
+- CD Projekt Red, [The Witcher 3: Wild Hunt](https://www.thewitcher.com/us/en/witcher3) — the official overview describes combat, the world, relationships, choices & consequences. Consider what a player remembers beyond the contract reward.
+- [Megabonk on Steam](https://store.steampowered.com/app/3405340/Megabonk/) — the developer’s description covers waves, random upgrade offers, rarity & unlocks. Distinguish the appeal of one run from progression between runs.
+- Robin Hunicke, Marc LeBlanc & Robert Zubek, [Mechanics, Dynamics, and Aesthetics](https://users.cs.northwestern.edu/~hunicke/pubs/MDA.pdf) — the framework connects rules, behaviour during play & different kinds of enjoyment. The guide’s outcome questions are a practical exercise inspired by that distinction.
+- Greg Donovan, Volition, [The Vertical Slice Challenge](https://www.gdcvault.com/play/1022329) — the public session overview discusses readiness for production and the ability to make more of the game. Only the overview was reviewed.
+- Steve Bromley, [How to run unbiased player interviews](https://gamesuserresearch.com/how-to-run-unbiased-player-interviews/) — the series introduction covers preparing questions, probing without leading & interpreting unexpected actions.
+
 ## Steam and online services
 
 - [Steamworks Release Process](https://partner.steamgames.com/doc/store/releasing?language=english) — store-page and build checklists, reviews and manual release workflow.

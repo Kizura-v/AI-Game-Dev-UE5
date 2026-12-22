@@ -7,6 +7,7 @@ These guides are reusable references. Each game repository remains authoritative
 ## Guides
 
 - [GDD and product scope](GDD_and_Scope.md) — define the product, design contract, technical decisions, content, risks and acceptance evidence.
+- [Playtesting a feature, a loop & a vertical slice](Playtesting.md) — test game feel, reward choices, satisfying stopping points & returning to a longer experience.
 - [Release checklist](Release_Checklist.md) — plan gates from feasibility through release and first-week support.
 - [Publishing and platforms](Publishing_and_Platforms.md) — Steam, SteamPipe updates, Apple App Store, Google Play and cross-platform readiness.
 - [Multiplayer shipping](Multiplayer_Shipping.md) — make networking, session, operations and support decisions early enough to avoid expensive retrofits.
@@ -18,7 +19,7 @@ These guides are reusable references. Each game repository remains authoritative
 1. Write a short product brief and scope the smallest complete player experience.
 2. Build the living GDD, system contracts, risks and traceable acceptance criteria.
 3. Lock platform and online requirements before technical architecture hardens.
-4. Prove the core loop in a vertical slice; then create the release checklist and content matrix.
+4. Play the smallest version of the loop. Test a representative slice with intended players and measure the cost of making another. Use the results to build the release checklist and content matrix.
 5. Build the content pipeline and release process before the first store submission.
 6. Plan support and future updates as part of production, while keeping launch promises separate from post-launch content.
 

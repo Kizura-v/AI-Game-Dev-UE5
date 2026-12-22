@@ -9,7 +9,8 @@ Before detailed design, write a one-page brief with:
 - Product pitch, genre, audience, player fantasy and intended platforms.
 - Core player loop and what players do repeatedly.
 - One or two clear differentiators and why the game deserves its scope.
-- Session length, progression model, difficulty promise and replay reason.
+- What players accomplish, how the action should feel & what they take away after stopping.
+- Time to a satisfying stopping point, what carries over, difficulty, progression & any reason to return. Separate the time needed tonight from the commitment across sessions.
 - Business model and release model, if known.
 - Known constraints: team, time, budget, engine, licensed assets, online services and target hardware.
 - Three largest risks and the cheapest experiment that can reduce each risk.
@@ -51,7 +52,7 @@ For each feature, record:
 
 - Player value and connection to a product pillar.
 - Required dependencies and what it may block.
-- First complete playable version and final release version.
+- [Smallest playable test](Playtesting.md), what would change the decision, first complete playable version and final release version.
 - Content, animation, UI, audio, accessibility, localization and platform cost.
 - Failure modes and how QA can observe them.
 - Release tier: launch requirement, post-launch candidate, experiment or rejected idea.
@@ -64,7 +65,7 @@ When scope changes, update affected design, production, QA and release documents
 |---|---|
 | Feasibility | Core loop, target player, platform assumptions and biggest risks are written; high-risk unknowns have experiments. |
 | Pre-production | Pillars and scope are stable; technical architecture and pipelines are plausible; vertical-slice acceptance criteria are agreed. |
-| Vertical slice | A representative, end-to-end player experience works at the quality target; production risks are measured. |
+| Vertical slice | Representative play at target quality, [player observations](Playtesting.md), performance evidence & the cost of making another encounter support the decision to proceed. Record what remains untested across sessions. |
 | Production | Content and system pipelines are repeatable; content counts, dependencies and owners are visible. |
 | Alpha | All major systems are present and integrated; temporary content may remain; critical system risks are being closed. |
 | Content complete | No launch content is missing; remaining work is tuning, bug fixes, performance, accessibility and polish. |

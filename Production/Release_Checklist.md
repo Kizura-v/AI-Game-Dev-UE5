@@ -14,7 +14,7 @@ Tailor this checklist to the game's platform, business model and risk. Mark an i
 
 ## 2. Production and content
 
-- [ ] A representative vertical slice proves the core loop and quality bar.
+- [ ] A representative vertical slice meets the quality target. Link [playtest findings](Playtesting.md) on feel, player choices, stopping & resuming where relevant, plus evidence that the next encounter is affordable.
 - [ ] Content totals, variations, dependencies and final-state criteria are tracked.
 - [ ] Asset and build pipelines can produce runtime-ready content repeatedly.
 - [ ] Save schema, progression state, configuration and backward-compatibility strategy are documented.

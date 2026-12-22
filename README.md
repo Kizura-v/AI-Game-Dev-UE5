@@ -4,7 +4,7 @@ Canonical cross-project library of specialist agent training, research, technica
 
 ## Start here
 
-**[The Game-Dev Guide](Game-Dev-Guide.md)** follows one small harbour from the first design decision to a player’s late-game save. Explore how hardware shaped games, how genre & camera change the work, and how to build, test & ship with an AI assistant.
+**[The Game-Dev Guide](Game-Dev-Guide.md)** follows one small harbour from the first design decision to a player’s late-game save. Explore how hardware shaped games, [what players take away from a session](Game-Dev-Guide.md#what-did-i-get-out-of-playing-it) & how to build with an AI assistant. Use the [playtest sheet](Production/Playtesting.md) to check game feel, a complete loop & a representative vertical slice.
 
 **[Optimization from the first design decision](Technical/Optimization/README.md)** turns the [feasibility gates](Technical/PerformancePlanning.md) into worked examples. Start with a workload, [capture a hitch](Technical/Optimization/Profiling.md), [compare simulation results](Technical/Optimization/Simulation.md) or [review a proposed fix](Technical/Optimization/Evidence.md). See the [annotated sources](Technical/Optimization/References.md) for the history & engine documentation.
 

@@ -19,6 +19,8 @@ That last question is a hell of a lot cheaper to answer while the warehouse is s
 
 I’m going to use a fictional harbour throughout this guide. We’ll make some decisions, get a few things wrong on purpose & work through how we’d catch them. You can do this on your own with an artificial intelligence (AI) assistant. When I talk about design, programming, art or testing, you can be the same person doing all four on different nights.
 
+**Jump to** [What players take away](#what-did-i-get-out-of-playing-it) · [Game feel](#does-the-crane-feel-heavy-or-does-it-feel-broken) · [Feature, loop & vertical slice](#how-small-can-the-test-be) · [Playtest sheet](Production/Playtesting.md)
+
 [1. The first decision](#1-what-would-you-actually-enjoy-doing) · [2. A short history](#2-how-much-game-can-you-fit-in-there) · [3. Genre & style](#3-six-games-on-the-same-wharf) · [4. Systems](#4-who-owns-the-fish) · [5. Working with AI](#5-what-id-actually-ask-the-ai-to-do) · [6. Building it](#6-the-first-playable-night) · [7. Optimization](#7-how-many-crates-are-there) · [8. Playtesting](#8-watch-what-they-blame) · [9. Production](#9-the-second-harbour) · [10. Release](#10-the-save-you-didnt-make)
 
 ---
@@ -64,6 +66,78 @@ I might happily spend an hour rearranging a production line to save twelve secon
 In a game about operating heavy equipment I might want separate controls for the boom, hook & cable. In this one I’d like to tell the crane where the steel goes & get back to fixing my traffic problem.
 
 Write down the thing you’d willingly spend an hour doing. Then write down everything the player has to do to get back to it. There’s a good chance you’ll find something to cut from the second list.
+
+### What did I get out of playing it?
+
+Say I sit down after supper, play your game for twenty minutes, turn it off & go do something else.
+
+Was your game any good?
+
+You’d have a hell of a time answering that from the twenty minutes.
+
+I might have spent fifteen of them trying to find the guy I was supposed to talk to, given up & uninstalled it. I might have had a great time, finished a run & gone to bed exactly when I’d planned to.
+
+I think it’s worth figuring out what you’d like somebody to be able to say about your game once they’ve shut it off.
+
+#### I want to know what happens to these people
+
+Take [The Witcher 3: Wild Hunt](https://www.thewitcher.com/us/en/witcher3). There’s a lot there for somebody who enjoys the challenge of hunting a monster, figuring out how to fight it & getting better at it. What I find particularly interesting about a fantasy role-playing game (RPG) like that is how much of the appeal you can explain to somebody who enjoys a good book.
+
+You can get involved in somebody else’s problem. You get to know the people involved, form an opinion of them & decide what you’re willing to do about it. There’s a pretty substantial difference between reading about a character making a questionable decision & sitting there with the controller in your hand trying to justify the one you just made.
+
+Then there’s the part where you come over a hill, see the light coming through the trees, hear the music change & slow down to have a look.
+
+What did you earn for doing that?
+
+I’d argue you got quite a bit out of it. Somebody went to a considerable amount of trouble to make a place beautiful, eerie or interesting enough that you’d want to spend time there. Maybe it gives you an idea for something you’d like to draw, write or build yourself. There’s no reason every one of those moments needs a chest at the end of it.
+
+If that’s the experience I’m selling, I’d be a little concerned if the only thing anybody remembered about a quest was how much it paid.
+
+#### I want to see how ridiculous I can make this
+
+Now take [Megabonk](https://store.steampowered.com/app/3405340/Megabonk/). You fight through hordes of enemies, pick up loot & choose from random upgrades of varying rarity. You can unlock more things to play with across runs.
+
+Why does getting offered a better upgrade feel good?
+
+Part of it’s fairly straightforward. Something that was giving you a hard time a minute ago is considerably easier to deal with now. That crowd you were running away from is suddenly a very convenient collection of things to kill.
+
+But say I’ve already got an attack that hits several enemies. Now I’m offered something that has a chance to go off every time I hit one. The first thing I want to know is whether all those hits count.
+
+That’s an example of the kind of interaction I’d try in a game like this. I’m already looking for a big group of enemies before I’ve even closed the upgrade screen.
+
+There are a few different pleasures in there. Wondering what I’ll get offered. Recognising a good combination. Taking a chance on it. Seeing the whole screen go nuts because I was right. And occasionally finding out that the plain-looking upgrade I’d been ignoring for six runs is absolutely ridiculous under the right circumstances.
+
+If you tell an AI to design a better reward, it can quite easily change a 10 to a 20. I’d like to know **what I’ll be able to do with the 20 that I couldn’t do with the 10**.
+
+I can enjoy a run, lose it & be quite happy to go do something else. I don’t owe the game another evening to find out whether that combination worked. If I do stay up trying six more combinations, that was my idea.
+
+#### How much of my evening are you asking for?
+
+You can spend a whole weekend experimenting with builds in a game you originally picked up for a quick run. You can also spend twenty minutes finishing a contract in a much longer RPG. The amount of time I have tonight & how involved I want to get over the next few months are two different questions.
+
+I’d separate three things when you’re designing a feature.
+
+| | A quick run | An ongoing adventure |
+| --- | --- | --- |
+| What happened in the game? | I survived a wave that killed me last time. | I finished a difficult contract & decided who to believe. |
+| What did I experience while I was doing it? | Panic, a little gamble on an upgrade & the satisfaction of watching it work. | Curiosity, a good fight & some fairly serious doubts about my decision. |
+| What did I take away from it? | A laugh, a trick I figured out & an idea for another run. | A scene I’ll remember, an opinion about a character & a reason to go back. |
+
+Those are possible answers. Different people can get something completely different out of the same game. Decide which answer matters enough to you that you’d change the design if nobody was getting it.
+
+### Give the harbour two different endings
+
+Let’s try it with our truck.
+
+In the quick version, I’ve got one shift to clear as much cargo as I can. Halfway through I get a choice. I can double the speed of the crane or keep the freezer running while I lift. At six the truck pulls away. Show me the load I saved, what spoiled & how close I came to beating my best shift. Let me try again immediately or leave with the result settled.
+
+In the longer version, that truck belongs to the woman who gave me my first contract. She’s been turning up at six every morning since I had one crane & a dirt road. One morning she’s standing on the wharf at five. No truck.
+
+I’m willing to bet a few of you want to know what happened to the truck.
+
+Now imagine introducing her for the first time at five that morning. Would you have noticed anything was wrong?
+
+That’s a fairly important consideration when we get around to testing this. **Sometimes the part of the game you need to test happened yesterday.**
 
 ## 2. How much game can you fit in there?
 
@@ -256,9 +330,47 @@ Make the freezer hum stop when the crane starts. Put a temperature trend beside 
 
 Build a complete trip through the game. Start a shift, play it, settle the bill, buy the rack, save, quit & come back to the improved yard. Use a packaged build, the version you can run outside the editor. Try it with the actual controls you expect people to use.
 
-Then take one corner of the yard all the way to the intended quality. Rain, lighting, cables, sound, menus, the whole works. Repeat that corner enough times to stand in for a busy port. The first pass tells us whether we have a game. The second helps us find out what we can afford to make.
+### Play the thing before you build the rest of it
 
-I’d keep those as two different questions. A grey box can tell you if the truck fits. It’s a pretty poor way of finding out how expensive wet pavement is going to be at night.
+I’d like you to do something once that first load gets across the wharf.
+
+Play it again.
+
+You already know the answer. You’ve seen the animation. There’s nothing left to unlock in this version. Is there anything you feel like trying?
+
+Maybe you want to see how late you can start the lift. Maybe you’ve figured out a better spot for the rack. Maybe you’re sitting there thinking, “Well, that works,” & you’re considerably more interested in opening the editor than playing another shift.
+
+I’d pay attention to that last one. Getting something you’ve been fighting with all afternoon to finally work is a very satisfying experience. Your player didn’t spend the afternoon fixing it. What’s left for them?
+
+Try changing one thing. Give them enough money to move the rack **or** buy backup power. Run the next shift with their choice. Does it change what they pay attention to? If everybody buys the same thing, try a shipment where the other option has a real advantage. If they understand both choices & still don’t particularly care, I’d hold off on making another thirty upgrades.
+
+### Does the crane feel heavy or does it feel broken?
+
+Press the button. Half a second later the crane starts moving.
+
+Now try it again with exactly the same delay. This time the instant you press the button the brake releases with a clunk, the cable pulls tight & the motor starts taking the weight. Half a second later the crate leaves the ground.
+
+Same lift time. Considerably different information coming back through your eyes & ears.
+
+Build both versions with the same controls, camera, load & deadline. Watch for somebody pressing the button twice, looking down at the controller or cancelling an order they didn’t realise was already underway. Ask them when they knew the crane had accepted the job. Try it with the sound off. If the cable’s too small to see from the normal camera, we’ve still got work to do.
+
+That’s **game feel**. What happens between you doing something & the game convincing you it understood what you meant? How much control do you feel you have over what happens next?
+
+For a sword swing I’d try hitting, missing & changing my mind halfway through. For a truck I’d try stopping exactly where I want the rear wheels. For the harbour manager I’d try changing a bad order before it costs me a shipment. You can learn a lot about a control by deliberately screwing up & trying to recover.
+
+### How small can the test be?
+
+A **feature test** can be one crane, one crate & a restart button. Find out if you can place the load where you intended and whether doing it feels right.
+
+A **playable loop** needs enough around that crane to give you a reason to care where the crate lands. Play a shift, get the result, make a change & see what it does to the next shift.
+
+A **vertical slice** takes a small but representative piece of the game through to the quality you intend to ship. For this harbour I’d take one working stretch of wharf through an arrival, an interruption, a decision, a delivery & the start of the next shift. Put in the actual controls, sound, lighting, readable warnings, saving & consequences. Run it on the hardware you intend to support. Then find out how much work it takes to make another delivery using those same tools.
+
+You can do all three with one developer & an AI assistant. Have it set up a repeatable starting position, a quick reset & a way to switch between two versions of the thing you’re unsure about. Play them yourself. Then give the controls to somebody who doesn’t already know how it’s supposed to work.
+
+Be careful what you leave out. Grey boxes are fine for finding out if I can line up a truck. If the appeal of the game is walking out onto a foggy wharf at five in the morning, recognising somebody who shouldn’t be there & wondering what’s happened, I’m going to need a pretty good version of that morning.
+
+And if you want to know what happens when both ships arrive in the rain, fill the rest of the port with representative loads & [measure it](Technical/Optimization/README.md). The quiet morning & the busiest minute of the day are both useful tests.
 
 ## 7. How many crates are there?
 
@@ -326,6 +438,34 @@ For example, let the player select the freezer from the power panel without chan
 
 And if they find a completely different solution, give it a minute before you fix it. Moving the truck instead of the steel might be the first genuinely interesting thing somebody does with your game.
 
+### “Was it fun?”
+
+I’d still ask. I’d just like to know which part they’re talking about.
+
+Imagine somebody tells you they loved the game & immediately starts another shift. That sounds fairly promising. Then you find out they thought they’d lose their pay if they quit before the next morning.
+
+I’d fix that misunderstanding & see what they do once they know they can leave.
+
+For a short game, let the shift end. Give them the result, make it obvious what they’ve kept & give them an equally clear way to play again or quit. Ask what went through their head when the truck left. If they say, “I finally got the whole load out with three seconds to spare,” that’s a pretty good evening’s entertainment for somebody who had ten minutes to kill.
+
+For the longer game I’d like to see what happens when they come back.
+
+Remember the woman who showed up without her truck? For this version I’d change the first few deliveries so the player gets to work with her. Give her a reason to be memorable. On the first morning, when you’re about to ruin your first shipment, she backs the truck right up beside the freezer & saves you a lift. On the next one, let the player decide whether to leave that space open for her or put the new rack there.
+
+Let them save & come back another day. Put her on the wharf at five. Leave the camera alone. Don’t stick a big yellow arrow over her head. See what they do.
+
+Maybe they go straight over to ask her what happened. Maybe they open the delivery schedule to see if the truck’s late. Maybe they’re just happy to have a free parking space.
+
+Those are three fairly different reactions. If they check the schedule, I’d ask what they were looking for before I wrote down that they cared about her. They may be worried about the fish.
+
+**Somebody noticing a change, understanding it & caring about it are three separate things.**
+
+If they never saw her, look at how you framed the scene. If they saw her & thought she was just another worker, take another look at the earlier deliveries. If they knew exactly who she was & wanted to get back to organising the yard, you might have found out what they actually bought your game for.
+
+I’d rather learn that after writing one character than after paying to have forty of them voiced.
+
+There’s a [playtest sheet](Production/Playtesting.md) you can use for either version. Hand the AI the observations & ask it to find other explanations you may have missed. Keep the player’s actual words beside them. It’s remarkably easy to turn “I saw her” into “the player was emotionally invested in the story” by the third summary.
+
 ## 9. The second harbour
 
 Before I make another port, I want to know how long it takes me to make one more **working** delivery.
@@ -358,4 +498,4 @@ Did it get through?
 
 ---
 
-[Technical walkthroughs](Technical/Optimization/README.md) · [Historical sources & engine references](Technical/Optimization/References.md) · [Game systems](Systems/README.md) · [Production & shipping](Production/README.md) · [Back to the library](README.md)
+[Player experience references](Production/REFERENCES.md#player-experience-and-playtesting) · [Technical walkthroughs](Technical/Optimization/README.md) · [Historical sources & engine references](Technical/Optimization/References.md) · [Game systems](Systems/README.md) · [Production & shipping](Production/README.md) · [Back to the library](README.md)
