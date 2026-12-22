@@ -1,5 +1,7 @@
 # World streaming, loading and procedural generation
 
+For a worked [look-ahead calculation, teleport handoff & overlap budget](Optimization/Residency.md), start with traversal speed and the point where the player first needs the destination.
+
 ## Core mechanic
 Keep the necessary world data available while bounding memory, processing and storage costs. Separate persistent world state from loaded actors, visible geometry and active simulation.
 

@@ -2,6 +2,12 @@
 
 Canonical cross-project library of specialist agent training, research, technical references and licensed source links. Project-specific locked decisions and runtime code remain in the game repository.
 
+## Start here
+
+**[The Game-Dev Guide](Game-Dev-Guide.md)** follows one small harbour from the first design decision to a player’s late-game save. Explore how hardware shaped games, how genre & camera change the work, and how to build, test & ship with an AI assistant.
+
+**[Optimization from the first design decision](Technical/Optimization/README.md)** turns the [feasibility gates](Technical/PerformancePlanning.md) into worked examples. Start with a workload, [capture a hitch](Technical/Optimization/Profiling.md), [compare simulation results](Technical/Optimization/Simulation.md) or [review a proposed fix](Technical/Optimization/Evidence.md). See the [annotated sources](Technical/Optimization/References.md) for the history & engine documentation.
+
 ## Shared terminology
 [Game Development Terminology Masterlist](MASTERLIST.md) — concise cross-disciplinary definitions for developers and specialist agents. Consult it when writing briefs, design contracts and reviews; extend it when new terminology is needed. Terms are not mandatory features.
 

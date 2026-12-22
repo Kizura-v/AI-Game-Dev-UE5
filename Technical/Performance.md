@@ -1,5 +1,7 @@
 # Performance, capacity and scalability
 
+For a live problem, start with [capturing a slow frame](Optimization/Profiling.md). Use the [optimization handbook](Optimization/README.md) to choose a technique & [review the result](Optimization/Evidence.md).
+
 ## Fundamentals
 Performance is the cost of producing frames and advancing game state. Scalability is the ability to maintain service targets as content, players and activity grow. Lag is ambiguous: distinguish low frame rate, frame-time spikes (hitches), input latency, network round-trip time, jitter (variation in latency), packet loss and server simulation backlog. A loading screen is not inherently a defect; it can provide a controlled transition while assets, shaders, state and network readiness are prepared.
 

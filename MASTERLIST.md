@@ -796,7 +796,12 @@ See [Camera systems](Systems/Camera.md).
 - **Risk spike** — bounded experiment to resolve an uncertain technical cost.
 - **Time slicing** — distribute bounded work across updates.
 - **Complexity analysis** — evaluate cost growth with input size.
-See [performance planning](Technical/PerformancePlanning.md).
+- **Tail frame time** — duration near the slow end of the frame distribution. A 99th percentile still leaves rarer stalls to inspect.
+- **Residency** — resources held in memory at a given moment.
+- **Queue age** — how long a pending request has waited. The oldest request can reveal starvation even when average throughput looks healthy.
+- **Cache invalidation** — retiring a stored result when the inputs that made it valid change.
+
+See [performance planning](Technical/PerformancePlanning.md) & the [optimization handbook](Technical/Optimization/README.md).
 
 
 - **Technical feasibility advisory** — proactive warning and evidence-based alternatives when combined requirements threaten performance, production or operational budgets.

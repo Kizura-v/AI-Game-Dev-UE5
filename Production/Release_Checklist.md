@@ -28,7 +28,7 @@ Tailor this checklist to the game's platform, business model and risk. Mark an i
 - [ ] Automated and manual smoke tests cover boot, main menu, first play, core loop, save/load, quit and recovery.
 - [ ] Regression covers supported devices, graphics settings, display modes, input methods and upgrade paths.
 - [ ] Save creation, corruption handling, migration, cloud conflicts and interrupted updates are tested where applicable.
-- [ ] Performance is profiled on minimum and target hardware at worst-case gameplay load.
+- [ ] Performance is profiled on minimum and target hardware at worst-case gameplay load. Attach the [comparison record](../Technical/Optimization/Evidence.md) or equivalent evidence, including protected gameplay outcomes.
 - [ ] Crashes, hangs, softlocks, missing content, severe exploits and progression loss are resolved or explicitly block release.
 - [ ] Network paths, reconnects, latency, packet loss, disconnects, server failure and abuse cases are tested if multiplayer ships.
 - [ ] Accessibility, localization, audio, UI scaling and legibility have been reviewed.

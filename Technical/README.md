@@ -31,6 +31,7 @@ Schema contracts, stable ID (Identifier) and migration behavior, reproducible bu
 
 
 ## Performance, scalability and networking
+- [Optimization handbook](Optimization/README.md) — workload estimates, profiling, technical examples & regression evidence.
 - [Performance](Performance.md)
 - [WorldStreaming](WorldStreaming.md)
 - [NetworkingCapacity](NetworkingCapacity.md)

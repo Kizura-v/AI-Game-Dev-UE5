@@ -322,6 +322,8 @@ Expand abbreviations on first use in every standalone document and in genre cata
 Apply [performance feasibility and capacity planning](Technical/PerformancePlanning.md) before committing to expensive systems, world scale or mass asset production. Define target hardware, workload counts, resource budgets, core versus negotiable features, measured risk spikes and integrated regression gates. Do not treat estimates as measured limits. Escalate budget conflicts requiring major design changes; preserve core mechanics where feasible and reallocate only the constrained resource. Overseer owns acceptance, Technical owns measurement, specialists own their costs.
 
 
+For a practical walkthrough, use the [optimization handbook](Technical/Optimization/README.md). Keep the protected player action, repeatable workload & comparison evidence together in the game repository. The [review sheet](Technical/Optimization/Evidence.md) distinguishes a faster timer from a correct, integrated improvement.
+
 ## Mandatory technical feasibility advisory
 
 Before approving a project concept, major feature, scale increase or quality target, evaluate combined technical, performance, production and operational feasibility. Proactively warn the requester when requirements are likely to exceed target hardware, frame-time, memory, storage, network, server, staffing or production budgets. Do not wait for implementation failures. Do not silently reduce requested quality or scope.

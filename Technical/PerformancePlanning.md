@@ -1,5 +1,7 @@
 # Performance-first design and feasibility engineering
 
+Use the [worked budget](Optimization/README.md#build-a-budget-you-can-revise) before setting targets. Carry the same workload through the [capture procedure](Optimization/Profiling.md) & [decision record](Optimization/Evidence.md) so the production gates below have comparable evidence.
+
 ## Mandatory lifecycle
 Before committing to a major mechanic, world scale or art direction, establish target platforms, minimum hardware, resolution, frame rate, frame pacing, memory, storage, server tick and network budgets. Identify core mechanics that cannot be compromised and negotiable quality features. Allocate budgets by resource and critical path, not a single universal performance score. Reserve headroom for integration, bursts and future content. A feature is not accepted solely because it works in isolation.
 

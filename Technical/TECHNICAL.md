@@ -155,6 +155,7 @@ Record goal, inputs, outputs, dependencies, alternatives, implementation steps, 
 
 
 ## Capacity engineering handbooks
+- [Optimization handbook](Optimization/README.md) — workload estimates, profiling, technical examples & regression evidence.
 - [Performance](Performance.md)
 - [WorldStreaming](WorldStreaming.md)
 - [NetworkingCapacity](NetworkingCapacity.md)
